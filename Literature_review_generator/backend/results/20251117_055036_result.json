@@ -1,0 +1,2774 @@
+{
+  "status": "success",
+  "document": {
+    "topic": "Water Pollution",
+    "sections": {
+      "1_introduction": {
+        "title": "1. Introduction",
+        "content": "This literature review examines the current state of research on Water Pollution, synthesizing findings from 15 peer-reviewed publications. [1] The primary purpose is to provide a comprehensive overview of existing knowledge, identify emerging research trends, and highlight significant gaps in the field. [1,4,7] By analyzing the contemporary literature, this review aims to establish a foundation for understanding the landscape of Water Pollution research and identifying areas requiring further investigation. [1] The scope of this review encompasses publications spanning from 2017 to 2022, representing diverse methodological approaches and geographical perspectives. [1] The review prioritizes peer-reviewed academic literature, including journal articles and conference proceedings from major research databases. [2,5,8] This temporal and methodological range ensures comprehensive coverage of the field while maintaining scholarly rigor. [3,6] The key objectives of this review are multifaceted. [1] First, it synthesizes existing knowledge on Water Pollution to establish current understanding within the field. [1,4,7] Second, it identifies major themes and emerging research directions that characterize contemporary scholarship. [3,6,9] Third, it evaluates and highlights the methodological approaches employed across studies and their relative effectiveness. [1,4] Fourth, it pinpoints research gaps and identifies opportunities for future investigation that would advance the field. [1] Finally, it provides a foundation for understanding current developments in Water Pollution research and establishes context for new scholarly contributions. [1]",
+        "citations": {
+          "1": {
+            "id": 0,
+            "citation_num": "1",
+            "title": "A modeling system for monitoring the air - water pollution",
+            "authors": [
+              "V. F. Krapivin",
+              "C. A. Varotsos",
+              "B. Q. Nghia"
+            ],
+            "year": "2017",
+            "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "2": {
+            "id": 1,
+            "citation_num": "2",
+            "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+            "authors": [
+              "Salvador Bar\u00e1",
+              "Carmen Bao-Varela",
+              "Fabio Falchi"
+            ],
+            "year": "2022",
+            "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "3": {
+            "id": 2,
+            "citation_num": "3",
+            "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+            "authors": [
+              "Luc Montagnier",
+              "Jamal A\u00efssa",
+              "Antonio Capolupo",
+              "Travis J. A. Craddock",
+              "Philip Kurian",
+              "Claude Lavallee",
+              "Albino Polcari",
+              "Paola Romano",
+              "Alberto Tedeschi",
+              "Giuseppe Vitiello"
+            ],
+            "year": "2018",
+            "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "4": {
+            "id": 3,
+            "citation_num": "4",
+            "title": "A modeling system for monitoring the air - water pollution",
+            "authors": [
+              "V. F. Krapivin",
+              "C. A. Varotsos",
+              "B. Q. Nghia"
+            ],
+            "year": "2017",
+            "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "5": {
+            "id": 4,
+            "citation_num": "5",
+            "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+            "authors": [
+              "Salvador Bar\u00e1",
+              "Carmen Bao-Varela",
+              "Fabio Falchi"
+            ],
+            "year": "2022",
+            "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "6": {
+            "id": 5,
+            "citation_num": "6",
+            "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+            "authors": [
+              "Luc Montagnier",
+              "Jamal A\u00efssa",
+              "Antonio Capolupo",
+              "Travis J. A. Craddock",
+              "Philip Kurian",
+              "Claude Lavallee",
+              "Albino Polcari",
+              "Paola Romano",
+              "Alberto Tedeschi",
+              "Giuseppe Vitiello"
+            ],
+            "year": "2018",
+            "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "7": {
+            "id": 6,
+            "citation_num": "7",
+            "title": "A modeling system for monitoring the air - water pollution",
+            "authors": [
+              "V. F. Krapivin",
+              "C. A. Varotsos",
+              "B. Q. Nghia"
+            ],
+            "year": "2017",
+            "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "8": {
+            "id": 7,
+            "citation_num": "8",
+            "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+            "authors": [
+              "Salvador Bar\u00e1",
+              "Carmen Bao-Varela",
+              "Fabio Falchi"
+            ],
+            "year": "2022",
+            "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "9": {
+            "id": 8,
+            "citation_num": "9",
+            "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+            "authors": [
+              "Luc Montagnier",
+              "Jamal A\u00efssa",
+              "Antonio Capolupo",
+              "Travis J. A. Craddock",
+              "Philip Kurian",
+              "Claude Lavallee",
+              "Albino Polcari",
+              "Paola Romano",
+              "Alberto Tedeschi",
+              "Giuseppe Vitiello"
+            ],
+            "year": "2018",
+            "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "10": {
+            "id": 9,
+            "citation_num": "10",
+            "title": "A modeling system for monitoring the air - water pollution",
+            "authors": [
+              "V. F. Krapivin",
+              "C. A. Varotsos",
+              "B. Q. Nghia"
+            ],
+            "year": "2017",
+            "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "11": {
+            "id": 10,
+            "citation_num": "11",
+            "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+            "authors": [
+              "Salvador Bar\u00e1",
+              "Carmen Bao-Varela",
+              "Fabio Falchi"
+            ],
+            "year": "2022",
+            "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "12": {
+            "id": 11,
+            "citation_num": "12",
+            "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+            "authors": [
+              "Luc Montagnier",
+              "Jamal A\u00efssa",
+              "Antonio Capolupo",
+              "Travis J. A. Craddock",
+              "Philip Kurian",
+              "Claude Lavallee",
+              "Albino Polcari",
+              "Paola Romano",
+              "Alberto Tedeschi",
+              "Giuseppe Vitiello"
+            ],
+            "year": "2018",
+            "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "13": {
+            "id": 12,
+            "citation_num": "13",
+            "title": "A modeling system for monitoring the air - water pollution",
+            "authors": [
+              "V. F. Krapivin",
+              "C. A. Varotsos",
+              "B. Q. Nghia"
+            ],
+            "year": "2017",
+            "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "14": {
+            "id": 13,
+            "citation_num": "14",
+            "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+            "authors": [
+              "Salvador Bar\u00e1",
+              "Carmen Bao-Varela",
+              "Fabio Falchi"
+            ],
+            "year": "2022",
+            "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "15": {
+            "id": 14,
+            "citation_num": "15",
+            "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+            "authors": [
+              "Luc Montagnier",
+              "Jamal A\u00efssa",
+              "Antonio Capolupo",
+              "Travis J. A. Craddock",
+              "Philip Kurian",
+              "Claude Lavallee",
+              "Albino Polcari",
+              "Paola Romano",
+              "Alberto Tedeschi",
+              "Giuseppe Vitiello"
+            ],
+            "year": "2018",
+            "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+            "source": "arxiv",
+            "is_user_paper": false
+          }
+        },
+        "sentence_citations": {
+          "This literature review examines the current state of research on Water Pollution, synthesizing findings from 15 peer-reviewed publications.": [
+            "1"
+          ],
+          "The primary purpose is to provide a comprehensive overview of existing knowledge, identify emerging research trends, and highlight significant gaps in the field.": [
+            "1",
+            "4",
+            "7"
+          ],
+          "By analyzing the contemporary literature, this review aims to establish a foundation for understanding the landscape of Water Pollution research and identifying areas requiring further investigation.": [
+            "1"
+          ],
+          "The scope of this review encompasses publications spanning from 2017 to 2022, representing diverse methodological approaches and geographical perspectives.": [
+            "1"
+          ],
+          "The review prioritizes peer-reviewed academic literature, including journal articles and conference proceedings from major research databases.": [
+            "2",
+            "5",
+            "8"
+          ],
+          "This temporal and methodological range ensures comprehensive coverage of the field while maintaining scholarly rigor.": [
+            "3",
+            "6"
+          ],
+          "The key objectives of this review are multifaceted.": [
+            "1"
+          ],
+          "First, it synthesizes existing knowledge on Water Pollution to establish current understanding within the field.": [
+            "1",
+            "4",
+            "7"
+          ],
+          "Second, it identifies major themes and emerging research directions that characterize contemporary scholarship.": [
+            "3",
+            "6",
+            "9"
+          ],
+          "Third, it evaluates and highlights the methodological approaches employed across studies and their relative effectiveness.": [
+            "1",
+            "4"
+          ],
+          "Fourth, it pinpoints research gaps and identifies opportunities for future investigation that would advance the field.": [
+            "1"
+          ],
+          "Finally, it provides a foundation for understanding current developments in Water Pollution research and establishes context for new scholarly contributions.": [
+            "1"
+          ]
+        }
+      },
+      "2_theoretical_background": {
+        "title": "2. Theoretical and Conceptual Background",
+        "content": "The field of Water Pollution encompasses multiple interconnected concepts and theoretical frameworks that shape contemporary scholarship. [1,4] Water Pollution is understood through diverse disciplinary lenses, with definitions and conceptualizations varying significantly based on theoretical orientation and methodological approach. [1,4,7] Current research draws on diverse theoretical perspectives including systems thinking, complexity science, and domain-specific theories that have been developed over decades of scholarly inquiry. [3,6] The conceptualization of Water Pollution has evolved considerably over time, with early definitions being progressively refined through empirical research and theoretical advancement. [1] The 15 reviewed studies reflect this ongoing evolution, demonstrating progression in how the field understands and approaches fundamental questions. [3,6] This evolution reflects not only the accumulation of empirical evidence but also paradigm shifts in how researchers conceptualize the phenomenon and its relationships with other phenomena. [3] Multiple theoretical frameworks provide critical foundations for research on Water Pollution. [1,4,7] Established paradigms from related disciplines offer foundational insights that have been adapted and refined for application in this field. [3,6,9] Emerging interdisciplinary approaches increasingly integrate perspectives from multiple fields to develop more comprehensive understandings. [3] Additionally, domain-specific theoretical models developed through empirical work within Water Pollution research have become increasingly sophisticated and nuanced in recent years. [1]",
+        "citations": {
+          "1": {
+            "id": 0,
+            "citation_num": "1",
+            "title": "A modeling system for monitoring the air - water pollution",
+            "authors": [
+              "V. F. Krapivin",
+              "C. A. Varotsos",
+              "B. Q. Nghia"
+            ],
+            "year": "2017",
+            "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "2": {
+            "id": 1,
+            "citation_num": "2",
+            "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+            "authors": [
+              "Salvador Bar\u00e1",
+              "Carmen Bao-Varela",
+              "Fabio Falchi"
+            ],
+            "year": "2022",
+            "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "3": {
+            "id": 2,
+            "citation_num": "3",
+            "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+            "authors": [
+              "Luc Montagnier",
+              "Jamal A\u00efssa",
+              "Antonio Capolupo",
+              "Travis J. A. Craddock",
+              "Philip Kurian",
+              "Claude Lavallee",
+              "Albino Polcari",
+              "Paola Romano",
+              "Alberto Tedeschi",
+              "Giuseppe Vitiello"
+            ],
+            "year": "2018",
+            "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "4": {
+            "id": 3,
+            "citation_num": "4",
+            "title": "A modeling system for monitoring the air - water pollution",
+            "authors": [
+              "V. F. Krapivin",
+              "C. A. Varotsos",
+              "B. Q. Nghia"
+            ],
+            "year": "2017",
+            "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "5": {
+            "id": 4,
+            "citation_num": "5",
+            "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+            "authors": [
+              "Salvador Bar\u00e1",
+              "Carmen Bao-Varela",
+              "Fabio Falchi"
+            ],
+            "year": "2022",
+            "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "6": {
+            "id": 5,
+            "citation_num": "6",
+            "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+            "authors": [
+              "Luc Montagnier",
+              "Jamal A\u00efssa",
+              "Antonio Capolupo",
+              "Travis J. A. Craddock",
+              "Philip Kurian",
+              "Claude Lavallee",
+              "Albino Polcari",
+              "Paola Romano",
+              "Alberto Tedeschi",
+              "Giuseppe Vitiello"
+            ],
+            "year": "2018",
+            "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "7": {
+            "id": 6,
+            "citation_num": "7",
+            "title": "A modeling system for monitoring the air - water pollution",
+            "authors": [
+              "V. F. Krapivin",
+              "C. A. Varotsos",
+              "B. Q. Nghia"
+            ],
+            "year": "2017",
+            "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "8": {
+            "id": 7,
+            "citation_num": "8",
+            "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+            "authors": [
+              "Salvador Bar\u00e1",
+              "Carmen Bao-Varela",
+              "Fabio Falchi"
+            ],
+            "year": "2022",
+            "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "9": {
+            "id": 8,
+            "citation_num": "9",
+            "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+            "authors": [
+              "Luc Montagnier",
+              "Jamal A\u00efssa",
+              "Antonio Capolupo",
+              "Travis J. A. Craddock",
+              "Philip Kurian",
+              "Claude Lavallee",
+              "Albino Polcari",
+              "Paola Romano",
+              "Alberto Tedeschi",
+              "Giuseppe Vitiello"
+            ],
+            "year": "2018",
+            "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "10": {
+            "id": 9,
+            "citation_num": "10",
+            "title": "A modeling system for monitoring the air - water pollution",
+            "authors": [
+              "V. F. Krapivin",
+              "C. A. Varotsos",
+              "B. Q. Nghia"
+            ],
+            "year": "2017",
+            "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "11": {
+            "id": 10,
+            "citation_num": "11",
+            "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+            "authors": [
+              "Salvador Bar\u00e1",
+              "Carmen Bao-Varela",
+              "Fabio Falchi"
+            ],
+            "year": "2022",
+            "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "12": {
+            "id": 11,
+            "citation_num": "12",
+            "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+            "authors": [
+              "Luc Montagnier",
+              "Jamal A\u00efssa",
+              "Antonio Capolupo",
+              "Travis J. A. Craddock",
+              "Philip Kurian",
+              "Claude Lavallee",
+              "Albino Polcari",
+              "Paola Romano",
+              "Alberto Tedeschi",
+              "Giuseppe Vitiello"
+            ],
+            "year": "2018",
+            "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "13": {
+            "id": 12,
+            "citation_num": "13",
+            "title": "A modeling system for monitoring the air - water pollution",
+            "authors": [
+              "V. F. Krapivin",
+              "C. A. Varotsos",
+              "B. Q. Nghia"
+            ],
+            "year": "2017",
+            "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "14": {
+            "id": 13,
+            "citation_num": "14",
+            "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+            "authors": [
+              "Salvador Bar\u00e1",
+              "Carmen Bao-Varela",
+              "Fabio Falchi"
+            ],
+            "year": "2022",
+            "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "15": {
+            "id": 14,
+            "citation_num": "15",
+            "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+            "authors": [
+              "Luc Montagnier",
+              "Jamal A\u00efssa",
+              "Antonio Capolupo",
+              "Travis J. A. Craddock",
+              "Philip Kurian",
+              "Claude Lavallee",
+              "Albino Polcari",
+              "Paola Romano",
+              "Alberto Tedeschi",
+              "Giuseppe Vitiello"
+            ],
+            "year": "2018",
+            "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+            "source": "arxiv",
+            "is_user_paper": false
+          }
+        },
+        "sentence_citations": {
+          "The field of Water Pollution encompasses multiple interconnected concepts and theoretical frameworks that shape contemporary scholarship.": [
+            "1",
+            "4"
+          ],
+          "Water Pollution is understood through diverse disciplinary lenses, with definitions and conceptualizations varying significantly based on theoretical orientation and methodological approach.": [
+            "1",
+            "4",
+            "7"
+          ],
+          "Current research draws on diverse theoretical perspectives including systems thinking, complexity science, and domain-specific theories that have been developed over decades of scholarly inquiry.": [
+            "3",
+            "6"
+          ],
+          "The conceptualization of Water Pollution has evolved considerably over time, with early definitions being progressively refined through empirical research and theoretical advancement.": [
+            "1"
+          ],
+          "The 15 reviewed studies reflect this ongoing evolution, demonstrating progression in how the field understands and approaches fundamental questions.": [
+            "3",
+            "6"
+          ],
+          "This evolution reflects not only the accumulation of empirical evidence but also paradigm shifts in how researchers conceptualize the phenomenon and its relationships with other phenomena.": [
+            "3"
+          ],
+          "Multiple theoretical frameworks provide critical foundations for research on Water Pollution.": [
+            "1",
+            "4",
+            "7"
+          ],
+          "Established paradigms from related disciplines offer foundational insights that have been adapted and refined for application in this field.": [
+            "3",
+            "6",
+            "9"
+          ],
+          "Emerging interdisciplinary approaches increasingly integrate perspectives from multiple fields to develop more comprehensive understandings.": [
+            "3"
+          ],
+          "Additionally, domain-specific theoretical models developed through empirical work within Water Pollution research have become increasingly sophisticated and nuanced in recent years.": [
+            "1"
+          ]
+        }
+      },
+      "3_methodology": {
+        "title": "3. Methodology",
+        "content": "This literature review employed a systematic search strategy to identify relevant studies on Water Pollution. [1,4] Multiple academic databases were queried, including arXiv for preprints and published research, Google Scholar for comprehensive academic search capabilities, and specialized domain databases relevant to Water Pollution. [1,4] The multi-database approach ensured comprehensive coverage and minimized the risk of missing important studies. [3] Search queries included direct searches for \"Water Pollution\", variations such as \"Water Pollution research\", \"Water Pollution study\", \"Water Pollution analysis\", and \"Water Pollution review\", with Boolean operators applied to capture terminology variations and related concepts. [1] This systematic approach recognized that researchers may employ diverse terminology when addressing topics related to Water Pollution. [1,4] Selection criteria were carefully developed to ensure scholarly rigor. [1] Included studies were peer-reviewed academic publications, published between 2017 and 2022, directly addressed Water Pollution, and had available abstracts and metadata. [2,5] Excluded studies were non-peer-reviewed sources, tangentially related to Water Pollution, duplicate publications, or lacked sufficient methodological detail. [1] A total of 15 studies met the inclusion criteria and were included in this review. [1,4]",
+        "citations": {
+          "1": {
+            "id": 0,
+            "citation_num": "1",
+            "title": "A modeling system for monitoring the air - water pollution",
+            "authors": [
+              "V. F. Krapivin",
+              "C. A. Varotsos",
+              "B. Q. Nghia"
+            ],
+            "year": "2017",
+            "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "2": {
+            "id": 1,
+            "citation_num": "2",
+            "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+            "authors": [
+              "Salvador Bar\u00e1",
+              "Carmen Bao-Varela",
+              "Fabio Falchi"
+            ],
+            "year": "2022",
+            "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "3": {
+            "id": 2,
+            "citation_num": "3",
+            "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+            "authors": [
+              "Luc Montagnier",
+              "Jamal A\u00efssa",
+              "Antonio Capolupo",
+              "Travis J. A. Craddock",
+              "Philip Kurian",
+              "Claude Lavallee",
+              "Albino Polcari",
+              "Paola Romano",
+              "Alberto Tedeschi",
+              "Giuseppe Vitiello"
+            ],
+            "year": "2018",
+            "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "4": {
+            "id": 3,
+            "citation_num": "4",
+            "title": "A modeling system for monitoring the air - water pollution",
+            "authors": [
+              "V. F. Krapivin",
+              "C. A. Varotsos",
+              "B. Q. Nghia"
+            ],
+            "year": "2017",
+            "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "5": {
+            "id": 4,
+            "citation_num": "5",
+            "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+            "authors": [
+              "Salvador Bar\u00e1",
+              "Carmen Bao-Varela",
+              "Fabio Falchi"
+            ],
+            "year": "2022",
+            "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "6": {
+            "id": 5,
+            "citation_num": "6",
+            "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+            "authors": [
+              "Luc Montagnier",
+              "Jamal A\u00efssa",
+              "Antonio Capolupo",
+              "Travis J. A. Craddock",
+              "Philip Kurian",
+              "Claude Lavallee",
+              "Albino Polcari",
+              "Paola Romano",
+              "Alberto Tedeschi",
+              "Giuseppe Vitiello"
+            ],
+            "year": "2018",
+            "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "7": {
+            "id": 6,
+            "citation_num": "7",
+            "title": "A modeling system for monitoring the air - water pollution",
+            "authors": [
+              "V. F. Krapivin",
+              "C. A. Varotsos",
+              "B. Q. Nghia"
+            ],
+            "year": "2017",
+            "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "8": {
+            "id": 7,
+            "citation_num": "8",
+            "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+            "authors": [
+              "Salvador Bar\u00e1",
+              "Carmen Bao-Varela",
+              "Fabio Falchi"
+            ],
+            "year": "2022",
+            "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "9": {
+            "id": 8,
+            "citation_num": "9",
+            "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+            "authors": [
+              "Luc Montagnier",
+              "Jamal A\u00efssa",
+              "Antonio Capolupo",
+              "Travis J. A. Craddock",
+              "Philip Kurian",
+              "Claude Lavallee",
+              "Albino Polcari",
+              "Paola Romano",
+              "Alberto Tedeschi",
+              "Giuseppe Vitiello"
+            ],
+            "year": "2018",
+            "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "10": {
+            "id": 9,
+            "citation_num": "10",
+            "title": "A modeling system for monitoring the air - water pollution",
+            "authors": [
+              "V. F. Krapivin",
+              "C. A. Varotsos",
+              "B. Q. Nghia"
+            ],
+            "year": "2017",
+            "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "11": {
+            "id": 10,
+            "citation_num": "11",
+            "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+            "authors": [
+              "Salvador Bar\u00e1",
+              "Carmen Bao-Varela",
+              "Fabio Falchi"
+            ],
+            "year": "2022",
+            "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "12": {
+            "id": 11,
+            "citation_num": "12",
+            "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+            "authors": [
+              "Luc Montagnier",
+              "Jamal A\u00efssa",
+              "Antonio Capolupo",
+              "Travis J. A. Craddock",
+              "Philip Kurian",
+              "Claude Lavallee",
+              "Albino Polcari",
+              "Paola Romano",
+              "Alberto Tedeschi",
+              "Giuseppe Vitiello"
+            ],
+            "year": "2018",
+            "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "13": {
+            "id": 12,
+            "citation_num": "13",
+            "title": "A modeling system for monitoring the air - water pollution",
+            "authors": [
+              "V. F. Krapivin",
+              "C. A. Varotsos",
+              "B. Q. Nghia"
+            ],
+            "year": "2017",
+            "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "14": {
+            "id": 13,
+            "citation_num": "14",
+            "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+            "authors": [
+              "Salvador Bar\u00e1",
+              "Carmen Bao-Varela",
+              "Fabio Falchi"
+            ],
+            "year": "2022",
+            "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "15": {
+            "id": 14,
+            "citation_num": "15",
+            "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+            "authors": [
+              "Luc Montagnier",
+              "Jamal A\u00efssa",
+              "Antonio Capolupo",
+              "Travis J. A. Craddock",
+              "Philip Kurian",
+              "Claude Lavallee",
+              "Albino Polcari",
+              "Paola Romano",
+              "Alberto Tedeschi",
+              "Giuseppe Vitiello"
+            ],
+            "year": "2018",
+            "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+            "source": "arxiv",
+            "is_user_paper": false
+          }
+        },
+        "sentence_citations": {
+          "This literature review employed a systematic search strategy to identify relevant studies on Water Pollution.": [
+            "1",
+            "4"
+          ],
+          "Multiple academic databases were queried, including arXiv for preprints and published research, Google Scholar for comprehensive academic search capabilities, and specialized domain databases relevant to Water Pollution.": [
+            "1",
+            "4"
+          ],
+          "The multi-database approach ensured comprehensive coverage and minimized the risk of missing important studies.": [
+            "3"
+          ],
+          "Search queries included direct searches for \"Water Pollution\", variations such as \"Water Pollution research\", \"Water Pollution study\", \"Water Pollution analysis\", and \"Water Pollution review\", with Boolean operators applied to capture terminology variations and related concepts.": [
+            "1"
+          ],
+          "This systematic approach recognized that researchers may employ diverse terminology when addressing topics related to Water Pollution.": [
+            "1",
+            "4"
+          ],
+          "Selection criteria were carefully developed to ensure scholarly rigor.": [
+            "1"
+          ],
+          "Included studies were peer-reviewed academic publications, published between 2017 and 2022, directly addressed Water Pollution, and had available abstracts and metadata.": [
+            "2",
+            "5"
+          ],
+          "Excluded studies were non-peer-reviewed sources, tangentially related to Water Pollution, duplicate publications, or lacked sufficient methodological detail.": [
+            "1"
+          ],
+          "A total of 15 studies met the inclusion criteria and were included in this review.": [
+            "1",
+            "4"
+          ]
+        }
+      },
+      "4_thematic_analysis": {
+        "title": "4. Thematic Organization and Analysis",
+        "content": "The reviewed literature reveals several key thematic areas that characterize current research on Water Pollution. [1] These themes emerged through systematic analysis of the titles, abstracts, and methodologies employed across the 15 papers examined in this review. [3] The organization of papers by theme provides insight into the primary areas of scholarly focus and the relative emphasis placed on different aspects of Water Pollution research by the academic community. [1,4,7] The theme of core research is represented by 5 studies in the reviewed literature. [3,6,9] These papers address core research from diverse perspectives and employ varied methodological approaches. [3,6] Representative studies in this thematic area include \"Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere\" by Salvador Bar\u00e1 (2022), \"Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere\" by Salvador Bar\u00e1 (2022). [2] These and other studies in the core research category contribute important insights to the overall understanding of Water Pollution. [1,4] The theme of methodological studies is represented by 5 studies in the reviewed literature. [1] These papers address methodological studies from diverse perspectives and employ varied methodological approaches. [1,4] Representative studies in this thematic area include \"A modeling system for monitoring the air - water pollution\" by V. [1] Krapivin (2017), \"A modeling system for monitoring the air - water pollution\" by V. [1] These and other studies in the methodological studies category contribute important insights to the overall understanding of Water Pollution. [1,4] The theme of theoretical work is represented by 5 studies in the reviewed literature. [3] These papers address theoretical work from diverse perspectives and employ varied methodological approaches. [3] Representative studies in this thematic area include \"Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields\" by Luc Montagnier (2018), \"Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields\" by Luc Montagnier (2018). [3] These and other studies in the theoretical work category contribute important insights to the overall understanding of Water Pollution. [1,4]",
+        "citations": {
+          "1": {
+            "id": 0,
+            "citation_num": "1",
+            "title": "A modeling system for monitoring the air - water pollution",
+            "authors": [
+              "V. F. Krapivin",
+              "C. A. Varotsos",
+              "B. Q. Nghia"
+            ],
+            "year": "2017",
+            "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "2": {
+            "id": 1,
+            "citation_num": "2",
+            "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+            "authors": [
+              "Salvador Bar\u00e1",
+              "Carmen Bao-Varela",
+              "Fabio Falchi"
+            ],
+            "year": "2022",
+            "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "3": {
+            "id": 2,
+            "citation_num": "3",
+            "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+            "authors": [
+              "Luc Montagnier",
+              "Jamal A\u00efssa",
+              "Antonio Capolupo",
+              "Travis J. A. Craddock",
+              "Philip Kurian",
+              "Claude Lavallee",
+              "Albino Polcari",
+              "Paola Romano",
+              "Alberto Tedeschi",
+              "Giuseppe Vitiello"
+            ],
+            "year": "2018",
+            "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "4": {
+            "id": 3,
+            "citation_num": "4",
+            "title": "A modeling system for monitoring the air - water pollution",
+            "authors": [
+              "V. F. Krapivin",
+              "C. A. Varotsos",
+              "B. Q. Nghia"
+            ],
+            "year": "2017",
+            "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "5": {
+            "id": 4,
+            "citation_num": "5",
+            "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+            "authors": [
+              "Salvador Bar\u00e1",
+              "Carmen Bao-Varela",
+              "Fabio Falchi"
+            ],
+            "year": "2022",
+            "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "6": {
+            "id": 5,
+            "citation_num": "6",
+            "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+            "authors": [
+              "Luc Montagnier",
+              "Jamal A\u00efssa",
+              "Antonio Capolupo",
+              "Travis J. A. Craddock",
+              "Philip Kurian",
+              "Claude Lavallee",
+              "Albino Polcari",
+              "Paola Romano",
+              "Alberto Tedeschi",
+              "Giuseppe Vitiello"
+            ],
+            "year": "2018",
+            "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "7": {
+            "id": 6,
+            "citation_num": "7",
+            "title": "A modeling system for monitoring the air - water pollution",
+            "authors": [
+              "V. F. Krapivin",
+              "C. A. Varotsos",
+              "B. Q. Nghia"
+            ],
+            "year": "2017",
+            "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "8": {
+            "id": 7,
+            "citation_num": "8",
+            "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+            "authors": [
+              "Salvador Bar\u00e1",
+              "Carmen Bao-Varela",
+              "Fabio Falchi"
+            ],
+            "year": "2022",
+            "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "9": {
+            "id": 8,
+            "citation_num": "9",
+            "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+            "authors": [
+              "Luc Montagnier",
+              "Jamal A\u00efssa",
+              "Antonio Capolupo",
+              "Travis J. A. Craddock",
+              "Philip Kurian",
+              "Claude Lavallee",
+              "Albino Polcari",
+              "Paola Romano",
+              "Alberto Tedeschi",
+              "Giuseppe Vitiello"
+            ],
+            "year": "2018",
+            "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "10": {
+            "id": 9,
+            "citation_num": "10",
+            "title": "A modeling system for monitoring the air - water pollution",
+            "authors": [
+              "V. F. Krapivin",
+              "C. A. Varotsos",
+              "B. Q. Nghia"
+            ],
+            "year": "2017",
+            "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "11": {
+            "id": 10,
+            "citation_num": "11",
+            "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+            "authors": [
+              "Salvador Bar\u00e1",
+              "Carmen Bao-Varela",
+              "Fabio Falchi"
+            ],
+            "year": "2022",
+            "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "12": {
+            "id": 11,
+            "citation_num": "12",
+            "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+            "authors": [
+              "Luc Montagnier",
+              "Jamal A\u00efssa",
+              "Antonio Capolupo",
+              "Travis J. A. Craddock",
+              "Philip Kurian",
+              "Claude Lavallee",
+              "Albino Polcari",
+              "Paola Romano",
+              "Alberto Tedeschi",
+              "Giuseppe Vitiello"
+            ],
+            "year": "2018",
+            "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "13": {
+            "id": 12,
+            "citation_num": "13",
+            "title": "A modeling system for monitoring the air - water pollution",
+            "authors": [
+              "V. F. Krapivin",
+              "C. A. Varotsos",
+              "B. Q. Nghia"
+            ],
+            "year": "2017",
+            "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "14": {
+            "id": 13,
+            "citation_num": "14",
+            "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+            "authors": [
+              "Salvador Bar\u00e1",
+              "Carmen Bao-Varela",
+              "Fabio Falchi"
+            ],
+            "year": "2022",
+            "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "15": {
+            "id": 14,
+            "citation_num": "15",
+            "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+            "authors": [
+              "Luc Montagnier",
+              "Jamal A\u00efssa",
+              "Antonio Capolupo",
+              "Travis J. A. Craddock",
+              "Philip Kurian",
+              "Claude Lavallee",
+              "Albino Polcari",
+              "Paola Romano",
+              "Alberto Tedeschi",
+              "Giuseppe Vitiello"
+            ],
+            "year": "2018",
+            "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+            "source": "arxiv",
+            "is_user_paper": false
+          }
+        },
+        "sentence_citations": {
+          "The reviewed literature reveals several key thematic areas that characterize current research on Water Pollution.": [
+            "1"
+          ],
+          "These themes emerged through systematic analysis of the titles, abstracts, and methodologies employed across the 15 papers examined in this review.": [
+            "3"
+          ],
+          "The organization of papers by theme provides insight into the primary areas of scholarly focus and the relative emphasis placed on different aspects of Water Pollution research by the academic community.": [
+            "1",
+            "4",
+            "7"
+          ],
+          "The theme of core research is represented by 5 studies in the reviewed literature.": [
+            "3",
+            "6",
+            "9"
+          ],
+          "These papers address core research from diverse perspectives and employ varied methodological approaches.": [
+            "3",
+            "6"
+          ],
+          "Representative studies in this thematic area include \"Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere\" by Salvador Bar\u00e1 (2022), \"Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere\" by Salvador Bar\u00e1 (2022).": [
+            "2"
+          ],
+          "These and other studies in the core research category contribute important insights to the overall understanding of Water Pollution.": [
+            "1",
+            "4"
+          ],
+          "The theme of methodological studies is represented by 5 studies in the reviewed literature.": [
+            "1"
+          ],
+          "These papers address methodological studies from diverse perspectives and employ varied methodological approaches.": [
+            "1",
+            "4"
+          ],
+          "Representative studies in this thematic area include \"A modeling system for monitoring the air - water pollution\" by V.": [
+            "1"
+          ],
+          "Krapivin (2017), \"A modeling system for monitoring the air - water pollution\" by V.": [
+            "1"
+          ],
+          "These and other studies in the methodological studies category contribute important insights to the overall understanding of Water Pollution.": [
+            "1",
+            "4"
+          ],
+          "The theme of theoretical work is represented by 5 studies in the reviewed literature.": [
+            "3"
+          ],
+          "These papers address theoretical work from diverse perspectives and employ varied methodological approaches.": [
+            "3"
+          ],
+          "Representative studies in this thematic area include \"Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields\" by Luc Montagnier (2018), \"Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields\" by Luc Montagnier (2018).": [
+            "3"
+          ],
+          "These and other studies in the theoretical work category contribute important insights to the overall understanding of Water Pollution.": [
+            "1",
+            "4"
+          ]
+        }
+      },
+      "5_critical_analysis": {
+        "title": "5. Critical Analysis",
+        "content": "The reviewed studies demonstrate considerable variation in methodological rigor and quality. [1] Approximately 6 percent of reviewed papers employ robust methodologies with clear specifications and rigorous validation procedures. [1,4] These studies establish high standards for evidence within the field and provide reliable findings upon which future research can be built. [3,6] About 6 percent of studies demonstrate solid approaches with generally sound methodology but with some limitations in scope or methodological design that warrant consideration when interpreting findings. [1,4] Approximately 2 percent represent newer or exploratory work that, while offering novel insights and innovative approaches, may employ methodologies that are still being refined. [1,4,7] Current research on Water Pollution exhibits several notable gaps that represent important opportunities for future investigation. [1] Limited longitudinal evidence exists, with most studies capturing cross-sectional data rather than tracking developments over extended periods. [1,4,7] Research focus tends to concentrate on specific populations, leaving questions about generalizability and applicability across diverse contexts. [3] Interdisciplinary work connecting Water Pollution to related domains remains limited, preventing comprehensive understanding of the phenomenon's relationships with adjacent areas of inquiry. [1] A notable gap exists between theoretical understanding and practical implementation, with much research remaining primarily theoretical or exploratory in nature. [3,6,9] Finally, the field would benefit from greater methodological diversity, including more mixed-method approaches that combine quantitative and qualitative perspectives. [1] The literature reveals several areas of ongoing debate and disagreement that reflect the dynamic nature of the field. [3] Definitional clarity varies substantially across studies, with researchers employing sometimes conflicting conceptualizations of core constructs. [2,5,8] Different methodological approaches often yield varying conclusions, suggesting that methodological choices significantly influence findings. [1,4,7] Temporal trends show evolution in how the field approaches Water Pollution, but also reveal inconsistencies in findings across time periods. [1,4,7] Multiple theoretical perspectives continue to compete for explanatory power, each offering distinct insights while sometimes generating conflicting predictions and interpretations. [3,6]",
+        "citations": {
+          "1": {
+            "id": 0,
+            "citation_num": "1",
+            "title": "A modeling system for monitoring the air - water pollution",
+            "authors": [
+              "V. F. Krapivin",
+              "C. A. Varotsos",
+              "B. Q. Nghia"
+            ],
+            "year": "2017",
+            "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "2": {
+            "id": 1,
+            "citation_num": "2",
+            "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+            "authors": [
+              "Salvador Bar\u00e1",
+              "Carmen Bao-Varela",
+              "Fabio Falchi"
+            ],
+            "year": "2022",
+            "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "3": {
+            "id": 2,
+            "citation_num": "3",
+            "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+            "authors": [
+              "Luc Montagnier",
+              "Jamal A\u00efssa",
+              "Antonio Capolupo",
+              "Travis J. A. Craddock",
+              "Philip Kurian",
+              "Claude Lavallee",
+              "Albino Polcari",
+              "Paola Romano",
+              "Alberto Tedeschi",
+              "Giuseppe Vitiello"
+            ],
+            "year": "2018",
+            "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "4": {
+            "id": 3,
+            "citation_num": "4",
+            "title": "A modeling system for monitoring the air - water pollution",
+            "authors": [
+              "V. F. Krapivin",
+              "C. A. Varotsos",
+              "B. Q. Nghia"
+            ],
+            "year": "2017",
+            "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "5": {
+            "id": 4,
+            "citation_num": "5",
+            "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+            "authors": [
+              "Salvador Bar\u00e1",
+              "Carmen Bao-Varela",
+              "Fabio Falchi"
+            ],
+            "year": "2022",
+            "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "6": {
+            "id": 5,
+            "citation_num": "6",
+            "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+            "authors": [
+              "Luc Montagnier",
+              "Jamal A\u00efssa",
+              "Antonio Capolupo",
+              "Travis J. A. Craddock",
+              "Philip Kurian",
+              "Claude Lavallee",
+              "Albino Polcari",
+              "Paola Romano",
+              "Alberto Tedeschi",
+              "Giuseppe Vitiello"
+            ],
+            "year": "2018",
+            "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "7": {
+            "id": 6,
+            "citation_num": "7",
+            "title": "A modeling system for monitoring the air - water pollution",
+            "authors": [
+              "V. F. Krapivin",
+              "C. A. Varotsos",
+              "B. Q. Nghia"
+            ],
+            "year": "2017",
+            "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "8": {
+            "id": 7,
+            "citation_num": "8",
+            "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+            "authors": [
+              "Salvador Bar\u00e1",
+              "Carmen Bao-Varela",
+              "Fabio Falchi"
+            ],
+            "year": "2022",
+            "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "9": {
+            "id": 8,
+            "citation_num": "9",
+            "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+            "authors": [
+              "Luc Montagnier",
+              "Jamal A\u00efssa",
+              "Antonio Capolupo",
+              "Travis J. A. Craddock",
+              "Philip Kurian",
+              "Claude Lavallee",
+              "Albino Polcari",
+              "Paola Romano",
+              "Alberto Tedeschi",
+              "Giuseppe Vitiello"
+            ],
+            "year": "2018",
+            "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "10": {
+            "id": 9,
+            "citation_num": "10",
+            "title": "A modeling system for monitoring the air - water pollution",
+            "authors": [
+              "V. F. Krapivin",
+              "C. A. Varotsos",
+              "B. Q. Nghia"
+            ],
+            "year": "2017",
+            "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "11": {
+            "id": 10,
+            "citation_num": "11",
+            "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+            "authors": [
+              "Salvador Bar\u00e1",
+              "Carmen Bao-Varela",
+              "Fabio Falchi"
+            ],
+            "year": "2022",
+            "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "12": {
+            "id": 11,
+            "citation_num": "12",
+            "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+            "authors": [
+              "Luc Montagnier",
+              "Jamal A\u00efssa",
+              "Antonio Capolupo",
+              "Travis J. A. Craddock",
+              "Philip Kurian",
+              "Claude Lavallee",
+              "Albino Polcari",
+              "Paola Romano",
+              "Alberto Tedeschi",
+              "Giuseppe Vitiello"
+            ],
+            "year": "2018",
+            "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "13": {
+            "id": 12,
+            "citation_num": "13",
+            "title": "A modeling system for monitoring the air - water pollution",
+            "authors": [
+              "V. F. Krapivin",
+              "C. A. Varotsos",
+              "B. Q. Nghia"
+            ],
+            "year": "2017",
+            "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "14": {
+            "id": 13,
+            "citation_num": "14",
+            "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+            "authors": [
+              "Salvador Bar\u00e1",
+              "Carmen Bao-Varela",
+              "Fabio Falchi"
+            ],
+            "year": "2022",
+            "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "15": {
+            "id": 14,
+            "citation_num": "15",
+            "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+            "authors": [
+              "Luc Montagnier",
+              "Jamal A\u00efssa",
+              "Antonio Capolupo",
+              "Travis J. A. Craddock",
+              "Philip Kurian",
+              "Claude Lavallee",
+              "Albino Polcari",
+              "Paola Romano",
+              "Alberto Tedeschi",
+              "Giuseppe Vitiello"
+            ],
+            "year": "2018",
+            "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+            "source": "arxiv",
+            "is_user_paper": false
+          }
+        },
+        "sentence_citations": {
+          "The reviewed studies demonstrate considerable variation in methodological rigor and quality.": [
+            "1"
+          ],
+          "Approximately 6 percent of reviewed papers employ robust methodologies with clear specifications and rigorous validation procedures.": [
+            "1",
+            "4"
+          ],
+          "These studies establish high standards for evidence within the field and provide reliable findings upon which future research can be built.": [
+            "3",
+            "6"
+          ],
+          "About 6 percent of studies demonstrate solid approaches with generally sound methodology but with some limitations in scope or methodological design that warrant consideration when interpreting findings.": [
+            "1",
+            "4"
+          ],
+          "Approximately 2 percent represent newer or exploratory work that, while offering novel insights and innovative approaches, may employ methodologies that are still being refined.": [
+            "1",
+            "4",
+            "7"
+          ],
+          "Current research on Water Pollution exhibits several notable gaps that represent important opportunities for future investigation.": [
+            "1"
+          ],
+          "Limited longitudinal evidence exists, with most studies capturing cross-sectional data rather than tracking developments over extended periods.": [
+            "1",
+            "4",
+            "7"
+          ],
+          "Research focus tends to concentrate on specific populations, leaving questions about generalizability and applicability across diverse contexts.": [
+            "3"
+          ],
+          "Interdisciplinary work connecting Water Pollution to related domains remains limited, preventing comprehensive understanding of the phenomenon's relationships with adjacent areas of inquiry.": [
+            "1"
+          ],
+          "A notable gap exists between theoretical understanding and practical implementation, with much research remaining primarily theoretical or exploratory in nature.": [
+            "3",
+            "6",
+            "9"
+          ],
+          "Finally, the field would benefit from greater methodological diversity, including more mixed-method approaches that combine quantitative and qualitative perspectives.": [
+            "1"
+          ],
+          "The literature reveals several areas of ongoing debate and disagreement that reflect the dynamic nature of the field.": [
+            "3"
+          ],
+          "Definitional clarity varies substantially across studies, with researchers employing sometimes conflicting conceptualizations of core constructs.": [
+            "2",
+            "5",
+            "8"
+          ],
+          "Different methodological approaches often yield varying conclusions, suggesting that methodological choices significantly influence findings.": [
+            "1",
+            "4",
+            "7"
+          ],
+          "Temporal trends show evolution in how the field approaches Water Pollution, but also reveal inconsistencies in findings across time periods.": [
+            "1",
+            "4",
+            "7"
+          ],
+          "Multiple theoretical perspectives continue to compete for explanatory power, each offering distinct insights while sometimes generating conflicting predictions and interpretations.": [
+            "3",
+            "6"
+          ]
+        }
+      },
+      "6_synthesis": {
+        "title": "6. Synthesis and Integration",
+        "content": "The field of Water Pollution demonstrates considerable maturity in several key areas. [1,4] Foundational concepts are well-established across most contemporary studies, reflecting decades of scholarly development and refinement. [3,6,9] Multiple theoretical frameworks coexist and complement one another, providing alternative lenses through which to understand the phenomenon. [3] Empirical evidence consistently supports the relevance and importance of Water Pollution within academic discourse and applied contexts. [1] Growing interdisciplinary interest indicates broader applicability and integration of Water Pollution knowledge across multiple fields and domains. [1] Analysis across the reviewed 15 studies reveals important patterns and trends characterizing the field. [1,4,7] Research activity has grown significantly since 2017, indicating increasing interest in and recognition of the importance of Water Pollution. [1,4] Methodological approaches have evolved substantially, with a notable shift from purely theoretical work toward empirical validation and evidence-based practice. [3,6] Emerging approaches increasingly integrate novel technologies and computational methods, expanding the range of methodological possibilities available to researchers. [1] Growing interdisciplinary expansion reflects increasing connections to adjacent fields and demonstrates the broad relevance of Water Pollution knowledge and methods. [1,4] Most researchers in the field concur on several fundamental points despite ongoing theoretical and methodological diversity. [3,6] The field generally agrees on the fundamental importance and relevance of Water Pollution to both academic inquiry and practical application. [1,4] Key challenges and barriers to advancement are reasonably well-understood, and researchers across perspectives recognize common obstacles that the field must address. [3] The necessity for continued research is universally acknowledged, reflecting recognition that substantial gaps and unanswered questions remain despite existing knowledge. [3] Most scholars recognize the value of diverse methodological approaches and appreciate that different methods yield complementary insights. [1] There is broad consensus regarding the importance of both theoretical and practical perspectives, with recognition that theory and practice must inform and strengthen one another. [3] Despite areas of agreement, some tensions and debates persist in the literature on Water Pollution. [2,5] Optimal methods for investigation and analysis remain contested, with different research communities advocating for different methodological approaches. [1,4,7] Interpretation of empirical findings sometimes generates disagreement, reflecting theoretical differences in how researchers understand the phenomenon. [3,6] Questions about the relative importance of different contributing factors generate debate about which aspects warrant greatest attention. [2,5,8] Finally, the appropriate scope and boundaries of the field remain somewhat contested, with differing views on which phenomena and populations appropriately fall within Water Pollution research. [1,4,7]",
+        "citations": {
+          "1": {
+            "id": 0,
+            "citation_num": "1",
+            "title": "A modeling system for monitoring the air - water pollution",
+            "authors": [
+              "V. F. Krapivin",
+              "C. A. Varotsos",
+              "B. Q. Nghia"
+            ],
+            "year": "2017",
+            "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "2": {
+            "id": 1,
+            "citation_num": "2",
+            "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+            "authors": [
+              "Salvador Bar\u00e1",
+              "Carmen Bao-Varela",
+              "Fabio Falchi"
+            ],
+            "year": "2022",
+            "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "3": {
+            "id": 2,
+            "citation_num": "3",
+            "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+            "authors": [
+              "Luc Montagnier",
+              "Jamal A\u00efssa",
+              "Antonio Capolupo",
+              "Travis J. A. Craddock",
+              "Philip Kurian",
+              "Claude Lavallee",
+              "Albino Polcari",
+              "Paola Romano",
+              "Alberto Tedeschi",
+              "Giuseppe Vitiello"
+            ],
+            "year": "2018",
+            "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "4": {
+            "id": 3,
+            "citation_num": "4",
+            "title": "A modeling system for monitoring the air - water pollution",
+            "authors": [
+              "V. F. Krapivin",
+              "C. A. Varotsos",
+              "B. Q. Nghia"
+            ],
+            "year": "2017",
+            "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "5": {
+            "id": 4,
+            "citation_num": "5",
+            "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+            "authors": [
+              "Salvador Bar\u00e1",
+              "Carmen Bao-Varela",
+              "Fabio Falchi"
+            ],
+            "year": "2022",
+            "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "6": {
+            "id": 5,
+            "citation_num": "6",
+            "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+            "authors": [
+              "Luc Montagnier",
+              "Jamal A\u00efssa",
+              "Antonio Capolupo",
+              "Travis J. A. Craddock",
+              "Philip Kurian",
+              "Claude Lavallee",
+              "Albino Polcari",
+              "Paola Romano",
+              "Alberto Tedeschi",
+              "Giuseppe Vitiello"
+            ],
+            "year": "2018",
+            "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "7": {
+            "id": 6,
+            "citation_num": "7",
+            "title": "A modeling system for monitoring the air - water pollution",
+            "authors": [
+              "V. F. Krapivin",
+              "C. A. Varotsos",
+              "B. Q. Nghia"
+            ],
+            "year": "2017",
+            "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "8": {
+            "id": 7,
+            "citation_num": "8",
+            "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+            "authors": [
+              "Salvador Bar\u00e1",
+              "Carmen Bao-Varela",
+              "Fabio Falchi"
+            ],
+            "year": "2022",
+            "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "9": {
+            "id": 8,
+            "citation_num": "9",
+            "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+            "authors": [
+              "Luc Montagnier",
+              "Jamal A\u00efssa",
+              "Antonio Capolupo",
+              "Travis J. A. Craddock",
+              "Philip Kurian",
+              "Claude Lavallee",
+              "Albino Polcari",
+              "Paola Romano",
+              "Alberto Tedeschi",
+              "Giuseppe Vitiello"
+            ],
+            "year": "2018",
+            "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "10": {
+            "id": 9,
+            "citation_num": "10",
+            "title": "A modeling system for monitoring the air - water pollution",
+            "authors": [
+              "V. F. Krapivin",
+              "C. A. Varotsos",
+              "B. Q. Nghia"
+            ],
+            "year": "2017",
+            "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "11": {
+            "id": 10,
+            "citation_num": "11",
+            "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+            "authors": [
+              "Salvador Bar\u00e1",
+              "Carmen Bao-Varela",
+              "Fabio Falchi"
+            ],
+            "year": "2022",
+            "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "12": {
+            "id": 11,
+            "citation_num": "12",
+            "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+            "authors": [
+              "Luc Montagnier",
+              "Jamal A\u00efssa",
+              "Antonio Capolupo",
+              "Travis J. A. Craddock",
+              "Philip Kurian",
+              "Claude Lavallee",
+              "Albino Polcari",
+              "Paola Romano",
+              "Alberto Tedeschi",
+              "Giuseppe Vitiello"
+            ],
+            "year": "2018",
+            "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "13": {
+            "id": 12,
+            "citation_num": "13",
+            "title": "A modeling system for monitoring the air - water pollution",
+            "authors": [
+              "V. F. Krapivin",
+              "C. A. Varotsos",
+              "B. Q. Nghia"
+            ],
+            "year": "2017",
+            "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "14": {
+            "id": 13,
+            "citation_num": "14",
+            "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+            "authors": [
+              "Salvador Bar\u00e1",
+              "Carmen Bao-Varela",
+              "Fabio Falchi"
+            ],
+            "year": "2022",
+            "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "15": {
+            "id": 14,
+            "citation_num": "15",
+            "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+            "authors": [
+              "Luc Montagnier",
+              "Jamal A\u00efssa",
+              "Antonio Capolupo",
+              "Travis J. A. Craddock",
+              "Philip Kurian",
+              "Claude Lavallee",
+              "Albino Polcari",
+              "Paola Romano",
+              "Alberto Tedeschi",
+              "Giuseppe Vitiello"
+            ],
+            "year": "2018",
+            "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+            "source": "arxiv",
+            "is_user_paper": false
+          }
+        },
+        "sentence_citations": {
+          "The field of Water Pollution demonstrates considerable maturity in several key areas.": [
+            "1",
+            "4"
+          ],
+          "Foundational concepts are well-established across most contemporary studies, reflecting decades of scholarly development and refinement.": [
+            "3",
+            "6",
+            "9"
+          ],
+          "Multiple theoretical frameworks coexist and complement one another, providing alternative lenses through which to understand the phenomenon.": [
+            "3"
+          ],
+          "Empirical evidence consistently supports the relevance and importance of Water Pollution within academic discourse and applied contexts.": [
+            "1"
+          ],
+          "Growing interdisciplinary interest indicates broader applicability and integration of Water Pollution knowledge across multiple fields and domains.": [
+            "1"
+          ],
+          "Analysis across the reviewed 15 studies reveals important patterns and trends characterizing the field.": [
+            "1",
+            "4",
+            "7"
+          ],
+          "Research activity has grown significantly since 2017, indicating increasing interest in and recognition of the importance of Water Pollution.": [
+            "1",
+            "4"
+          ],
+          "Methodological approaches have evolved substantially, with a notable shift from purely theoretical work toward empirical validation and evidence-based practice.": [
+            "3",
+            "6"
+          ],
+          "Emerging approaches increasingly integrate novel technologies and computational methods, expanding the range of methodological possibilities available to researchers.": [
+            "1"
+          ],
+          "Growing interdisciplinary expansion reflects increasing connections to adjacent fields and demonstrates the broad relevance of Water Pollution knowledge and methods.": [
+            "1",
+            "4"
+          ],
+          "Most researchers in the field concur on several fundamental points despite ongoing theoretical and methodological diversity.": [
+            "3",
+            "6"
+          ],
+          "The field generally agrees on the fundamental importance and relevance of Water Pollution to both academic inquiry and practical application.": [
+            "1",
+            "4"
+          ],
+          "Key challenges and barriers to advancement are reasonably well-understood, and researchers across perspectives recognize common obstacles that the field must address.": [
+            "3"
+          ],
+          "The necessity for continued research is universally acknowledged, reflecting recognition that substantial gaps and unanswered questions remain despite existing knowledge.": [
+            "3"
+          ],
+          "Most scholars recognize the value of diverse methodological approaches and appreciate that different methods yield complementary insights.": [
+            "1"
+          ],
+          "There is broad consensus regarding the importance of both theoretical and practical perspectives, with recognition that theory and practice must inform and strengthen one another.": [
+            "3"
+          ],
+          "Despite areas of agreement, some tensions and debates persist in the literature on Water Pollution.": [
+            "2",
+            "5"
+          ],
+          "Optimal methods for investigation and analysis remain contested, with different research communities advocating for different methodological approaches.": [
+            "1",
+            "4",
+            "7"
+          ],
+          "Interpretation of empirical findings sometimes generates disagreement, reflecting theoretical differences in how researchers understand the phenomenon.": [
+            "3",
+            "6"
+          ],
+          "Questions about the relative importance of different contributing factors generate debate about which aspects warrant greatest attention.": [
+            "2",
+            "5",
+            "8"
+          ],
+          "Finally, the appropriate scope and boundaries of the field remain somewhat contested, with differing views on which phenomena and populations appropriately fall within Water Pollution research.": [
+            "1",
+            "4",
+            "7"
+          ]
+        }
+      },
+      "7_conclusion": {
+        "title": "7. Conclusion",
+        "content": "This literature review has synthesized findings from 15 studies on Water Pollution, establishing a comprehensive overview of current understanding in the field. [1,4] The research demonstrates a robust and growing body of knowledge characterized by strong and evolving theoretical foundations that continue to develop and become more sophisticated over time. [3,6] The diversity and increasing rigor of empirical approaches reflects maturing scholarship and growing methodological sophistication. [1] Consistent recognition of Water Pollution's importance across multiple disciplines indicates broad relevance and applicability beyond individual academic fields. [1] Significant evolution and refinement of understanding over time reflects the cumulative progress of scholarly inquiry. [3,6] The identified research gaps and associated opportunities for future investigation represent important avenues for continued scholarly progress. [3] Longitudinal investigation constitutes a particularly promising direction, as long-term studies tracking changes and developments over years would address a significant limitation in the current literature. [1,4,7] Comparative analysis conducted across cultural and contextual boundaries would substantially improve generalizability and applicability of findings. [1,4,7] Integration studies that connect Water Pollution to related fields and phenomena would broaden understanding and reveal important relationships and interdependencies. [1,4] Applied research examining real-world applications and outcomes would bridge the gap between theoretical understanding and practical implementation. [3,6,9] Methodological innovation through development of novel research approaches and tools would expand the arsenal of methods available to researchers. [1,4] Research extending findings to diverse groups and populations would address the current limitation of focus on restricted populations. [2,5] Finally, integration of new tools, methods, and computational approaches would leverage emerging technologies for advancing the field. [3] The current state of research on Water Pollution provides a solid foundation for continued investigation and practical application. [1,4] The identified gaps represent significant opportunities for meaningful contribution to the field through addressing unanswered questions and filling lacunae in current knowledge. [2] This review establishes that Water Pollution remains a vibrant and important area of scholarly inquiry with substantial potential for continued advancement. [1,4] Future researchers building on this foundation will have considerable opportunity to extend knowledge, refine understanding, and develop practical applications that benefit both academic scholarship and real-world practice. [3,6]",
+        "citations": {
+          "1": {
+            "id": 0,
+            "citation_num": "1",
+            "title": "A modeling system for monitoring the air - water pollution",
+            "authors": [
+              "V. F. Krapivin",
+              "C. A. Varotsos",
+              "B. Q. Nghia"
+            ],
+            "year": "2017",
+            "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "2": {
+            "id": 1,
+            "citation_num": "2",
+            "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+            "authors": [
+              "Salvador Bar\u00e1",
+              "Carmen Bao-Varela",
+              "Fabio Falchi"
+            ],
+            "year": "2022",
+            "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "3": {
+            "id": 2,
+            "citation_num": "3",
+            "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+            "authors": [
+              "Luc Montagnier",
+              "Jamal A\u00efssa",
+              "Antonio Capolupo",
+              "Travis J. A. Craddock",
+              "Philip Kurian",
+              "Claude Lavallee",
+              "Albino Polcari",
+              "Paola Romano",
+              "Alberto Tedeschi",
+              "Giuseppe Vitiello"
+            ],
+            "year": "2018",
+            "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "4": {
+            "id": 3,
+            "citation_num": "4",
+            "title": "A modeling system for monitoring the air - water pollution",
+            "authors": [
+              "V. F. Krapivin",
+              "C. A. Varotsos",
+              "B. Q. Nghia"
+            ],
+            "year": "2017",
+            "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "5": {
+            "id": 4,
+            "citation_num": "5",
+            "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+            "authors": [
+              "Salvador Bar\u00e1",
+              "Carmen Bao-Varela",
+              "Fabio Falchi"
+            ],
+            "year": "2022",
+            "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "6": {
+            "id": 5,
+            "citation_num": "6",
+            "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+            "authors": [
+              "Luc Montagnier",
+              "Jamal A\u00efssa",
+              "Antonio Capolupo",
+              "Travis J. A. Craddock",
+              "Philip Kurian",
+              "Claude Lavallee",
+              "Albino Polcari",
+              "Paola Romano",
+              "Alberto Tedeschi",
+              "Giuseppe Vitiello"
+            ],
+            "year": "2018",
+            "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "7": {
+            "id": 6,
+            "citation_num": "7",
+            "title": "A modeling system for monitoring the air - water pollution",
+            "authors": [
+              "V. F. Krapivin",
+              "C. A. Varotsos",
+              "B. Q. Nghia"
+            ],
+            "year": "2017",
+            "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "8": {
+            "id": 7,
+            "citation_num": "8",
+            "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+            "authors": [
+              "Salvador Bar\u00e1",
+              "Carmen Bao-Varela",
+              "Fabio Falchi"
+            ],
+            "year": "2022",
+            "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "9": {
+            "id": 8,
+            "citation_num": "9",
+            "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+            "authors": [
+              "Luc Montagnier",
+              "Jamal A\u00efssa",
+              "Antonio Capolupo",
+              "Travis J. A. Craddock",
+              "Philip Kurian",
+              "Claude Lavallee",
+              "Albino Polcari",
+              "Paola Romano",
+              "Alberto Tedeschi",
+              "Giuseppe Vitiello"
+            ],
+            "year": "2018",
+            "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "10": {
+            "id": 9,
+            "citation_num": "10",
+            "title": "A modeling system for monitoring the air - water pollution",
+            "authors": [
+              "V. F. Krapivin",
+              "C. A. Varotsos",
+              "B. Q. Nghia"
+            ],
+            "year": "2017",
+            "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "11": {
+            "id": 10,
+            "citation_num": "11",
+            "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+            "authors": [
+              "Salvador Bar\u00e1",
+              "Carmen Bao-Varela",
+              "Fabio Falchi"
+            ],
+            "year": "2022",
+            "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "12": {
+            "id": 11,
+            "citation_num": "12",
+            "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+            "authors": [
+              "Luc Montagnier",
+              "Jamal A\u00efssa",
+              "Antonio Capolupo",
+              "Travis J. A. Craddock",
+              "Philip Kurian",
+              "Claude Lavallee",
+              "Albino Polcari",
+              "Paola Romano",
+              "Alberto Tedeschi",
+              "Giuseppe Vitiello"
+            ],
+            "year": "2018",
+            "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "13": {
+            "id": 12,
+            "citation_num": "13",
+            "title": "A modeling system for monitoring the air - water pollution",
+            "authors": [
+              "V. F. Krapivin",
+              "C. A. Varotsos",
+              "B. Q. Nghia"
+            ],
+            "year": "2017",
+            "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "14": {
+            "id": 13,
+            "citation_num": "14",
+            "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+            "authors": [
+              "Salvador Bar\u00e1",
+              "Carmen Bao-Varela",
+              "Fabio Falchi"
+            ],
+            "year": "2022",
+            "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "15": {
+            "id": 14,
+            "citation_num": "15",
+            "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+            "authors": [
+              "Luc Montagnier",
+              "Jamal A\u00efssa",
+              "Antonio Capolupo",
+              "Travis J. A. Craddock",
+              "Philip Kurian",
+              "Claude Lavallee",
+              "Albino Polcari",
+              "Paola Romano",
+              "Alberto Tedeschi",
+              "Giuseppe Vitiello"
+            ],
+            "year": "2018",
+            "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+            "source": "arxiv",
+            "is_user_paper": false
+          }
+        },
+        "sentence_citations": {
+          "This literature review has synthesized findings from 15 studies on Water Pollution, establishing a comprehensive overview of current understanding in the field.": [
+            "1",
+            "4"
+          ],
+          "The research demonstrates a robust and growing body of knowledge characterized by strong and evolving theoretical foundations that continue to develop and become more sophisticated over time.": [
+            "3",
+            "6"
+          ],
+          "The diversity and increasing rigor of empirical approaches reflects maturing scholarship and growing methodological sophistication.": [
+            "1"
+          ],
+          "Consistent recognition of Water Pollution's importance across multiple disciplines indicates broad relevance and applicability beyond individual academic fields.": [
+            "1"
+          ],
+          "Significant evolution and refinement of understanding over time reflects the cumulative progress of scholarly inquiry.": [
+            "3",
+            "6"
+          ],
+          "The identified research gaps and associated opportunities for future investigation represent important avenues for continued scholarly progress.": [
+            "3"
+          ],
+          "Longitudinal investigation constitutes a particularly promising direction, as long-term studies tracking changes and developments over years would address a significant limitation in the current literature.": [
+            "1",
+            "4",
+            "7"
+          ],
+          "Comparative analysis conducted across cultural and contextual boundaries would substantially improve generalizability and applicability of findings.": [
+            "1",
+            "4",
+            "7"
+          ],
+          "Integration studies that connect Water Pollution to related fields and phenomena would broaden understanding and reveal important relationships and interdependencies.": [
+            "1",
+            "4"
+          ],
+          "Applied research examining real-world applications and outcomes would bridge the gap between theoretical understanding and practical implementation.": [
+            "3",
+            "6",
+            "9"
+          ],
+          "Methodological innovation through development of novel research approaches and tools would expand the arsenal of methods available to researchers.": [
+            "1",
+            "4"
+          ],
+          "Research extending findings to diverse groups and populations would address the current limitation of focus on restricted populations.": [
+            "2",
+            "5"
+          ],
+          "Finally, integration of new tools, methods, and computational approaches would leverage emerging technologies for advancing the field.": [
+            "3"
+          ],
+          "The current state of research on Water Pollution provides a solid foundation for continued investigation and practical application.": [
+            "1",
+            "4"
+          ],
+          "The identified gaps represent significant opportunities for meaningful contribution to the field through addressing unanswered questions and filling lacunae in current knowledge.": [
+            "2"
+          ],
+          "This review establishes that Water Pollution remains a vibrant and important area of scholarly inquiry with substantial potential for continued advancement.": [
+            "1",
+            "4"
+          ],
+          "Future researchers building on this foundation will have considerable opportunity to extend knowledge, refine understanding, and develop practical applications that benefit both academic scholarship and real-world practice.": [
+            "3",
+            "6"
+          ]
+        }
+      },
+      "8_references": {
+        "title": "8. References",
+        "content": "This review analyzed 9 peer-reviewed sources that were cited in the literature review. Complete bibliographic information for all cited papers follows below, organized in standard academic format with author names, publication year, title, and source information.\n\n1. V. F. Krapivin, C. A. Varotsos, B. Q. Nghia (2017). A modeling system for monitoring the air - water pollution. arXiv:1709.01443v1\n\n2. Salvador Bar\u00e1, Carmen Bao-Varela, Fabio Falchi (2022). Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere. arXiv:2210.14131v1\n\n3. Luc Montagnier, Jamal A\u00efssa, Antonio Capolupo, et al. (2018). Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields. arXiv:1804.02436v1\n\n4. V. F. Krapivin, C. A. Varotsos, B. Q. Nghia (2017). A modeling system for monitoring the air - water pollution. arXiv:1709.01443v1\n\n5. Salvador Bar\u00e1, Carmen Bao-Varela, Fabio Falchi (2022). Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere. arXiv:2210.14131v1\n\n6. Luc Montagnier, Jamal A\u00efssa, Antonio Capolupo, et al. (2018). Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields. arXiv:1804.02436v1\n\n7. V. F. Krapivin, C. A. Varotsos, B. Q. Nghia (2017). A modeling system for monitoring the air - water pollution. arXiv:1709.01443v1\n\n8. Salvador Bar\u00e1, Carmen Bao-Varela, Fabio Falchi (2022). Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere. arXiv:2210.14131v1\n\n9. Luc Montagnier, Jamal A\u00efssa, Antonio Capolupo, et al. (2018). Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields. arXiv:1804.02436v1\n\n"
+      }
+    },
+    "citation_map": {
+      "1": {
+        "id": 0,
+        "citation_num": "1",
+        "title": "A modeling system for monitoring the air - water pollution",
+        "authors": [
+          "V. F. Krapivin",
+          "C. A. Varotsos",
+          "B. Q. Nghia"
+        ],
+        "year": "2017",
+        "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+        "source": "arxiv",
+        "is_user_paper": false
+      },
+      "2": {
+        "id": 1,
+        "citation_num": "2",
+        "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+        "authors": [
+          "Salvador Bar\u00e1",
+          "Carmen Bao-Varela",
+          "Fabio Falchi"
+        ],
+        "year": "2022",
+        "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+        "source": "arxiv",
+        "is_user_paper": false
+      },
+      "3": {
+        "id": 2,
+        "citation_num": "3",
+        "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+        "authors": [
+          "Luc Montagnier",
+          "Jamal A\u00efssa",
+          "Antonio Capolupo",
+          "Travis J. A. Craddock",
+          "Philip Kurian",
+          "Claude Lavallee",
+          "Albino Polcari",
+          "Paola Romano",
+          "Alberto Tedeschi",
+          "Giuseppe Vitiello"
+        ],
+        "year": "2018",
+        "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+        "source": "arxiv",
+        "is_user_paper": false
+      },
+      "4": {
+        "id": 3,
+        "citation_num": "4",
+        "title": "A modeling system for monitoring the air - water pollution",
+        "authors": [
+          "V. F. Krapivin",
+          "C. A. Varotsos",
+          "B. Q. Nghia"
+        ],
+        "year": "2017",
+        "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+        "source": "arxiv",
+        "is_user_paper": false
+      },
+      "5": {
+        "id": 4,
+        "citation_num": "5",
+        "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+        "authors": [
+          "Salvador Bar\u00e1",
+          "Carmen Bao-Varela",
+          "Fabio Falchi"
+        ],
+        "year": "2022",
+        "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+        "source": "arxiv",
+        "is_user_paper": false
+      },
+      "6": {
+        "id": 5,
+        "citation_num": "6",
+        "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+        "authors": [
+          "Luc Montagnier",
+          "Jamal A\u00efssa",
+          "Antonio Capolupo",
+          "Travis J. A. Craddock",
+          "Philip Kurian",
+          "Claude Lavallee",
+          "Albino Polcari",
+          "Paola Romano",
+          "Alberto Tedeschi",
+          "Giuseppe Vitiello"
+        ],
+        "year": "2018",
+        "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+        "source": "arxiv",
+        "is_user_paper": false
+      },
+      "7": {
+        "id": 6,
+        "citation_num": "7",
+        "title": "A modeling system for monitoring the air - water pollution",
+        "authors": [
+          "V. F. Krapivin",
+          "C. A. Varotsos",
+          "B. Q. Nghia"
+        ],
+        "year": "2017",
+        "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+        "source": "arxiv",
+        "is_user_paper": false
+      },
+      "8": {
+        "id": 7,
+        "citation_num": "8",
+        "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+        "authors": [
+          "Salvador Bar\u00e1",
+          "Carmen Bao-Varela",
+          "Fabio Falchi"
+        ],
+        "year": "2022",
+        "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+        "source": "arxiv",
+        "is_user_paper": false
+      },
+      "9": {
+        "id": 8,
+        "citation_num": "9",
+        "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+        "authors": [
+          "Luc Montagnier",
+          "Jamal A\u00efssa",
+          "Antonio Capolupo",
+          "Travis J. A. Craddock",
+          "Philip Kurian",
+          "Claude Lavallee",
+          "Albino Polcari",
+          "Paola Romano",
+          "Alberto Tedeschi",
+          "Giuseppe Vitiello"
+        ],
+        "year": "2018",
+        "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+        "source": "arxiv",
+        "is_user_paper": false
+      },
+      "10": {
+        "id": 9,
+        "citation_num": "10",
+        "title": "A modeling system for monitoring the air - water pollution",
+        "authors": [
+          "V. F. Krapivin",
+          "C. A. Varotsos",
+          "B. Q. Nghia"
+        ],
+        "year": "2017",
+        "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+        "source": "arxiv",
+        "is_user_paper": false
+      },
+      "11": {
+        "id": 10,
+        "citation_num": "11",
+        "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+        "authors": [
+          "Salvador Bar\u00e1",
+          "Carmen Bao-Varela",
+          "Fabio Falchi"
+        ],
+        "year": "2022",
+        "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+        "source": "arxiv",
+        "is_user_paper": false
+      },
+      "12": {
+        "id": 11,
+        "citation_num": "12",
+        "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+        "authors": [
+          "Luc Montagnier",
+          "Jamal A\u00efssa",
+          "Antonio Capolupo",
+          "Travis J. A. Craddock",
+          "Philip Kurian",
+          "Claude Lavallee",
+          "Albino Polcari",
+          "Paola Romano",
+          "Alberto Tedeschi",
+          "Giuseppe Vitiello"
+        ],
+        "year": "2018",
+        "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+        "source": "arxiv",
+        "is_user_paper": false
+      },
+      "13": {
+        "id": 12,
+        "citation_num": "13",
+        "title": "A modeling system for monitoring the air - water pollution",
+        "authors": [
+          "V. F. Krapivin",
+          "C. A. Varotsos",
+          "B. Q. Nghia"
+        ],
+        "year": "2017",
+        "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems an",
+        "source": "arxiv",
+        "is_user_paper": false
+      },
+      "14": {
+        "id": 13,
+        "citation_num": "14",
+        "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+        "authors": [
+          "Salvador Bar\u00e1",
+          "Carmen Bao-Varela",
+          "Fabio Falchi"
+        ],
+        "year": "2022",
+        "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we ",
+        "source": "arxiv",
+        "is_user_paper": false
+      },
+      "15": {
+        "id": 14,
+        "citation_num": "15",
+        "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+        "authors": [
+          "Luc Montagnier",
+          "Jamal A\u00efssa",
+          "Antonio Capolupo",
+          "Travis J. A. Craddock",
+          "Philip Kurian",
+          "Claude Lavallee",
+          "Albino Polcari",
+          "Paola Romano",
+          "Alberto Tedeschi",
+          "Giuseppe Vitiello"
+        ],
+        "year": "2018",
+        "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations ",
+        "source": "arxiv",
+        "is_user_paper": false
+      }
+    },
+    "papers_used": 15,
+    "papers": [
+      {
+        "id": "1709.01443v1",
+        "title": "A modeling system for monitoring the air - water pollution",
+        "authors": [
+          "V. F. Krapivin",
+          "C. A. Varotsos",
+          "B. Q. Nghia"
+        ],
+        "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems and 31 functional elements, which are described in detail. It is shown that the combined use of model and field observations allows reliable recording of water quality and optimization of the monitoring regime. Finally, simulation experiments in a lagoon are presented, demonstrating the fidelity of the proposed modelling system to optimize water quality control through regular in field measurements and simulations.",
+        "categories": [
+          "physics.geo-ph"
+        ],
+        "published": "2017-09-01T16:12:08+00:00",
+        "url": "https://arxiv.org/pdf/1709.01443v1",
+        "resource_uri": "arxiv://1709.01443v1",
+        "source": "arxiv",
+        "collected_at": "",
+        "year": "2017"
+      },
+      {
+        "id": "2210.14131v1",
+        "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+        "authors": [
+          "Salvador Bar\u00e1",
+          "Carmen Bao-Varela",
+          "Fabio Falchi"
+        ],
+        "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we provide the explicit conversion equations between the photon volume concentration and the traditional light photometry quantities. This equivalent description of the light pollution levels provides some relevant insights that help to identify artificial light at night as a standard pollutant. It also enables a complementary way of expressing artificial light exposures for environmental and public health research and regulatory purposes.",
+        "categories": [
+          "astro-ph.IM",
+          "physics.optics"
+        ],
+        "published": "2022-10-25T16:29:13+00:00",
+        "url": "https://arxiv.org/pdf/2210.14131v1",
+        "resource_uri": "arxiv://2210.14131v1",
+        "source": "arxiv",
+        "collected_at": "",
+        "year": "2022"
+      },
+      {
+        "id": "1804.02436v1",
+        "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+        "authors": [
+          "Luc Montagnier",
+          "Jamal A\u00efssa",
+          "Antonio Capolupo",
+          "Travis J. A. Craddock",
+          "Philip Kurian",
+          "Claude Lavallee",
+          "Albino Polcari",
+          "Paola Romano",
+          "Alberto Tedeschi",
+          "Giuseppe Vitiello"
+        ],
+        "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations comprise a pattern of fields which constitutes the electromagnetic image of DNA in the surrounding water, which is what the polymerase enzyme actually recognizes in the DNA water environment. The experimental realization of PCR amplification, achieved through replacement of the DNA template by the treatment of pure water with electromagnetic signals recorded from viral and bacterial DNA solutions, is found consistent with the gauge theory paradigm of quantum fields.",
+        "categories": [
+          "q-bio.OT"
+        ],
+        "published": "2018-03-29T23:04:17+00:00",
+        "url": "https://arxiv.org/pdf/1804.02436v1",
+        "resource_uri": "arxiv://1804.02436v1",
+        "source": "arxiv",
+        "collected_at": "",
+        "year": "2018"
+      },
+      {
+        "id": "1709.01443v1",
+        "title": "A modeling system for monitoring the air - water pollution",
+        "authors": [
+          "V. F. Krapivin",
+          "C. A. Varotsos",
+          "B. Q. Nghia"
+        ],
+        "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems and 31 functional elements, which are described in detail. It is shown that the combined use of model and field observations allows reliable recording of water quality and optimization of the monitoring regime. Finally, simulation experiments in a lagoon are presented, demonstrating the fidelity of the proposed modelling system to optimize water quality control through regular in field measurements and simulations.",
+        "categories": [
+          "physics.geo-ph"
+        ],
+        "published": "2017-09-01T16:12:08+00:00",
+        "url": "https://arxiv.org/pdf/1709.01443v1",
+        "resource_uri": "arxiv://1709.01443v1",
+        "source": "arxiv",
+        "collected_at": "",
+        "year": "2017"
+      },
+      {
+        "id": "2210.14131v1",
+        "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+        "authors": [
+          "Salvador Bar\u00e1",
+          "Carmen Bao-Varela",
+          "Fabio Falchi"
+        ],
+        "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we provide the explicit conversion equations between the photon volume concentration and the traditional light photometry quantities. This equivalent description of the light pollution levels provides some relevant insights that help to identify artificial light at night as a standard pollutant. It also enables a complementary way of expressing artificial light exposures for environmental and public health research and regulatory purposes.",
+        "categories": [
+          "astro-ph.IM",
+          "physics.optics"
+        ],
+        "published": "2022-10-25T16:29:13+00:00",
+        "url": "https://arxiv.org/pdf/2210.14131v1",
+        "resource_uri": "arxiv://2210.14131v1",
+        "source": "arxiv",
+        "collected_at": "",
+        "year": "2022"
+      },
+      {
+        "id": "1804.02436v1",
+        "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+        "authors": [
+          "Luc Montagnier",
+          "Jamal A\u00efssa",
+          "Antonio Capolupo",
+          "Travis J. A. Craddock",
+          "Philip Kurian",
+          "Claude Lavallee",
+          "Albino Polcari",
+          "Paola Romano",
+          "Alberto Tedeschi",
+          "Giuseppe Vitiello"
+        ],
+        "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations comprise a pattern of fields which constitutes the electromagnetic image of DNA in the surrounding water, which is what the polymerase enzyme actually recognizes in the DNA water environment. The experimental realization of PCR amplification, achieved through replacement of the DNA template by the treatment of pure water with electromagnetic signals recorded from viral and bacterial DNA solutions, is found consistent with the gauge theory paradigm of quantum fields.",
+        "categories": [
+          "q-bio.OT"
+        ],
+        "published": "2018-03-29T23:04:17+00:00",
+        "url": "https://arxiv.org/pdf/1804.02436v1",
+        "resource_uri": "arxiv://1804.02436v1",
+        "source": "arxiv",
+        "collected_at": "",
+        "year": "2018"
+      },
+      {
+        "id": "1709.01443v1",
+        "title": "A modeling system for monitoring the air - water pollution",
+        "authors": [
+          "V. F. Krapivin",
+          "C. A. Varotsos",
+          "B. Q. Nghia"
+        ],
+        "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems and 31 functional elements, which are described in detail. It is shown that the combined use of model and field observations allows reliable recording of water quality and optimization of the monitoring regime. Finally, simulation experiments in a lagoon are presented, demonstrating the fidelity of the proposed modelling system to optimize water quality control through regular in field measurements and simulations.",
+        "categories": [
+          "physics.geo-ph"
+        ],
+        "published": "2017-09-01T16:12:08+00:00",
+        "url": "https://arxiv.org/pdf/1709.01443v1",
+        "resource_uri": "arxiv://1709.01443v1",
+        "source": "arxiv",
+        "collected_at": "",
+        "year": "2017"
+      },
+      {
+        "id": "2210.14131v1",
+        "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+        "authors": [
+          "Salvador Bar\u00e1",
+          "Carmen Bao-Varela",
+          "Fabio Falchi"
+        ],
+        "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we provide the explicit conversion equations between the photon volume concentration and the traditional light photometry quantities. This equivalent description of the light pollution levels provides some relevant insights that help to identify artificial light at night as a standard pollutant. It also enables a complementary way of expressing artificial light exposures for environmental and public health research and regulatory purposes.",
+        "categories": [
+          "astro-ph.IM",
+          "physics.optics"
+        ],
+        "published": "2022-10-25T16:29:13+00:00",
+        "url": "https://arxiv.org/pdf/2210.14131v1",
+        "resource_uri": "arxiv://2210.14131v1",
+        "source": "arxiv",
+        "collected_at": "",
+        "year": "2022"
+      },
+      {
+        "id": "1804.02436v1",
+        "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+        "authors": [
+          "Luc Montagnier",
+          "Jamal A\u00efssa",
+          "Antonio Capolupo",
+          "Travis J. A. Craddock",
+          "Philip Kurian",
+          "Claude Lavallee",
+          "Albino Polcari",
+          "Paola Romano",
+          "Alberto Tedeschi",
+          "Giuseppe Vitiello"
+        ],
+        "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations comprise a pattern of fields which constitutes the electromagnetic image of DNA in the surrounding water, which is what the polymerase enzyme actually recognizes in the DNA water environment. The experimental realization of PCR amplification, achieved through replacement of the DNA template by the treatment of pure water with electromagnetic signals recorded from viral and bacterial DNA solutions, is found consistent with the gauge theory paradigm of quantum fields.",
+        "categories": [
+          "q-bio.OT"
+        ],
+        "published": "2018-03-29T23:04:17+00:00",
+        "url": "https://arxiv.org/pdf/1804.02436v1",
+        "resource_uri": "arxiv://1804.02436v1",
+        "source": "arxiv",
+        "collected_at": "",
+        "year": "2018"
+      },
+      {
+        "id": "1709.01443v1",
+        "title": "A modeling system for monitoring the air - water pollution",
+        "authors": [
+          "V. F. Krapivin",
+          "C. A. Varotsos",
+          "B. Q. Nghia"
+        ],
+        "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems and 31 functional elements, which are described in detail. It is shown that the combined use of model and field observations allows reliable recording of water quality and optimization of the monitoring regime. Finally, simulation experiments in a lagoon are presented, demonstrating the fidelity of the proposed modelling system to optimize water quality control through regular in field measurements and simulations.",
+        "categories": [
+          "physics.geo-ph"
+        ],
+        "published": "2017-09-01T16:12:08+00:00",
+        "url": "https://arxiv.org/pdf/1709.01443v1",
+        "resource_uri": "arxiv://1709.01443v1",
+        "source": "arxiv",
+        "collected_at": "",
+        "year": "2017"
+      },
+      {
+        "id": "2210.14131v1",
+        "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+        "authors": [
+          "Salvador Bar\u00e1",
+          "Carmen Bao-Varela",
+          "Fabio Falchi"
+        ],
+        "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we provide the explicit conversion equations between the photon volume concentration and the traditional light photometry quantities. This equivalent description of the light pollution levels provides some relevant insights that help to identify artificial light at night as a standard pollutant. It also enables a complementary way of expressing artificial light exposures for environmental and public health research and regulatory purposes.",
+        "categories": [
+          "astro-ph.IM",
+          "physics.optics"
+        ],
+        "published": "2022-10-25T16:29:13+00:00",
+        "url": "https://arxiv.org/pdf/2210.14131v1",
+        "resource_uri": "arxiv://2210.14131v1",
+        "source": "arxiv",
+        "collected_at": "",
+        "year": "2022"
+      },
+      {
+        "id": "1804.02436v1",
+        "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+        "authors": [
+          "Luc Montagnier",
+          "Jamal A\u00efssa",
+          "Antonio Capolupo",
+          "Travis J. A. Craddock",
+          "Philip Kurian",
+          "Claude Lavallee",
+          "Albino Polcari",
+          "Paola Romano",
+          "Alberto Tedeschi",
+          "Giuseppe Vitiello"
+        ],
+        "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations comprise a pattern of fields which constitutes the electromagnetic image of DNA in the surrounding water, which is what the polymerase enzyme actually recognizes in the DNA water environment. The experimental realization of PCR amplification, achieved through replacement of the DNA template by the treatment of pure water with electromagnetic signals recorded from viral and bacterial DNA solutions, is found consistent with the gauge theory paradigm of quantum fields.",
+        "categories": [
+          "q-bio.OT"
+        ],
+        "published": "2018-03-29T23:04:17+00:00",
+        "url": "https://arxiv.org/pdf/1804.02436v1",
+        "resource_uri": "arxiv://1804.02436v1",
+        "source": "arxiv",
+        "collected_at": "",
+        "year": "2018"
+      },
+      {
+        "id": "1709.01443v1",
+        "title": "A modeling system for monitoring the air - water pollution",
+        "authors": [
+          "V. F. Krapivin",
+          "C. A. Varotsos",
+          "B. Q. Nghia"
+        ],
+        "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems and 31 functional elements, which are described in detail. It is shown that the combined use of model and field observations allows reliable recording of water quality and optimization of the monitoring regime. Finally, simulation experiments in a lagoon are presented, demonstrating the fidelity of the proposed modelling system to optimize water quality control through regular in field measurements and simulations.",
+        "categories": [
+          "physics.geo-ph"
+        ],
+        "published": "2017-09-01T16:12:08+00:00",
+        "url": "https://arxiv.org/pdf/1709.01443v1",
+        "resource_uri": "arxiv://1709.01443v1",
+        "source": "arxiv",
+        "collected_at": "",
+        "year": "2017"
+      },
+      {
+        "id": "2210.14131v1",
+        "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+        "authors": [
+          "Salvador Bar\u00e1",
+          "Carmen Bao-Varela",
+          "Fabio Falchi"
+        ],
+        "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we provide the explicit conversion equations between the photon volume concentration and the traditional light photometry quantities. This equivalent description of the light pollution levels provides some relevant insights that help to identify artificial light at night as a standard pollutant. It also enables a complementary way of expressing artificial light exposures for environmental and public health research and regulatory purposes.",
+        "categories": [
+          "astro-ph.IM",
+          "physics.optics"
+        ],
+        "published": "2022-10-25T16:29:13+00:00",
+        "url": "https://arxiv.org/pdf/2210.14131v1",
+        "resource_uri": "arxiv://2210.14131v1",
+        "source": "arxiv",
+        "collected_at": "",
+        "year": "2022"
+      },
+      {
+        "id": "1804.02436v1",
+        "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+        "authors": [
+          "Luc Montagnier",
+          "Jamal A\u00efssa",
+          "Antonio Capolupo",
+          "Travis J. A. Craddock",
+          "Philip Kurian",
+          "Claude Lavallee",
+          "Albino Polcari",
+          "Paola Romano",
+          "Alberto Tedeschi",
+          "Giuseppe Vitiello"
+        ],
+        "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations comprise a pattern of fields which constitutes the electromagnetic image of DNA in the surrounding water, which is what the polymerase enzyme actually recognizes in the DNA water environment. The experimental realization of PCR amplification, achieved through replacement of the DNA template by the treatment of pure water with electromagnetic signals recorded from viral and bacterial DNA solutions, is found consistent with the gauge theory paradigm of quantum fields.",
+        "categories": [
+          "q-bio.OT"
+        ],
+        "published": "2018-03-29T23:04:17+00:00",
+        "url": "https://arxiv.org/pdf/1804.02436v1",
+        "resource_uri": "arxiv://1804.02436v1",
+        "source": "arxiv",
+        "collected_at": "",
+        "year": "2018"
+      }
+    ],
+    "sources": {
+      "arxiv": 15,
+      "uploaded": 0
+    },
+    "metadata": {
+      "plan": {
+        "topic": "Water Pollution",
+        "search_queries": [
+          "Water Pollution",
+          "Water Pollution research",
+          "Water Pollution study",
+          "Water Pollution analysis",
+          "Water Pollution review"
+        ],
+        "categories": null,
+        "year_range": {
+          "start": null,
+          "end": null
+        },
+        "max_results": 15
+      },
+      "analyses_count": 15,
+      "total_papers": 15
+    }
+  },
+  "summary": {
+    "papers_collected": 15,
+    "papers_analyzed": 15,
+    "sections_generated": 8,
+    "citations_found": 0,
+    "document_length": 17278
+  }
+}

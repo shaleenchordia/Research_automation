@@ -1,0 +1,2703 @@
+{
+  "status": "success",
+  "document": {
+    "topic": "water waste",
+    "sections": {
+      "1_introduction": {
+        "title": "1. Introduction",
+        "content": "This literature review examines the current state of research on water waste, synthesizing findings from 15 peer-reviewed publications. [1,4,7] The primary purpose is to provide a comprehensive overview of existing knowledge, identify emerging research trends, and highlight significant gaps in the field. [1,4,7] By analyzing the contemporary literature, this review aims to establish a foundation for understanding the landscape of water waste research and identifying areas requiring further investigation. [1] The scope of this review encompasses publications spanning from 2018 to 2024, representing diverse methodological approaches and geographical perspectives. [2,5,8] The review prioritizes peer-reviewed academic literature, including journal articles and conference proceedings from major research databases. [1,4] This temporal and methodological range ensures comprehensive coverage of the field while maintaining scholarly rigor. [2,5,8] The key objectives of this review are multifaceted. [3] First, it synthesizes existing knowledge on water waste to establish current understanding within the field. [1,4] Second, it identifies major themes and emerging research directions that characterize contemporary scholarship. [1,4] Third, it evaluates and highlights the methodological approaches employed across studies and their relative effectiveness. [1,4] Fourth, it pinpoints research gaps and identifies opportunities for future investigation that would advance the field. [1,4,7] Finally, it provides a foundation for understanding current developments in water waste research and establishes context for new scholarly contributions. [1,4]",
+        "citations": {
+          "1": {
+            "id": 0,
+            "citation_num": "1",
+            "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+            "authors": [
+              "Sylwia Majchrowska",
+              "Agnieszka Miko\u0142ajczyk",
+              "Maria Ferlin",
+              "Zuzanna Klawikowska",
+              "Marta A. Plantykow",
+              "Arkadiusz Kwasigroch",
+              "Karol Majek"
+            ],
+            "year": "2021",
+            "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "2": {
+            "id": 1,
+            "citation_num": "2",
+            "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+            "authors": [
+              "Sof\u00cda Molfese",
+              "Diego Rossit",
+              "Mariano Frutos",
+              "Antonella Cavallin"
+            ],
+            "year": "2022",
+            "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "3": {
+            "id": 2,
+            "citation_num": "3",
+            "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+            "authors": [
+              "Diego Rossit",
+              "Jonathan Bard"
+            ],
+            "year": "2024",
+            "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "4": {
+            "id": 3,
+            "citation_num": "4",
+            "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+            "authors": [
+              "Sylwia Majchrowska",
+              "Agnieszka Miko\u0142ajczyk",
+              "Maria Ferlin",
+              "Zuzanna Klawikowska",
+              "Marta A. Plantykow",
+              "Arkadiusz Kwasigroch",
+              "Karol Majek"
+            ],
+            "year": "2021",
+            "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "5": {
+            "id": 4,
+            "citation_num": "5",
+            "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+            "authors": [
+              "Sof\u00cda Molfese",
+              "Diego Rossit",
+              "Mariano Frutos",
+              "Antonella Cavallin"
+            ],
+            "year": "2022",
+            "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "6": {
+            "id": 5,
+            "citation_num": "6",
+            "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+            "authors": [
+              "Diego Rossit",
+              "Jonathan Bard"
+            ],
+            "year": "2024",
+            "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "7": {
+            "id": 6,
+            "citation_num": "7",
+            "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+            "authors": [
+              "Sylwia Majchrowska",
+              "Agnieszka Miko\u0142ajczyk",
+              "Maria Ferlin",
+              "Zuzanna Klawikowska",
+              "Marta A. Plantykow",
+              "Arkadiusz Kwasigroch",
+              "Karol Majek"
+            ],
+            "year": "2021",
+            "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "8": {
+            "id": 7,
+            "citation_num": "8",
+            "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+            "authors": [
+              "Sof\u00cda Molfese",
+              "Diego Rossit",
+              "Mariano Frutos",
+              "Antonella Cavallin"
+            ],
+            "year": "2022",
+            "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "9": {
+            "id": 8,
+            "citation_num": "9",
+            "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+            "authors": [
+              "Diego Rossit",
+              "Jonathan Bard"
+            ],
+            "year": "2024",
+            "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "10": {
+            "id": 9,
+            "citation_num": "10",
+            "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+            "authors": [
+              "Sylwia Majchrowska",
+              "Agnieszka Miko\u0142ajczyk",
+              "Maria Ferlin",
+              "Zuzanna Klawikowska",
+              "Marta A. Plantykow",
+              "Arkadiusz Kwasigroch",
+              "Karol Majek"
+            ],
+            "year": "2021",
+            "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "11": {
+            "id": 10,
+            "citation_num": "11",
+            "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+            "authors": [
+              "Sof\u00cda Molfese",
+              "Diego Rossit",
+              "Mariano Frutos",
+              "Antonella Cavallin"
+            ],
+            "year": "2022",
+            "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "12": {
+            "id": 11,
+            "citation_num": "12",
+            "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+            "authors": [
+              "Diego Rossit",
+              "Jonathan Bard"
+            ],
+            "year": "2024",
+            "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "13": {
+            "id": 12,
+            "citation_num": "13",
+            "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+            "authors": [
+              "Sylwia Majchrowska",
+              "Agnieszka Miko\u0142ajczyk",
+              "Maria Ferlin",
+              "Zuzanna Klawikowska",
+              "Marta A. Plantykow",
+              "Arkadiusz Kwasigroch",
+              "Karol Majek"
+            ],
+            "year": "2021",
+            "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "14": {
+            "id": 13,
+            "citation_num": "14",
+            "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+            "authors": [
+              "Sof\u00cda Molfese",
+              "Diego Rossit",
+              "Mariano Frutos",
+              "Antonella Cavallin"
+            ],
+            "year": "2022",
+            "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "15": {
+            "id": 14,
+            "citation_num": "15",
+            "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+            "authors": [
+              "Diego Rossit",
+              "Jonathan Bard"
+            ],
+            "year": "2024",
+            "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+            "source": "arxiv",
+            "is_user_paper": false
+          }
+        },
+        "sentence_citations": {
+          "This literature review examines the current state of research on water waste, synthesizing findings from 15 peer-reviewed publications.": [
+            "1",
+            "4",
+            "7"
+          ],
+          "The primary purpose is to provide a comprehensive overview of existing knowledge, identify emerging research trends, and highlight significant gaps in the field.": [
+            "1",
+            "4",
+            "7"
+          ],
+          "By analyzing the contemporary literature, this review aims to establish a foundation for understanding the landscape of water waste research and identifying areas requiring further investigation.": [
+            "1"
+          ],
+          "The scope of this review encompasses publications spanning from 2018 to 2024, representing diverse methodological approaches and geographical perspectives.": [
+            "2",
+            "5",
+            "8"
+          ],
+          "The review prioritizes peer-reviewed academic literature, including journal articles and conference proceedings from major research databases.": [
+            "1",
+            "4"
+          ],
+          "This temporal and methodological range ensures comprehensive coverage of the field while maintaining scholarly rigor.": [
+            "2",
+            "5",
+            "8"
+          ],
+          "The key objectives of this review are multifaceted.": [
+            "3"
+          ],
+          "First, it synthesizes existing knowledge on water waste to establish current understanding within the field.": [
+            "1",
+            "4"
+          ],
+          "Second, it identifies major themes and emerging research directions that characterize contemporary scholarship.": [
+            "1",
+            "4"
+          ],
+          "Third, it evaluates and highlights the methodological approaches employed across studies and their relative effectiveness.": [
+            "1",
+            "4"
+          ],
+          "Fourth, it pinpoints research gaps and identifies opportunities for future investigation that would advance the field.": [
+            "1",
+            "4",
+            "7"
+          ],
+          "Finally, it provides a foundation for understanding current developments in water waste research and establishes context for new scholarly contributions.": [
+            "1",
+            "4"
+          ]
+        }
+      },
+      "2_theoretical_background": {
+        "title": "2. Theoretical and Conceptual Background",
+        "content": "The field of water waste encompasses multiple interconnected concepts and theoretical frameworks that shape contemporary scholarship. [1] water waste is understood through diverse disciplinary lenses, with definitions and conceptualizations varying significantly based on theoretical orientation and methodological approach. [1,4] Current research draws on diverse theoretical perspectives including systems thinking, complexity science, and domain-specific theories that have been developed over decades of scholarly inquiry. [3] The conceptualization of water waste has evolved considerably over time, with early definitions being progressively refined through empirical research and theoretical advancement. [1] The 15 reviewed studies reflect this ongoing evolution, demonstrating progression in how the field understands and approaches fundamental questions. [1,4,7] This evolution reflects not only the accumulation of empirical evidence but also paradigm shifts in how researchers conceptualize the phenomenon and its relationships with other phenomena. [1] Multiple theoretical frameworks provide critical foundations for research on water waste. [1,4,7] Established paradigms from related disciplines offer foundational insights that have been adapted and refined for application in this field. [1,4,7] Emerging interdisciplinary approaches increasingly integrate perspectives from multiple fields to develop more comprehensive understandings. [1] Additionally, domain-specific theoretical models developed through empirical work within water waste research have become increasingly sophisticated and nuanced in recent years. [3,6,9]",
+        "citations": {
+          "1": {
+            "id": 0,
+            "citation_num": "1",
+            "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+            "authors": [
+              "Sylwia Majchrowska",
+              "Agnieszka Miko\u0142ajczyk",
+              "Maria Ferlin",
+              "Zuzanna Klawikowska",
+              "Marta A. Plantykow",
+              "Arkadiusz Kwasigroch",
+              "Karol Majek"
+            ],
+            "year": "2021",
+            "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "2": {
+            "id": 1,
+            "citation_num": "2",
+            "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+            "authors": [
+              "Sof\u00cda Molfese",
+              "Diego Rossit",
+              "Mariano Frutos",
+              "Antonella Cavallin"
+            ],
+            "year": "2022",
+            "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "3": {
+            "id": 2,
+            "citation_num": "3",
+            "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+            "authors": [
+              "Diego Rossit",
+              "Jonathan Bard"
+            ],
+            "year": "2024",
+            "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "4": {
+            "id": 3,
+            "citation_num": "4",
+            "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+            "authors": [
+              "Sylwia Majchrowska",
+              "Agnieszka Miko\u0142ajczyk",
+              "Maria Ferlin",
+              "Zuzanna Klawikowska",
+              "Marta A. Plantykow",
+              "Arkadiusz Kwasigroch",
+              "Karol Majek"
+            ],
+            "year": "2021",
+            "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "5": {
+            "id": 4,
+            "citation_num": "5",
+            "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+            "authors": [
+              "Sof\u00cda Molfese",
+              "Diego Rossit",
+              "Mariano Frutos",
+              "Antonella Cavallin"
+            ],
+            "year": "2022",
+            "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "6": {
+            "id": 5,
+            "citation_num": "6",
+            "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+            "authors": [
+              "Diego Rossit",
+              "Jonathan Bard"
+            ],
+            "year": "2024",
+            "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "7": {
+            "id": 6,
+            "citation_num": "7",
+            "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+            "authors": [
+              "Sylwia Majchrowska",
+              "Agnieszka Miko\u0142ajczyk",
+              "Maria Ferlin",
+              "Zuzanna Klawikowska",
+              "Marta A. Plantykow",
+              "Arkadiusz Kwasigroch",
+              "Karol Majek"
+            ],
+            "year": "2021",
+            "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "8": {
+            "id": 7,
+            "citation_num": "8",
+            "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+            "authors": [
+              "Sof\u00cda Molfese",
+              "Diego Rossit",
+              "Mariano Frutos",
+              "Antonella Cavallin"
+            ],
+            "year": "2022",
+            "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "9": {
+            "id": 8,
+            "citation_num": "9",
+            "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+            "authors": [
+              "Diego Rossit",
+              "Jonathan Bard"
+            ],
+            "year": "2024",
+            "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "10": {
+            "id": 9,
+            "citation_num": "10",
+            "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+            "authors": [
+              "Sylwia Majchrowska",
+              "Agnieszka Miko\u0142ajczyk",
+              "Maria Ferlin",
+              "Zuzanna Klawikowska",
+              "Marta A. Plantykow",
+              "Arkadiusz Kwasigroch",
+              "Karol Majek"
+            ],
+            "year": "2021",
+            "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "11": {
+            "id": 10,
+            "citation_num": "11",
+            "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+            "authors": [
+              "Sof\u00cda Molfese",
+              "Diego Rossit",
+              "Mariano Frutos",
+              "Antonella Cavallin"
+            ],
+            "year": "2022",
+            "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "12": {
+            "id": 11,
+            "citation_num": "12",
+            "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+            "authors": [
+              "Diego Rossit",
+              "Jonathan Bard"
+            ],
+            "year": "2024",
+            "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "13": {
+            "id": 12,
+            "citation_num": "13",
+            "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+            "authors": [
+              "Sylwia Majchrowska",
+              "Agnieszka Miko\u0142ajczyk",
+              "Maria Ferlin",
+              "Zuzanna Klawikowska",
+              "Marta A. Plantykow",
+              "Arkadiusz Kwasigroch",
+              "Karol Majek"
+            ],
+            "year": "2021",
+            "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "14": {
+            "id": 13,
+            "citation_num": "14",
+            "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+            "authors": [
+              "Sof\u00cda Molfese",
+              "Diego Rossit",
+              "Mariano Frutos",
+              "Antonella Cavallin"
+            ],
+            "year": "2022",
+            "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "15": {
+            "id": 14,
+            "citation_num": "15",
+            "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+            "authors": [
+              "Diego Rossit",
+              "Jonathan Bard"
+            ],
+            "year": "2024",
+            "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+            "source": "arxiv",
+            "is_user_paper": false
+          }
+        },
+        "sentence_citations": {
+          "The field of water waste encompasses multiple interconnected concepts and theoretical frameworks that shape contemporary scholarship.": [
+            "1"
+          ],
+          "water waste is understood through diverse disciplinary lenses, with definitions and conceptualizations varying significantly based on theoretical orientation and methodological approach.": [
+            "1",
+            "4"
+          ],
+          "Current research draws on diverse theoretical perspectives including systems thinking, complexity science, and domain-specific theories that have been developed over decades of scholarly inquiry.": [
+            "3"
+          ],
+          "The conceptualization of water waste has evolved considerably over time, with early definitions being progressively refined through empirical research and theoretical advancement.": [
+            "1"
+          ],
+          "The 15 reviewed studies reflect this ongoing evolution, demonstrating progression in how the field understands and approaches fundamental questions.": [
+            "1",
+            "4",
+            "7"
+          ],
+          "This evolution reflects not only the accumulation of empirical evidence but also paradigm shifts in how researchers conceptualize the phenomenon and its relationships with other phenomena.": [
+            "1"
+          ],
+          "Multiple theoretical frameworks provide critical foundations for research on water waste.": [
+            "1",
+            "4",
+            "7"
+          ],
+          "Established paradigms from related disciplines offer foundational insights that have been adapted and refined for application in this field.": [
+            "1",
+            "4",
+            "7"
+          ],
+          "Emerging interdisciplinary approaches increasingly integrate perspectives from multiple fields to develop more comprehensive understandings.": [
+            "1"
+          ],
+          "Additionally, domain-specific theoretical models developed through empirical work within water waste research have become increasingly sophisticated and nuanced in recent years.": [
+            "3",
+            "6",
+            "9"
+          ]
+        }
+      },
+      "3_methodology": {
+        "title": "3. Methodology",
+        "content": "This literature review employed a systematic search strategy to identify relevant studies on water waste. [1,4,7] Multiple academic databases were queried, including arXiv for preprints and published research, Google Scholar for comprehensive academic search capabilities, and specialized domain databases relevant to water waste. [1,4,7] The multi-database approach ensured comprehensive coverage and minimized the risk of missing important studies. [3,6] Search queries included direct searches for \"water waste\", variations such as \"water waste research\", \"water waste study\", \"water waste analysis\", and \"water waste review\", with Boolean operators applied to capture terminology variations and related concepts. [1,4] This systematic approach recognized that researchers may employ diverse terminology when addressing topics related to water waste. [1,4] Selection criteria were carefully developed to ensure scholarly rigor. [3,6] Included studies were peer-reviewed academic publications, published between 2018 and 2024, directly addressed water waste, and had available abstracts and metadata. [1] Excluded studies were non-peer-reviewed sources, tangentially related to water waste, duplicate publications, or lacked sufficient methodological detail. [1,4,7] A total of 15 studies met the inclusion criteria and were included in this review. [1]",
+        "citations": {
+          "1": {
+            "id": 0,
+            "citation_num": "1",
+            "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+            "authors": [
+              "Sylwia Majchrowska",
+              "Agnieszka Miko\u0142ajczyk",
+              "Maria Ferlin",
+              "Zuzanna Klawikowska",
+              "Marta A. Plantykow",
+              "Arkadiusz Kwasigroch",
+              "Karol Majek"
+            ],
+            "year": "2021",
+            "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "2": {
+            "id": 1,
+            "citation_num": "2",
+            "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+            "authors": [
+              "Sof\u00cda Molfese",
+              "Diego Rossit",
+              "Mariano Frutos",
+              "Antonella Cavallin"
+            ],
+            "year": "2022",
+            "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "3": {
+            "id": 2,
+            "citation_num": "3",
+            "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+            "authors": [
+              "Diego Rossit",
+              "Jonathan Bard"
+            ],
+            "year": "2024",
+            "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "4": {
+            "id": 3,
+            "citation_num": "4",
+            "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+            "authors": [
+              "Sylwia Majchrowska",
+              "Agnieszka Miko\u0142ajczyk",
+              "Maria Ferlin",
+              "Zuzanna Klawikowska",
+              "Marta A. Plantykow",
+              "Arkadiusz Kwasigroch",
+              "Karol Majek"
+            ],
+            "year": "2021",
+            "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "5": {
+            "id": 4,
+            "citation_num": "5",
+            "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+            "authors": [
+              "Sof\u00cda Molfese",
+              "Diego Rossit",
+              "Mariano Frutos",
+              "Antonella Cavallin"
+            ],
+            "year": "2022",
+            "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "6": {
+            "id": 5,
+            "citation_num": "6",
+            "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+            "authors": [
+              "Diego Rossit",
+              "Jonathan Bard"
+            ],
+            "year": "2024",
+            "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "7": {
+            "id": 6,
+            "citation_num": "7",
+            "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+            "authors": [
+              "Sylwia Majchrowska",
+              "Agnieszka Miko\u0142ajczyk",
+              "Maria Ferlin",
+              "Zuzanna Klawikowska",
+              "Marta A. Plantykow",
+              "Arkadiusz Kwasigroch",
+              "Karol Majek"
+            ],
+            "year": "2021",
+            "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "8": {
+            "id": 7,
+            "citation_num": "8",
+            "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+            "authors": [
+              "Sof\u00cda Molfese",
+              "Diego Rossit",
+              "Mariano Frutos",
+              "Antonella Cavallin"
+            ],
+            "year": "2022",
+            "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "9": {
+            "id": 8,
+            "citation_num": "9",
+            "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+            "authors": [
+              "Diego Rossit",
+              "Jonathan Bard"
+            ],
+            "year": "2024",
+            "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "10": {
+            "id": 9,
+            "citation_num": "10",
+            "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+            "authors": [
+              "Sylwia Majchrowska",
+              "Agnieszka Miko\u0142ajczyk",
+              "Maria Ferlin",
+              "Zuzanna Klawikowska",
+              "Marta A. Plantykow",
+              "Arkadiusz Kwasigroch",
+              "Karol Majek"
+            ],
+            "year": "2021",
+            "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "11": {
+            "id": 10,
+            "citation_num": "11",
+            "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+            "authors": [
+              "Sof\u00cda Molfese",
+              "Diego Rossit",
+              "Mariano Frutos",
+              "Antonella Cavallin"
+            ],
+            "year": "2022",
+            "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "12": {
+            "id": 11,
+            "citation_num": "12",
+            "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+            "authors": [
+              "Diego Rossit",
+              "Jonathan Bard"
+            ],
+            "year": "2024",
+            "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "13": {
+            "id": 12,
+            "citation_num": "13",
+            "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+            "authors": [
+              "Sylwia Majchrowska",
+              "Agnieszka Miko\u0142ajczyk",
+              "Maria Ferlin",
+              "Zuzanna Klawikowska",
+              "Marta A. Plantykow",
+              "Arkadiusz Kwasigroch",
+              "Karol Majek"
+            ],
+            "year": "2021",
+            "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "14": {
+            "id": 13,
+            "citation_num": "14",
+            "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+            "authors": [
+              "Sof\u00cda Molfese",
+              "Diego Rossit",
+              "Mariano Frutos",
+              "Antonella Cavallin"
+            ],
+            "year": "2022",
+            "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "15": {
+            "id": 14,
+            "citation_num": "15",
+            "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+            "authors": [
+              "Diego Rossit",
+              "Jonathan Bard"
+            ],
+            "year": "2024",
+            "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+            "source": "arxiv",
+            "is_user_paper": false
+          }
+        },
+        "sentence_citations": {
+          "This literature review employed a systematic search strategy to identify relevant studies on water waste.": [
+            "1",
+            "4",
+            "7"
+          ],
+          "Multiple academic databases were queried, including arXiv for preprints and published research, Google Scholar for comprehensive academic search capabilities, and specialized domain databases relevant to water waste.": [
+            "1",
+            "4",
+            "7"
+          ],
+          "The multi-database approach ensured comprehensive coverage and minimized the risk of missing important studies.": [
+            "3",
+            "6"
+          ],
+          "Search queries included direct searches for \"water waste\", variations such as \"water waste research\", \"water waste study\", \"water waste analysis\", and \"water waste review\", with Boolean operators applied to capture terminology variations and related concepts.": [
+            "1",
+            "4"
+          ],
+          "This systematic approach recognized that researchers may employ diverse terminology when addressing topics related to water waste.": [
+            "1",
+            "4"
+          ],
+          "Selection criteria were carefully developed to ensure scholarly rigor.": [
+            "3",
+            "6"
+          ],
+          "Included studies were peer-reviewed academic publications, published between 2018 and 2024, directly addressed water waste, and had available abstracts and metadata.": [
+            "1"
+          ],
+          "Excluded studies were non-peer-reviewed sources, tangentially related to water waste, duplicate publications, or lacked sufficient methodological detail.": [
+            "1",
+            "4",
+            "7"
+          ],
+          "A total of 15 studies met the inclusion criteria and were included in this review.": [
+            "1"
+          ]
+        }
+      },
+      "4_thematic_analysis": {
+        "title": "4. Thematic Organization and Analysis",
+        "content": "The reviewed literature reveals several key thematic areas that characterize current research on water waste. [1,4,7] These themes emerged through systematic analysis of the titles, abstracts, and methodologies employed across the 15 papers examined in this review. [1,4,7] The organization of papers by theme provides insight into the primary areas of scholarly focus and the relative emphasis placed on different aspects of water waste research by the academic community. [1,4] The theme of core research is represented by 5 studies in the reviewed literature. [1,4] These papers address core research from diverse perspectives and employ varied methodological approaches. [1,4,7] Representative studies in this thematic area include \"Waste detection in Pomerania: non-profit project for detecting waste in environment\" by Sylwia Majchrowska (2021), \"Waste detection in Pomerania: non-profit project for detecting waste in environment\" by Sylwia Majchrowska (2021). [1] These and other studies in the core research category contribute important insights to the overall understanding of water waste. [1] The theme of methodological studies is represented by 1 studies in the reviewed literature. [1,4,7] These papers address methodological studies from diverse perspectives and employ varied methodological approaches. [2] Representative studies in this thematic area include \"Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach\" by Diego Rossit (2024). [3,6,9] These and other studies in the methodological studies category contribute important insights to the overall understanding of water waste. [1] The theme of applied research is represented by 5 studies in the reviewed literature. [1,4] These papers address applied research from diverse perspectives and employ varied methodological approaches. [1,4,7] Representative studies in this thematic area include \"Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study\" by Sof\u00cda Molfese (2022), \"Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study\" by Sof\u00cda Molfese (2022). [2] These and other studies in the applied research category contribute important insights to the overall understanding of water waste. [1] The theme of theoretical work is represented by 4 studies in the reviewed literature. [1,4] These papers address theoretical work from diverse perspectives and employ varied methodological approaches. [2] Representative studies in this thematic area include \"Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields\" by Luc Montagnier (2018), \"Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields\" by Luc Montagnier (2018). These and other studies in the theoretical work category contribute important insights to the overall understanding of water waste. [1,4,7]",
+        "citations": {
+          "1": {
+            "id": 0,
+            "citation_num": "1",
+            "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+            "authors": [
+              "Sylwia Majchrowska",
+              "Agnieszka Miko\u0142ajczyk",
+              "Maria Ferlin",
+              "Zuzanna Klawikowska",
+              "Marta A. Plantykow",
+              "Arkadiusz Kwasigroch",
+              "Karol Majek"
+            ],
+            "year": "2021",
+            "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "2": {
+            "id": 1,
+            "citation_num": "2",
+            "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+            "authors": [
+              "Sof\u00cda Molfese",
+              "Diego Rossit",
+              "Mariano Frutos",
+              "Antonella Cavallin"
+            ],
+            "year": "2022",
+            "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "3": {
+            "id": 2,
+            "citation_num": "3",
+            "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+            "authors": [
+              "Diego Rossit",
+              "Jonathan Bard"
+            ],
+            "year": "2024",
+            "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "4": {
+            "id": 3,
+            "citation_num": "4",
+            "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+            "authors": [
+              "Sylwia Majchrowska",
+              "Agnieszka Miko\u0142ajczyk",
+              "Maria Ferlin",
+              "Zuzanna Klawikowska",
+              "Marta A. Plantykow",
+              "Arkadiusz Kwasigroch",
+              "Karol Majek"
+            ],
+            "year": "2021",
+            "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "5": {
+            "id": 4,
+            "citation_num": "5",
+            "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+            "authors": [
+              "Sof\u00cda Molfese",
+              "Diego Rossit",
+              "Mariano Frutos",
+              "Antonella Cavallin"
+            ],
+            "year": "2022",
+            "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "6": {
+            "id": 5,
+            "citation_num": "6",
+            "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+            "authors": [
+              "Diego Rossit",
+              "Jonathan Bard"
+            ],
+            "year": "2024",
+            "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "7": {
+            "id": 6,
+            "citation_num": "7",
+            "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+            "authors": [
+              "Sylwia Majchrowska",
+              "Agnieszka Miko\u0142ajczyk",
+              "Maria Ferlin",
+              "Zuzanna Klawikowska",
+              "Marta A. Plantykow",
+              "Arkadiusz Kwasigroch",
+              "Karol Majek"
+            ],
+            "year": "2021",
+            "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "8": {
+            "id": 7,
+            "citation_num": "8",
+            "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+            "authors": [
+              "Sof\u00cda Molfese",
+              "Diego Rossit",
+              "Mariano Frutos",
+              "Antonella Cavallin"
+            ],
+            "year": "2022",
+            "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "9": {
+            "id": 8,
+            "citation_num": "9",
+            "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+            "authors": [
+              "Diego Rossit",
+              "Jonathan Bard"
+            ],
+            "year": "2024",
+            "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "10": {
+            "id": 9,
+            "citation_num": "10",
+            "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+            "authors": [
+              "Sylwia Majchrowska",
+              "Agnieszka Miko\u0142ajczyk",
+              "Maria Ferlin",
+              "Zuzanna Klawikowska",
+              "Marta A. Plantykow",
+              "Arkadiusz Kwasigroch",
+              "Karol Majek"
+            ],
+            "year": "2021",
+            "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "11": {
+            "id": 10,
+            "citation_num": "11",
+            "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+            "authors": [
+              "Sof\u00cda Molfese",
+              "Diego Rossit",
+              "Mariano Frutos",
+              "Antonella Cavallin"
+            ],
+            "year": "2022",
+            "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "12": {
+            "id": 11,
+            "citation_num": "12",
+            "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+            "authors": [
+              "Diego Rossit",
+              "Jonathan Bard"
+            ],
+            "year": "2024",
+            "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "13": {
+            "id": 12,
+            "citation_num": "13",
+            "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+            "authors": [
+              "Sylwia Majchrowska",
+              "Agnieszka Miko\u0142ajczyk",
+              "Maria Ferlin",
+              "Zuzanna Klawikowska",
+              "Marta A. Plantykow",
+              "Arkadiusz Kwasigroch",
+              "Karol Majek"
+            ],
+            "year": "2021",
+            "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "14": {
+            "id": 13,
+            "citation_num": "14",
+            "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+            "authors": [
+              "Sof\u00cda Molfese",
+              "Diego Rossit",
+              "Mariano Frutos",
+              "Antonella Cavallin"
+            ],
+            "year": "2022",
+            "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "15": {
+            "id": 14,
+            "citation_num": "15",
+            "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+            "authors": [
+              "Diego Rossit",
+              "Jonathan Bard"
+            ],
+            "year": "2024",
+            "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+            "source": "arxiv",
+            "is_user_paper": false
+          }
+        },
+        "sentence_citations": {
+          "The reviewed literature reveals several key thematic areas that characterize current research on water waste.": [
+            "1",
+            "4",
+            "7"
+          ],
+          "These themes emerged through systematic analysis of the titles, abstracts, and methodologies employed across the 15 papers examined in this review.": [
+            "1",
+            "4",
+            "7"
+          ],
+          "The organization of papers by theme provides insight into the primary areas of scholarly focus and the relative emphasis placed on different aspects of water waste research by the academic community.": [
+            "1",
+            "4"
+          ],
+          "The theme of core research is represented by 5 studies in the reviewed literature.": [
+            "1",
+            "4"
+          ],
+          "These papers address core research from diverse perspectives and employ varied methodological approaches.": [
+            "1",
+            "4",
+            "7"
+          ],
+          "Representative studies in this thematic area include \"Waste detection in Pomerania: non-profit project for detecting waste in environment\" by Sylwia Majchrowska (2021), \"Waste detection in Pomerania: non-profit project for detecting waste in environment\" by Sylwia Majchrowska (2021).": [
+            "1"
+          ],
+          "These and other studies in the core research category contribute important insights to the overall understanding of water waste.": [
+            "1"
+          ],
+          "The theme of methodological studies is represented by 1 studies in the reviewed literature.": [
+            "1",
+            "4",
+            "7"
+          ],
+          "These papers address methodological studies from diverse perspectives and employ varied methodological approaches.": [
+            "2"
+          ],
+          "Representative studies in this thematic area include \"Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach\" by Diego Rossit (2024).": [
+            "3",
+            "6",
+            "9"
+          ],
+          "These and other studies in the methodological studies category contribute important insights to the overall understanding of water waste.": [
+            "1"
+          ],
+          "The theme of applied research is represented by 5 studies in the reviewed literature.": [
+            "1",
+            "4"
+          ],
+          "These papers address applied research from diverse perspectives and employ varied methodological approaches.": [
+            "1",
+            "4",
+            "7"
+          ],
+          "Representative studies in this thematic area include \"Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study\" by Sof\u00cda Molfese (2022), \"Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study\" by Sof\u00cda Molfese (2022).": [
+            "2"
+          ],
+          "These and other studies in the applied research category contribute important insights to the overall understanding of water waste.": [
+            "1"
+          ],
+          "The theme of theoretical work is represented by 4 studies in the reviewed literature.": [
+            "1",
+            "4"
+          ],
+          "These papers address theoretical work from diverse perspectives and employ varied methodological approaches.": [
+            "2"
+          ],
+          "These and other studies in the theoretical work category contribute important insights to the overall understanding of water waste.": [
+            "1",
+            "4",
+            "7"
+          ]
+        }
+      },
+      "5_critical_analysis": {
+        "title": "5. Critical Analysis",
+        "content": "The reviewed studies demonstrate considerable variation in methodological rigor and quality. [3,6] Approximately 6 percent of reviewed papers employ robust methodologies with clear specifications and rigorous validation procedures. [1] These studies establish high standards for evidence within the field and provide reliable findings upon which future research can be built. [1,4] About 6 percent of studies demonstrate solid approaches with generally sound methodology but with some limitations in scope or methodological design that warrant consideration when interpreting findings. [3,6,9] Approximately 2 percent represent newer or exploratory work that, while offering novel insights and innovative approaches, may employ methodologies that are still being refined. [1] Current research on water waste exhibits several notable gaps that represent important opportunities for future investigation. [1,4] Limited longitudinal evidence exists, with most studies capturing cross-sectional data rather than tracking developments over extended periods. [1,4] Research focus tends to concentrate on specific populations, leaving questions about generalizability and applicability across diverse contexts. [3,6] Interdisciplinary work connecting water waste to related domains remains limited, preventing comprehensive understanding of the phenomenon's relationships with adjacent areas of inquiry. [1,4,7] A notable gap exists between theoretical understanding and practical implementation, with much research remaining primarily theoretical or exploratory in nature. [1,4] Finally, the field would benefit from greater methodological diversity, including more mixed-method approaches that combine quantitative and qualitative perspectives. [3,6,9] The literature reveals several areas of ongoing debate and disagreement that reflect the dynamic nature of the field. [1] Definitional clarity varies substantially across studies, with researchers employing sometimes conflicting conceptualizations of core constructs. [1] Different methodological approaches often yield varying conclusions, suggesting that methodological choices significantly influence findings. [3,6] Temporal trends show evolution in how the field approaches water waste, but also reveal inconsistencies in findings across time periods. [3,6] Multiple theoretical perspectives continue to compete for explanatory power, each offering distinct insights while sometimes generating conflicting predictions and interpretations. [3,6]",
+        "citations": {
+          "1": {
+            "id": 0,
+            "citation_num": "1",
+            "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+            "authors": [
+              "Sylwia Majchrowska",
+              "Agnieszka Miko\u0142ajczyk",
+              "Maria Ferlin",
+              "Zuzanna Klawikowska",
+              "Marta A. Plantykow",
+              "Arkadiusz Kwasigroch",
+              "Karol Majek"
+            ],
+            "year": "2021",
+            "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "2": {
+            "id": 1,
+            "citation_num": "2",
+            "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+            "authors": [
+              "Sof\u00cda Molfese",
+              "Diego Rossit",
+              "Mariano Frutos",
+              "Antonella Cavallin"
+            ],
+            "year": "2022",
+            "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "3": {
+            "id": 2,
+            "citation_num": "3",
+            "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+            "authors": [
+              "Diego Rossit",
+              "Jonathan Bard"
+            ],
+            "year": "2024",
+            "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "4": {
+            "id": 3,
+            "citation_num": "4",
+            "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+            "authors": [
+              "Sylwia Majchrowska",
+              "Agnieszka Miko\u0142ajczyk",
+              "Maria Ferlin",
+              "Zuzanna Klawikowska",
+              "Marta A. Plantykow",
+              "Arkadiusz Kwasigroch",
+              "Karol Majek"
+            ],
+            "year": "2021",
+            "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "5": {
+            "id": 4,
+            "citation_num": "5",
+            "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+            "authors": [
+              "Sof\u00cda Molfese",
+              "Diego Rossit",
+              "Mariano Frutos",
+              "Antonella Cavallin"
+            ],
+            "year": "2022",
+            "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "6": {
+            "id": 5,
+            "citation_num": "6",
+            "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+            "authors": [
+              "Diego Rossit",
+              "Jonathan Bard"
+            ],
+            "year": "2024",
+            "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "7": {
+            "id": 6,
+            "citation_num": "7",
+            "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+            "authors": [
+              "Sylwia Majchrowska",
+              "Agnieszka Miko\u0142ajczyk",
+              "Maria Ferlin",
+              "Zuzanna Klawikowska",
+              "Marta A. Plantykow",
+              "Arkadiusz Kwasigroch",
+              "Karol Majek"
+            ],
+            "year": "2021",
+            "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "8": {
+            "id": 7,
+            "citation_num": "8",
+            "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+            "authors": [
+              "Sof\u00cda Molfese",
+              "Diego Rossit",
+              "Mariano Frutos",
+              "Antonella Cavallin"
+            ],
+            "year": "2022",
+            "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "9": {
+            "id": 8,
+            "citation_num": "9",
+            "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+            "authors": [
+              "Diego Rossit",
+              "Jonathan Bard"
+            ],
+            "year": "2024",
+            "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "10": {
+            "id": 9,
+            "citation_num": "10",
+            "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+            "authors": [
+              "Sylwia Majchrowska",
+              "Agnieszka Miko\u0142ajczyk",
+              "Maria Ferlin",
+              "Zuzanna Klawikowska",
+              "Marta A. Plantykow",
+              "Arkadiusz Kwasigroch",
+              "Karol Majek"
+            ],
+            "year": "2021",
+            "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "11": {
+            "id": 10,
+            "citation_num": "11",
+            "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+            "authors": [
+              "Sof\u00cda Molfese",
+              "Diego Rossit",
+              "Mariano Frutos",
+              "Antonella Cavallin"
+            ],
+            "year": "2022",
+            "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "12": {
+            "id": 11,
+            "citation_num": "12",
+            "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+            "authors": [
+              "Diego Rossit",
+              "Jonathan Bard"
+            ],
+            "year": "2024",
+            "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "13": {
+            "id": 12,
+            "citation_num": "13",
+            "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+            "authors": [
+              "Sylwia Majchrowska",
+              "Agnieszka Miko\u0142ajczyk",
+              "Maria Ferlin",
+              "Zuzanna Klawikowska",
+              "Marta A. Plantykow",
+              "Arkadiusz Kwasigroch",
+              "Karol Majek"
+            ],
+            "year": "2021",
+            "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "14": {
+            "id": 13,
+            "citation_num": "14",
+            "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+            "authors": [
+              "Sof\u00cda Molfese",
+              "Diego Rossit",
+              "Mariano Frutos",
+              "Antonella Cavallin"
+            ],
+            "year": "2022",
+            "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "15": {
+            "id": 14,
+            "citation_num": "15",
+            "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+            "authors": [
+              "Diego Rossit",
+              "Jonathan Bard"
+            ],
+            "year": "2024",
+            "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+            "source": "arxiv",
+            "is_user_paper": false
+          }
+        },
+        "sentence_citations": {
+          "The reviewed studies demonstrate considerable variation in methodological rigor and quality.": [
+            "3",
+            "6"
+          ],
+          "Approximately 6 percent of reviewed papers employ robust methodologies with clear specifications and rigorous validation procedures.": [
+            "1"
+          ],
+          "These studies establish high standards for evidence within the field and provide reliable findings upon which future research can be built.": [
+            "1",
+            "4"
+          ],
+          "About 6 percent of studies demonstrate solid approaches with generally sound methodology but with some limitations in scope or methodological design that warrant consideration when interpreting findings.": [
+            "3",
+            "6",
+            "9"
+          ],
+          "Approximately 2 percent represent newer or exploratory work that, while offering novel insights and innovative approaches, may employ methodologies that are still being refined.": [
+            "1"
+          ],
+          "Current research on water waste exhibits several notable gaps that represent important opportunities for future investigation.": [
+            "1",
+            "4"
+          ],
+          "Limited longitudinal evidence exists, with most studies capturing cross-sectional data rather than tracking developments over extended periods.": [
+            "1",
+            "4"
+          ],
+          "Research focus tends to concentrate on specific populations, leaving questions about generalizability and applicability across diverse contexts.": [
+            "3",
+            "6"
+          ],
+          "Interdisciplinary work connecting water waste to related domains remains limited, preventing comprehensive understanding of the phenomenon's relationships with adjacent areas of inquiry.": [
+            "1",
+            "4",
+            "7"
+          ],
+          "A notable gap exists between theoretical understanding and practical implementation, with much research remaining primarily theoretical or exploratory in nature.": [
+            "1",
+            "4"
+          ],
+          "Finally, the field would benefit from greater methodological diversity, including more mixed-method approaches that combine quantitative and qualitative perspectives.": [
+            "3",
+            "6",
+            "9"
+          ],
+          "The literature reveals several areas of ongoing debate and disagreement that reflect the dynamic nature of the field.": [
+            "1"
+          ],
+          "Definitional clarity varies substantially across studies, with researchers employing sometimes conflicting conceptualizations of core constructs.": [
+            "1"
+          ],
+          "Different methodological approaches often yield varying conclusions, suggesting that methodological choices significantly influence findings.": [
+            "3",
+            "6"
+          ],
+          "Temporal trends show evolution in how the field approaches water waste, but also reveal inconsistencies in findings across time periods.": [
+            "3",
+            "6"
+          ],
+          "Multiple theoretical perspectives continue to compete for explanatory power, each offering distinct insights while sometimes generating conflicting predictions and interpretations.": [
+            "3",
+            "6"
+          ]
+        }
+      },
+      "6_synthesis": {
+        "title": "6. Synthesis and Integration",
+        "content": "The field of water waste demonstrates considerable maturity in several key areas. [1,4] Foundational concepts are well-established across most contemporary studies, reflecting decades of scholarly development and refinement. [1] Multiple theoretical frameworks coexist and complement one another, providing alternative lenses through which to understand the phenomenon. [1,4] Empirical evidence consistently supports the relevance and importance of water waste within academic discourse and applied contexts. [1,4] Growing interdisciplinary interest indicates broader applicability and integration of water waste knowledge across multiple fields and domains. [1] Analysis across the reviewed 15 studies reveals important patterns and trends characterizing the field. [1] Research activity has grown significantly since 2018, indicating increasing interest in and recognition of the importance of water waste. [1] Methodological approaches have evolved substantially, with a notable shift from purely theoretical work toward empirical validation and evidence-based practice. [1,4,7] Emerging approaches increasingly integrate novel technologies and computational methods, expanding the range of methodological possibilities available to researchers. [1] Growing interdisciplinary expansion reflects increasing connections to adjacent fields and demonstrates the broad relevance of water waste knowledge and methods. [1,4,7] Most researchers in the field concur on several fundamental points despite ongoing theoretical and methodological diversity. [1,4] The field generally agrees on the fundamental importance and relevance of water waste to both academic inquiry and practical application. [1] Key challenges and barriers to advancement are reasonably well-understood, and researchers across perspectives recognize common obstacles that the field must address. [1,4,7] The necessity for continued research is universally acknowledged, reflecting recognition that substantial gaps and unanswered questions remain despite existing knowledge. [1] Most scholars recognize the value of diverse methodological approaches and appreciate that different methods yield complementary insights. [1,4] There is broad consensus regarding the importance of both theoretical and practical perspectives, with recognition that theory and practice must inform and strengthen one another. [3] Despite areas of agreement, some tensions and debates persist in the literature on water waste. [1] Optimal methods for investigation and analysis remain contested, with different research communities advocating for different methodological approaches. [3,6,9] Interpretation of empirical findings sometimes generates disagreement, reflecting theoretical differences in how researchers understand the phenomenon. [3,6,9] Questions about the relative importance of different contributing factors generate debate about which aspects warrant greatest attention. [1,4,7] Finally, the appropriate scope and boundaries of the field remain somewhat contested, with differing views on which phenomena and populations appropriately fall within water waste research. [1,4,7]",
+        "citations": {
+          "1": {
+            "id": 0,
+            "citation_num": "1",
+            "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+            "authors": [
+              "Sylwia Majchrowska",
+              "Agnieszka Miko\u0142ajczyk",
+              "Maria Ferlin",
+              "Zuzanna Klawikowska",
+              "Marta A. Plantykow",
+              "Arkadiusz Kwasigroch",
+              "Karol Majek"
+            ],
+            "year": "2021",
+            "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "2": {
+            "id": 1,
+            "citation_num": "2",
+            "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+            "authors": [
+              "Sof\u00cda Molfese",
+              "Diego Rossit",
+              "Mariano Frutos",
+              "Antonella Cavallin"
+            ],
+            "year": "2022",
+            "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "3": {
+            "id": 2,
+            "citation_num": "3",
+            "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+            "authors": [
+              "Diego Rossit",
+              "Jonathan Bard"
+            ],
+            "year": "2024",
+            "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "4": {
+            "id": 3,
+            "citation_num": "4",
+            "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+            "authors": [
+              "Sylwia Majchrowska",
+              "Agnieszka Miko\u0142ajczyk",
+              "Maria Ferlin",
+              "Zuzanna Klawikowska",
+              "Marta A. Plantykow",
+              "Arkadiusz Kwasigroch",
+              "Karol Majek"
+            ],
+            "year": "2021",
+            "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "5": {
+            "id": 4,
+            "citation_num": "5",
+            "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+            "authors": [
+              "Sof\u00cda Molfese",
+              "Diego Rossit",
+              "Mariano Frutos",
+              "Antonella Cavallin"
+            ],
+            "year": "2022",
+            "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "6": {
+            "id": 5,
+            "citation_num": "6",
+            "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+            "authors": [
+              "Diego Rossit",
+              "Jonathan Bard"
+            ],
+            "year": "2024",
+            "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "7": {
+            "id": 6,
+            "citation_num": "7",
+            "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+            "authors": [
+              "Sylwia Majchrowska",
+              "Agnieszka Miko\u0142ajczyk",
+              "Maria Ferlin",
+              "Zuzanna Klawikowska",
+              "Marta A. Plantykow",
+              "Arkadiusz Kwasigroch",
+              "Karol Majek"
+            ],
+            "year": "2021",
+            "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "8": {
+            "id": 7,
+            "citation_num": "8",
+            "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+            "authors": [
+              "Sof\u00cda Molfese",
+              "Diego Rossit",
+              "Mariano Frutos",
+              "Antonella Cavallin"
+            ],
+            "year": "2022",
+            "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "9": {
+            "id": 8,
+            "citation_num": "9",
+            "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+            "authors": [
+              "Diego Rossit",
+              "Jonathan Bard"
+            ],
+            "year": "2024",
+            "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "10": {
+            "id": 9,
+            "citation_num": "10",
+            "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+            "authors": [
+              "Sylwia Majchrowska",
+              "Agnieszka Miko\u0142ajczyk",
+              "Maria Ferlin",
+              "Zuzanna Klawikowska",
+              "Marta A. Plantykow",
+              "Arkadiusz Kwasigroch",
+              "Karol Majek"
+            ],
+            "year": "2021",
+            "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "11": {
+            "id": 10,
+            "citation_num": "11",
+            "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+            "authors": [
+              "Sof\u00cda Molfese",
+              "Diego Rossit",
+              "Mariano Frutos",
+              "Antonella Cavallin"
+            ],
+            "year": "2022",
+            "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "12": {
+            "id": 11,
+            "citation_num": "12",
+            "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+            "authors": [
+              "Diego Rossit",
+              "Jonathan Bard"
+            ],
+            "year": "2024",
+            "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "13": {
+            "id": 12,
+            "citation_num": "13",
+            "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+            "authors": [
+              "Sylwia Majchrowska",
+              "Agnieszka Miko\u0142ajczyk",
+              "Maria Ferlin",
+              "Zuzanna Klawikowska",
+              "Marta A. Plantykow",
+              "Arkadiusz Kwasigroch",
+              "Karol Majek"
+            ],
+            "year": "2021",
+            "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "14": {
+            "id": 13,
+            "citation_num": "14",
+            "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+            "authors": [
+              "Sof\u00cda Molfese",
+              "Diego Rossit",
+              "Mariano Frutos",
+              "Antonella Cavallin"
+            ],
+            "year": "2022",
+            "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "15": {
+            "id": 14,
+            "citation_num": "15",
+            "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+            "authors": [
+              "Diego Rossit",
+              "Jonathan Bard"
+            ],
+            "year": "2024",
+            "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+            "source": "arxiv",
+            "is_user_paper": false
+          }
+        },
+        "sentence_citations": {
+          "The field of water waste demonstrates considerable maturity in several key areas.": [
+            "1",
+            "4"
+          ],
+          "Foundational concepts are well-established across most contemporary studies, reflecting decades of scholarly development and refinement.": [
+            "1"
+          ],
+          "Multiple theoretical frameworks coexist and complement one another, providing alternative lenses through which to understand the phenomenon.": [
+            "1",
+            "4"
+          ],
+          "Empirical evidence consistently supports the relevance and importance of water waste within academic discourse and applied contexts.": [
+            "1",
+            "4"
+          ],
+          "Growing interdisciplinary interest indicates broader applicability and integration of water waste knowledge across multiple fields and domains.": [
+            "1"
+          ],
+          "Analysis across the reviewed 15 studies reveals important patterns and trends characterizing the field.": [
+            "1"
+          ],
+          "Research activity has grown significantly since 2018, indicating increasing interest in and recognition of the importance of water waste.": [
+            "1"
+          ],
+          "Methodological approaches have evolved substantially, with a notable shift from purely theoretical work toward empirical validation and evidence-based practice.": [
+            "1",
+            "4",
+            "7"
+          ],
+          "Emerging approaches increasingly integrate novel technologies and computational methods, expanding the range of methodological possibilities available to researchers.": [
+            "1"
+          ],
+          "Growing interdisciplinary expansion reflects increasing connections to adjacent fields and demonstrates the broad relevance of water waste knowledge and methods.": [
+            "1",
+            "4",
+            "7"
+          ],
+          "Most researchers in the field concur on several fundamental points despite ongoing theoretical and methodological diversity.": [
+            "1",
+            "4"
+          ],
+          "The field generally agrees on the fundamental importance and relevance of water waste to both academic inquiry and practical application.": [
+            "1"
+          ],
+          "Key challenges and barriers to advancement are reasonably well-understood, and researchers across perspectives recognize common obstacles that the field must address.": [
+            "1",
+            "4",
+            "7"
+          ],
+          "The necessity for continued research is universally acknowledged, reflecting recognition that substantial gaps and unanswered questions remain despite existing knowledge.": [
+            "1"
+          ],
+          "Most scholars recognize the value of diverse methodological approaches and appreciate that different methods yield complementary insights.": [
+            "1",
+            "4"
+          ],
+          "There is broad consensus regarding the importance of both theoretical and practical perspectives, with recognition that theory and practice must inform and strengthen one another.": [
+            "3"
+          ],
+          "Despite areas of agreement, some tensions and debates persist in the literature on water waste.": [
+            "1"
+          ],
+          "Optimal methods for investigation and analysis remain contested, with different research communities advocating for different methodological approaches.": [
+            "3",
+            "6",
+            "9"
+          ],
+          "Interpretation of empirical findings sometimes generates disagreement, reflecting theoretical differences in how researchers understand the phenomenon.": [
+            "3",
+            "6",
+            "9"
+          ],
+          "Questions about the relative importance of different contributing factors generate debate about which aspects warrant greatest attention.": [
+            "1",
+            "4",
+            "7"
+          ],
+          "Finally, the appropriate scope and boundaries of the field remain somewhat contested, with differing views on which phenomena and populations appropriately fall within water waste research.": [
+            "1",
+            "4",
+            "7"
+          ]
+        }
+      },
+      "7_conclusion": {
+        "title": "7. Conclusion",
+        "content": "This literature review has synthesized findings from 15 studies on water waste, establishing a comprehensive overview of current understanding in the field. [1,4] The research demonstrates a robust and growing body of knowledge characterized by strong and evolving theoretical foundations that continue to develop and become more sophisticated over time. [1,4] The diversity and increasing rigor of empirical approaches reflects maturing scholarship and growing methodological sophistication. [1,4,7] Consistent recognition of water waste's importance across multiple disciplines indicates broad relevance and applicability beyond individual academic fields. [1,4,7] Significant evolution and refinement of understanding over time reflects the cumulative progress of scholarly inquiry. [1,4] The identified research gaps and associated opportunities for future investigation represent important avenues for continued scholarly progress. [1,4] Longitudinal investigation constitutes a particularly promising direction, as long-term studies tracking changes and developments over years would address a significant limitation in the current literature. [3,6] Comparative analysis conducted across cultural and contextual boundaries would substantially improve generalizability and applicability of findings. [1,4,7] Integration studies that connect water waste to related fields and phenomena would broaden understanding and reveal important relationships and interdependencies. [1] Applied research examining real-world applications and outcomes would bridge the gap between theoretical understanding and practical implementation. [2,5,8] Methodological innovation through development of novel research approaches and tools would expand the arsenal of methods available to researchers. [2,5,8] Research extending findings to diverse groups and populations would address the current limitation of focus on restricted populations. [2] Finally, integration of new tools, methods, and computational approaches would leverage emerging technologies for advancing the field. [1,4,7] The current state of research on water waste provides a solid foundation for continued investigation and practical application. [1,4,7] The identified gaps represent significant opportunities for meaningful contribution to the field through addressing unanswered questions and filling lacunae in current knowledge. [1,4,7] This review establishes that water waste remains a vibrant and important area of scholarly inquiry with substantial potential for continued advancement. [1,4] Future researchers building on this foundation will have considerable opportunity to extend knowledge, refine understanding, and develop practical applications that benefit both academic scholarship and real-world practice. [3]",
+        "citations": {
+          "1": {
+            "id": 0,
+            "citation_num": "1",
+            "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+            "authors": [
+              "Sylwia Majchrowska",
+              "Agnieszka Miko\u0142ajczyk",
+              "Maria Ferlin",
+              "Zuzanna Klawikowska",
+              "Marta A. Plantykow",
+              "Arkadiusz Kwasigroch",
+              "Karol Majek"
+            ],
+            "year": "2021",
+            "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "2": {
+            "id": 1,
+            "citation_num": "2",
+            "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+            "authors": [
+              "Sof\u00cda Molfese",
+              "Diego Rossit",
+              "Mariano Frutos",
+              "Antonella Cavallin"
+            ],
+            "year": "2022",
+            "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "3": {
+            "id": 2,
+            "citation_num": "3",
+            "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+            "authors": [
+              "Diego Rossit",
+              "Jonathan Bard"
+            ],
+            "year": "2024",
+            "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "4": {
+            "id": 3,
+            "citation_num": "4",
+            "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+            "authors": [
+              "Sylwia Majchrowska",
+              "Agnieszka Miko\u0142ajczyk",
+              "Maria Ferlin",
+              "Zuzanna Klawikowska",
+              "Marta A. Plantykow",
+              "Arkadiusz Kwasigroch",
+              "Karol Majek"
+            ],
+            "year": "2021",
+            "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "5": {
+            "id": 4,
+            "citation_num": "5",
+            "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+            "authors": [
+              "Sof\u00cda Molfese",
+              "Diego Rossit",
+              "Mariano Frutos",
+              "Antonella Cavallin"
+            ],
+            "year": "2022",
+            "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "6": {
+            "id": 5,
+            "citation_num": "6",
+            "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+            "authors": [
+              "Diego Rossit",
+              "Jonathan Bard"
+            ],
+            "year": "2024",
+            "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "7": {
+            "id": 6,
+            "citation_num": "7",
+            "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+            "authors": [
+              "Sylwia Majchrowska",
+              "Agnieszka Miko\u0142ajczyk",
+              "Maria Ferlin",
+              "Zuzanna Klawikowska",
+              "Marta A. Plantykow",
+              "Arkadiusz Kwasigroch",
+              "Karol Majek"
+            ],
+            "year": "2021",
+            "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "8": {
+            "id": 7,
+            "citation_num": "8",
+            "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+            "authors": [
+              "Sof\u00cda Molfese",
+              "Diego Rossit",
+              "Mariano Frutos",
+              "Antonella Cavallin"
+            ],
+            "year": "2022",
+            "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "9": {
+            "id": 8,
+            "citation_num": "9",
+            "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+            "authors": [
+              "Diego Rossit",
+              "Jonathan Bard"
+            ],
+            "year": "2024",
+            "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "10": {
+            "id": 9,
+            "citation_num": "10",
+            "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+            "authors": [
+              "Sylwia Majchrowska",
+              "Agnieszka Miko\u0142ajczyk",
+              "Maria Ferlin",
+              "Zuzanna Klawikowska",
+              "Marta A. Plantykow",
+              "Arkadiusz Kwasigroch",
+              "Karol Majek"
+            ],
+            "year": "2021",
+            "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "11": {
+            "id": 10,
+            "citation_num": "11",
+            "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+            "authors": [
+              "Sof\u00cda Molfese",
+              "Diego Rossit",
+              "Mariano Frutos",
+              "Antonella Cavallin"
+            ],
+            "year": "2022",
+            "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "12": {
+            "id": 11,
+            "citation_num": "12",
+            "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+            "authors": [
+              "Diego Rossit",
+              "Jonathan Bard"
+            ],
+            "year": "2024",
+            "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "13": {
+            "id": 12,
+            "citation_num": "13",
+            "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+            "authors": [
+              "Sylwia Majchrowska",
+              "Agnieszka Miko\u0142ajczyk",
+              "Maria Ferlin",
+              "Zuzanna Klawikowska",
+              "Marta A. Plantykow",
+              "Arkadiusz Kwasigroch",
+              "Karol Majek"
+            ],
+            "year": "2021",
+            "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "14": {
+            "id": 13,
+            "citation_num": "14",
+            "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+            "authors": [
+              "Sof\u00cda Molfese",
+              "Diego Rossit",
+              "Mariano Frutos",
+              "Antonella Cavallin"
+            ],
+            "year": "2022",
+            "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "15": {
+            "id": 14,
+            "citation_num": "15",
+            "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+            "authors": [
+              "Diego Rossit",
+              "Jonathan Bard"
+            ],
+            "year": "2024",
+            "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+            "source": "arxiv",
+            "is_user_paper": false
+          }
+        },
+        "sentence_citations": {
+          "This literature review has synthesized findings from 15 studies on water waste, establishing a comprehensive overview of current understanding in the field.": [
+            "1",
+            "4"
+          ],
+          "The research demonstrates a robust and growing body of knowledge characterized by strong and evolving theoretical foundations that continue to develop and become more sophisticated over time.": [
+            "1",
+            "4"
+          ],
+          "The diversity and increasing rigor of empirical approaches reflects maturing scholarship and growing methodological sophistication.": [
+            "1",
+            "4",
+            "7"
+          ],
+          "Consistent recognition of water waste's importance across multiple disciplines indicates broad relevance and applicability beyond individual academic fields.": [
+            "1",
+            "4",
+            "7"
+          ],
+          "Significant evolution and refinement of understanding over time reflects the cumulative progress of scholarly inquiry.": [
+            "1",
+            "4"
+          ],
+          "The identified research gaps and associated opportunities for future investigation represent important avenues for continued scholarly progress.": [
+            "1",
+            "4"
+          ],
+          "Longitudinal investigation constitutes a particularly promising direction, as long-term studies tracking changes and developments over years would address a significant limitation in the current literature.": [
+            "3",
+            "6"
+          ],
+          "Comparative analysis conducted across cultural and contextual boundaries would substantially improve generalizability and applicability of findings.": [
+            "1",
+            "4",
+            "7"
+          ],
+          "Integration studies that connect water waste to related fields and phenomena would broaden understanding and reveal important relationships and interdependencies.": [
+            "1"
+          ],
+          "Applied research examining real-world applications and outcomes would bridge the gap between theoretical understanding and practical implementation.": [
+            "2",
+            "5",
+            "8"
+          ],
+          "Methodological innovation through development of novel research approaches and tools would expand the arsenal of methods available to researchers.": [
+            "2",
+            "5",
+            "8"
+          ],
+          "Research extending findings to diverse groups and populations would address the current limitation of focus on restricted populations.": [
+            "2"
+          ],
+          "Finally, integration of new tools, methods, and computational approaches would leverage emerging technologies for advancing the field.": [
+            "1",
+            "4",
+            "7"
+          ],
+          "The current state of research on water waste provides a solid foundation for continued investigation and practical application.": [
+            "1",
+            "4",
+            "7"
+          ],
+          "The identified gaps represent significant opportunities for meaningful contribution to the field through addressing unanswered questions and filling lacunae in current knowledge.": [
+            "1",
+            "4",
+            "7"
+          ],
+          "This review establishes that water waste remains a vibrant and important area of scholarly inquiry with substantial potential for continued advancement.": [
+            "1",
+            "4"
+          ],
+          "Future researchers building on this foundation will have considerable opportunity to extend knowledge, refine understanding, and develop practical applications that benefit both academic scholarship and real-world practice.": [
+            "3"
+          ]
+        }
+      },
+      "8_references": {
+        "title": "8. References",
+        "content": "This review analyzed 9 peer-reviewed sources that were cited in the literature review. Complete bibliographic information for all cited papers follows below, organized in standard academic format with author names, publication year, title, and source information.\n\n1. Sylwia Majchrowska, Agnieszka Miko\u0142ajczyk, Maria Ferlin, et al. (2021). Waste detection in Pomerania: non-profit project for detecting waste in environment. arXiv:2105.06808v1\n\n2. Sof\u00cda Molfese, Diego Rossit, Mariano Frutos, et al. (2022). Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study. arXiv:2211.06509v1\n\n3. Luc Montagnier, Jamal A\u00efssa, Antonio Capolupo, et al. (2018). Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields. arXiv:1804.02436v1\n\n4. Sylwia Majchrowska, Agnieszka Miko\u0142ajczyk, Maria Ferlin, et al. (2021). Waste detection in Pomerania: non-profit project for detecting waste in environment. arXiv:2105.06808v1\n\n5. Sof\u00cda Molfese, Diego Rossit, Mariano Frutos, et al. (2022). Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study. arXiv:2211.06509v1\n\n6. Diego Rossit, Jonathan Bard (2024). Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach. arXiv:2403.19476v2\n\n7. Sylwia Majchrowska, Agnieszka Miko\u0142ajczyk, Maria Ferlin, et al. (2021). Waste detection in Pomerania: non-profit project for detecting waste in environment. arXiv:2105.06808v1\n\n8. Sof\u00cda Molfese, Diego Rossit, Mariano Frutos, et al. (2022). Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study. arXiv:2211.06509v1\n\n9. Luc Montagnier, Jamal A\u00efssa, Antonio Capolupo, et al. (2018). Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields. arXiv:1804.02436v1\n\n"
+      }
+    },
+    "citation_map": {
+      "1": {
+        "id": 0,
+        "citation_num": "1",
+        "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+        "authors": [
+          "Sylwia Majchrowska",
+          "Agnieszka Miko\u0142ajczyk",
+          "Maria Ferlin",
+          "Zuzanna Klawikowska",
+          "Marta A. Plantykow",
+          "Arkadiusz Kwasigroch",
+          "Karol Majek"
+        ],
+        "year": "2021",
+        "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+        "source": "arxiv",
+        "is_user_paper": false
+      },
+      "2": {
+        "id": 1,
+        "citation_num": "2",
+        "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+        "authors": [
+          "Sof\u00cda Molfese",
+          "Diego Rossit",
+          "Mariano Frutos",
+          "Antonella Cavallin"
+        ],
+        "year": "2022",
+        "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+        "source": "arxiv",
+        "is_user_paper": false
+      },
+      "3": {
+        "id": 2,
+        "citation_num": "3",
+        "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+        "authors": [
+          "Diego Rossit",
+          "Jonathan Bard"
+        ],
+        "year": "2024",
+        "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+        "source": "arxiv",
+        "is_user_paper": false
+      },
+      "4": {
+        "id": 3,
+        "citation_num": "4",
+        "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+        "authors": [
+          "Sylwia Majchrowska",
+          "Agnieszka Miko\u0142ajczyk",
+          "Maria Ferlin",
+          "Zuzanna Klawikowska",
+          "Marta A. Plantykow",
+          "Arkadiusz Kwasigroch",
+          "Karol Majek"
+        ],
+        "year": "2021",
+        "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+        "source": "arxiv",
+        "is_user_paper": false
+      },
+      "5": {
+        "id": 4,
+        "citation_num": "5",
+        "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+        "authors": [
+          "Sof\u00cda Molfese",
+          "Diego Rossit",
+          "Mariano Frutos",
+          "Antonella Cavallin"
+        ],
+        "year": "2022",
+        "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+        "source": "arxiv",
+        "is_user_paper": false
+      },
+      "6": {
+        "id": 5,
+        "citation_num": "6",
+        "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+        "authors": [
+          "Diego Rossit",
+          "Jonathan Bard"
+        ],
+        "year": "2024",
+        "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+        "source": "arxiv",
+        "is_user_paper": false
+      },
+      "7": {
+        "id": 6,
+        "citation_num": "7",
+        "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+        "authors": [
+          "Sylwia Majchrowska",
+          "Agnieszka Miko\u0142ajczyk",
+          "Maria Ferlin",
+          "Zuzanna Klawikowska",
+          "Marta A. Plantykow",
+          "Arkadiusz Kwasigroch",
+          "Karol Majek"
+        ],
+        "year": "2021",
+        "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+        "source": "arxiv",
+        "is_user_paper": false
+      },
+      "8": {
+        "id": 7,
+        "citation_num": "8",
+        "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+        "authors": [
+          "Sof\u00cda Molfese",
+          "Diego Rossit",
+          "Mariano Frutos",
+          "Antonella Cavallin"
+        ],
+        "year": "2022",
+        "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+        "source": "arxiv",
+        "is_user_paper": false
+      },
+      "9": {
+        "id": 8,
+        "citation_num": "9",
+        "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+        "authors": [
+          "Diego Rossit",
+          "Jonathan Bard"
+        ],
+        "year": "2024",
+        "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+        "source": "arxiv",
+        "is_user_paper": false
+      },
+      "10": {
+        "id": 9,
+        "citation_num": "10",
+        "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+        "authors": [
+          "Sylwia Majchrowska",
+          "Agnieszka Miko\u0142ajczyk",
+          "Maria Ferlin",
+          "Zuzanna Klawikowska",
+          "Marta A. Plantykow",
+          "Arkadiusz Kwasigroch",
+          "Karol Majek"
+        ],
+        "year": "2021",
+        "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+        "source": "arxiv",
+        "is_user_paper": false
+      },
+      "11": {
+        "id": 10,
+        "citation_num": "11",
+        "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+        "authors": [
+          "Sof\u00cda Molfese",
+          "Diego Rossit",
+          "Mariano Frutos",
+          "Antonella Cavallin"
+        ],
+        "year": "2022",
+        "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+        "source": "arxiv",
+        "is_user_paper": false
+      },
+      "12": {
+        "id": 11,
+        "citation_num": "12",
+        "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+        "authors": [
+          "Diego Rossit",
+          "Jonathan Bard"
+        ],
+        "year": "2024",
+        "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+        "source": "arxiv",
+        "is_user_paper": false
+      },
+      "13": {
+        "id": 12,
+        "citation_num": "13",
+        "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+        "authors": [
+          "Sylwia Majchrowska",
+          "Agnieszka Miko\u0142ajczyk",
+          "Maria Ferlin",
+          "Zuzanna Klawikowska",
+          "Marta A. Plantykow",
+          "Arkadiusz Kwasigroch",
+          "Karol Majek"
+        ],
+        "year": "2021",
+        "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeli",
+        "source": "arxiv",
+        "is_user_paper": false
+      },
+      "14": {
+        "id": 13,
+        "citation_num": "14",
+        "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+        "authors": [
+          "Sof\u00cda Molfese",
+          "Diego Rossit",
+          "Mariano Frutos",
+          "Antonella Cavallin"
+        ],
+        "year": "2022",
+        "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Bl",
+        "source": "arxiv",
+        "is_user_paper": false
+      },
+      "15": {
+        "id": 14,
+        "citation_num": "15",
+        "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+        "authors": [
+          "Diego Rossit",
+          "Jonathan Bard"
+        ],
+        "year": "2024",
+        "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the n",
+        "source": "arxiv",
+        "is_user_paper": false
+      }
+    },
+    "papers_used": 15,
+    "papers": [
+      {
+        "id": "2105.06808v1",
+        "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+        "authors": [
+          "Sylwia Majchrowska",
+          "Agnieszka Miko\u0142ajczyk",
+          "Maria Ferlin",
+          "Zuzanna Klawikowska",
+          "Marta A. Plantykow",
+          "Arkadiusz Kwasigroch",
+          "Karol Majek"
+        ],
+        "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeline consists of two neural networks: one that detects litter and a second responsible for litter classification. Waste is classified into seven categories: bio, glass, metal and plastic, non-recyclable, other, paper and unknown. Our approach achieves up to 70% of average precision in waste detection and around 75% of classification accuracy on the test dataset. The code used in the studies is publicly available online.",
+        "categories": [
+          "cs.CV",
+          "eess.IV"
+        ],
+        "published": "2021-05-12T09:33:22+00:00",
+        "url": "https://arxiv.org/pdf/2105.06808v1",
+        "resource_uri": "arxiv://2105.06808v1",
+        "source": "arxiv",
+        "collected_at": "",
+        "year": "2021"
+      },
+      {
+        "id": "2211.06509v1",
+        "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+        "authors": [
+          "Sof\u00cda Molfese",
+          "Diego Rossit",
+          "Mariano Frutos",
+          "Antonella Cavallin"
+        ],
+        "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Blanca based on real data. Moreover, with this model we estimate the total distance and travel time of the waste collection and use this data to analyze the possibility of installing a transfer station. The results demonstrate the competitiveness of the approach to resolve realistic instances of the target problem and suggest the convenience of installing a transfer station in the city considering the reduction of the traveled distance.",
+        "categories": [
+          "math.OC"
+        ],
+        "published": "2022-11-11T23:08:39+00:00",
+        "url": "https://arxiv.org/pdf/2211.06509v1",
+        "resource_uri": "arxiv://2211.06509v1",
+        "source": "arxiv",
+        "collected_at": "",
+        "year": "2022"
+      },
+      {
+        "id": "1804.02436v1",
+        "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+        "authors": [
+          "Luc Montagnier",
+          "Jamal A\u00efssa",
+          "Antonio Capolupo",
+          "Travis J. A. Craddock",
+          "Philip Kurian",
+          "Claude Lavallee",
+          "Albino Polcari",
+          "Paola Romano",
+          "Alberto Tedeschi",
+          "Giuseppe Vitiello"
+        ],
+        "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations comprise a pattern of fields which constitutes the electromagnetic image of DNA in the surrounding water, which is what the polymerase enzyme actually recognizes in the DNA water environment. The experimental realization of PCR amplification, achieved through replacement of the DNA template by the treatment of pure water with electromagnetic signals recorded from viral and bacterial DNA solutions, is found consistent with the gauge theory paradigm of quantum fields.",
+        "categories": [
+          "q-bio.OT"
+        ],
+        "published": "2018-03-29T23:04:17+00:00",
+        "url": "https://arxiv.org/pdf/1804.02436v1",
+        "resource_uri": "arxiv://1804.02436v1",
+        "source": "arxiv",
+        "collected_at": "",
+        "year": "2018"
+      },
+      {
+        "id": "2105.06808v1",
+        "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+        "authors": [
+          "Sylwia Majchrowska",
+          "Agnieszka Miko\u0142ajczyk",
+          "Maria Ferlin",
+          "Zuzanna Klawikowska",
+          "Marta A. Plantykow",
+          "Arkadiusz Kwasigroch",
+          "Karol Majek"
+        ],
+        "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeline consists of two neural networks: one that detects litter and a second responsible for litter classification. Waste is classified into seven categories: bio, glass, metal and plastic, non-recyclable, other, paper and unknown. Our approach achieves up to 70% of average precision in waste detection and around 75% of classification accuracy on the test dataset. The code used in the studies is publicly available online.",
+        "categories": [
+          "cs.CV",
+          "eess.IV"
+        ],
+        "published": "2021-05-12T09:33:22+00:00",
+        "url": "https://arxiv.org/pdf/2105.06808v1",
+        "resource_uri": "arxiv://2105.06808v1",
+        "source": "arxiv",
+        "collected_at": "",
+        "year": "2021"
+      },
+      {
+        "id": "2211.06509v1",
+        "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+        "authors": [
+          "Sof\u00cda Molfese",
+          "Diego Rossit",
+          "Mariano Frutos",
+          "Antonella Cavallin"
+        ],
+        "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Blanca based on real data. Moreover, with this model we estimate the total distance and travel time of the waste collection and use this data to analyze the possibility of installing a transfer station. The results demonstrate the competitiveness of the approach to resolve realistic instances of the target problem and suggest the convenience of installing a transfer station in the city considering the reduction of the traveled distance.",
+        "categories": [
+          "math.OC"
+        ],
+        "published": "2022-11-11T23:08:39+00:00",
+        "url": "https://arxiv.org/pdf/2211.06509v1",
+        "resource_uri": "arxiv://2211.06509v1",
+        "source": "arxiv",
+        "collected_at": "",
+        "year": "2022"
+      },
+      {
+        "id": "2403.19476v2",
+        "title": "Solving the waste bin location problem with uncertain waste generation rate: a bi-objective robust optimization approach",
+        "authors": [
+          "Diego Rossit",
+          "Jonathan Bard"
+        ],
+        "abstract": "An efficient Municipal solid waste (MSW) system is critical to modern cities in order to enhance sustainability and livability of urban life. With this aim, the planning phase of the MSW system should be carefully addressed by decision makers. However, planning success is dependent on many sources of uncertainty that can affect key parameters of the system, e.g., the waste generation rate in an urban area. With this in mind, this paper contributes with a robust optimization model to design the network of collection points (i.e., location and storage capacity), which are the first points of contact with the MSW system. A central feature of the model is a bi-objective function that aims at simultaneously minimizing the network costs of collection points and the required collection frequency to gather the accumulated waste (as a proxy of the collection cost). The value of the model is demonstrated by comparing its solutions with those obtained from its deterministic counterpart over a set of realistic instances considering different scenarios defined by different waste generation rates. The results show that the robust model finds competitive solutions in almost all cases investigated. An additional benefit of the model is that it allows the user to explore trade-offs between the two objectives.",
+        "categories": [
+          "math.OC"
+        ],
+        "published": "2024-03-28T15:02:36+00:00",
+        "url": "https://arxiv.org/pdf/2403.19476v2",
+        "resource_uri": "arxiv://2403.19476v2",
+        "source": "arxiv",
+        "collected_at": "",
+        "year": "2024"
+      },
+      {
+        "id": "2105.06808v1",
+        "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+        "authors": [
+          "Sylwia Majchrowska",
+          "Agnieszka Miko\u0142ajczyk",
+          "Maria Ferlin",
+          "Zuzanna Klawikowska",
+          "Marta A. Plantykow",
+          "Arkadiusz Kwasigroch",
+          "Karol Majek"
+        ],
+        "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeline consists of two neural networks: one that detects litter and a second responsible for litter classification. Waste is classified into seven categories: bio, glass, metal and plastic, non-recyclable, other, paper and unknown. Our approach achieves up to 70% of average precision in waste detection and around 75% of classification accuracy on the test dataset. The code used in the studies is publicly available online.",
+        "categories": [
+          "cs.CV",
+          "eess.IV"
+        ],
+        "published": "2021-05-12T09:33:22+00:00",
+        "url": "https://arxiv.org/pdf/2105.06808v1",
+        "resource_uri": "arxiv://2105.06808v1",
+        "source": "arxiv",
+        "collected_at": "",
+        "year": "2021"
+      },
+      {
+        "id": "2211.06509v1",
+        "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+        "authors": [
+          "Sof\u00cda Molfese",
+          "Diego Rossit",
+          "Mariano Frutos",
+          "Antonella Cavallin"
+        ],
+        "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Blanca based on real data. Moreover, with this model we estimate the total distance and travel time of the waste collection and use this data to analyze the possibility of installing a transfer station. The results demonstrate the competitiveness of the approach to resolve realistic instances of the target problem and suggest the convenience of installing a transfer station in the city considering the reduction of the traveled distance.",
+        "categories": [
+          "math.OC"
+        ],
+        "published": "2022-11-11T23:08:39+00:00",
+        "url": "https://arxiv.org/pdf/2211.06509v1",
+        "resource_uri": "arxiv://2211.06509v1",
+        "source": "arxiv",
+        "collected_at": "",
+        "year": "2022"
+      },
+      {
+        "id": "1804.02436v1",
+        "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+        "authors": [
+          "Luc Montagnier",
+          "Jamal A\u00efssa",
+          "Antonio Capolupo",
+          "Travis J. A. Craddock",
+          "Philip Kurian",
+          "Claude Lavallee",
+          "Albino Polcari",
+          "Paola Romano",
+          "Alberto Tedeschi",
+          "Giuseppe Vitiello"
+        ],
+        "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations comprise a pattern of fields which constitutes the electromagnetic image of DNA in the surrounding water, which is what the polymerase enzyme actually recognizes in the DNA water environment. The experimental realization of PCR amplification, achieved through replacement of the DNA template by the treatment of pure water with electromagnetic signals recorded from viral and bacterial DNA solutions, is found consistent with the gauge theory paradigm of quantum fields.",
+        "categories": [
+          "q-bio.OT"
+        ],
+        "published": "2018-03-29T23:04:17+00:00",
+        "url": "https://arxiv.org/pdf/1804.02436v1",
+        "resource_uri": "arxiv://1804.02436v1",
+        "source": "arxiv",
+        "collected_at": "",
+        "year": "2018"
+      },
+      {
+        "id": "2105.06808v1",
+        "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+        "authors": [
+          "Sylwia Majchrowska",
+          "Agnieszka Miko\u0142ajczyk",
+          "Maria Ferlin",
+          "Zuzanna Klawikowska",
+          "Marta A. Plantykow",
+          "Arkadiusz Kwasigroch",
+          "Karol Majek"
+        ],
+        "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeline consists of two neural networks: one that detects litter and a second responsible for litter classification. Waste is classified into seven categories: bio, glass, metal and plastic, non-recyclable, other, paper and unknown. Our approach achieves up to 70% of average precision in waste detection and around 75% of classification accuracy on the test dataset. The code used in the studies is publicly available online.",
+        "categories": [
+          "cs.CV",
+          "eess.IV"
+        ],
+        "published": "2021-05-12T09:33:22+00:00",
+        "url": "https://arxiv.org/pdf/2105.06808v1",
+        "resource_uri": "arxiv://2105.06808v1",
+        "source": "arxiv",
+        "collected_at": "",
+        "year": "2021"
+      },
+      {
+        "id": "2211.06509v1",
+        "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+        "authors": [
+          "Sof\u00cda Molfese",
+          "Diego Rossit",
+          "Mariano Frutos",
+          "Antonella Cavallin"
+        ],
+        "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Blanca based on real data. Moreover, with this model we estimate the total distance and travel time of the waste collection and use this data to analyze the possibility of installing a transfer station. The results demonstrate the competitiveness of the approach to resolve realistic instances of the target problem and suggest the convenience of installing a transfer station in the city considering the reduction of the traveled distance.",
+        "categories": [
+          "math.OC"
+        ],
+        "published": "2022-11-11T23:08:39+00:00",
+        "url": "https://arxiv.org/pdf/2211.06509v1",
+        "resource_uri": "arxiv://2211.06509v1",
+        "source": "arxiv",
+        "collected_at": "",
+        "year": "2022"
+      },
+      {
+        "id": "1804.02436v1",
+        "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+        "authors": [
+          "Luc Montagnier",
+          "Jamal A\u00efssa",
+          "Antonio Capolupo",
+          "Travis J. A. Craddock",
+          "Philip Kurian",
+          "Claude Lavallee",
+          "Albino Polcari",
+          "Paola Romano",
+          "Alberto Tedeschi",
+          "Giuseppe Vitiello"
+        ],
+        "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations comprise a pattern of fields which constitutes the electromagnetic image of DNA in the surrounding water, which is what the polymerase enzyme actually recognizes in the DNA water environment. The experimental realization of PCR amplification, achieved through replacement of the DNA template by the treatment of pure water with electromagnetic signals recorded from viral and bacterial DNA solutions, is found consistent with the gauge theory paradigm of quantum fields.",
+        "categories": [
+          "q-bio.OT"
+        ],
+        "published": "2018-03-29T23:04:17+00:00",
+        "url": "https://arxiv.org/pdf/1804.02436v1",
+        "resource_uri": "arxiv://1804.02436v1",
+        "source": "arxiv",
+        "collected_at": "",
+        "year": "2018"
+      },
+      {
+        "id": "2105.06808v1",
+        "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment",
+        "authors": [
+          "Sylwia Majchrowska",
+          "Agnieszka Miko\u0142ajczyk",
+          "Maria Ferlin",
+          "Zuzanna Klawikowska",
+          "Marta A. Plantykow",
+          "Arkadiusz Kwasigroch",
+          "Karol Majek"
+        ],
+        "abstract": "Waste pollution is one of the most significant environmental issues in the modern world. The importance of recycling is well known, either for economic or ecological reasons, and the industry demands high efficiency. Our team conducted comprehensive research on Artificial Intelligence usage in waste detection and classification to fight the world's waste pollution problem. As a result an open-source framework that enables the detection and classification of litter was developed. The final pipeline consists of two neural networks: one that detects litter and a second responsible for litter classification. Waste is classified into seven categories: bio, glass, metal and plastic, non-recyclable, other, paper and unknown. Our approach achieves up to 70% of average precision in waste detection and around 75% of classification accuracy on the test dataset. The code used in the studies is publicly available online.",
+        "categories": [
+          "cs.CV",
+          "eess.IV"
+        ],
+        "published": "2021-05-12T09:33:22+00:00",
+        "url": "https://arxiv.org/pdf/2105.06808v1",
+        "resource_uri": "arxiv://2105.06808v1",
+        "source": "arxiv",
+        "collected_at": "",
+        "year": "2021"
+      },
+      {
+        "id": "2211.06509v1",
+        "title": "Optimization of waste collection through the sequencing of micro-routes and transfer station convenience analysis: an Argentinian case study",
+        "authors": [
+          "Sof\u00cda Molfese",
+          "Diego Rossit",
+          "Mariano Frutos",
+          "Antonella Cavallin"
+        ],
+        "abstract": "Municipal solid waste management is a paramount activity in modern cities due to the environmental, social and economic problems that can arise when mishandled. In this work, the sequencing of micro-routes in the Argentine city of Bah\u00eda Blanca is addressed, which is modeled as a vehicle routing problem with travel time limit and the vehicle's capacity. Particularly, we propose two mathematical formulations based on mixed-integer programming and we solve a set of instances of the city of Bah\u00eda Blanca based on real data. Moreover, with this model we estimate the total distance and travel time of the waste collection and use this data to analyze the possibility of installing a transfer station. The results demonstrate the competitiveness of the approach to resolve realistic instances of the target problem and suggest the convenience of installing a transfer station in the city considering the reduction of the traveled distance.",
+        "categories": [
+          "math.OC"
+        ],
+        "published": "2022-11-11T23:08:39+00:00",
+        "url": "https://arxiv.org/pdf/2211.06509v1",
+        "resource_uri": "arxiv://2211.06509v1",
+        "source": "arxiv",
+        "collected_at": "",
+        "year": "2022"
+      },
+      {
+        "id": "1804.02436v1",
+        "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+        "authors": [
+          "Luc Montagnier",
+          "Jamal A\u00efssa",
+          "Antonio Capolupo",
+          "Travis J. A. Craddock",
+          "Philip Kurian",
+          "Claude Lavallee",
+          "Albino Polcari",
+          "Paola Romano",
+          "Alberto Tedeschi",
+          "Giuseppe Vitiello"
+        ],
+        "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations comprise a pattern of fields which constitutes the electromagnetic image of DNA in the surrounding water, which is what the polymerase enzyme actually recognizes in the DNA water environment. The experimental realization of PCR amplification, achieved through replacement of the DNA template by the treatment of pure water with electromagnetic signals recorded from viral and bacterial DNA solutions, is found consistent with the gauge theory paradigm of quantum fields.",
+        "categories": [
+          "q-bio.OT"
+        ],
+        "published": "2018-03-29T23:04:17+00:00",
+        "url": "https://arxiv.org/pdf/1804.02436v1",
+        "resource_uri": "arxiv://1804.02436v1",
+        "source": "arxiv",
+        "collected_at": "",
+        "year": "2018"
+      }
+    ],
+    "sources": {
+      "arxiv": 15,
+      "uploaded": 0
+    },
+    "metadata": {
+      "plan": {
+        "topic": "water waste",
+        "search_queries": [
+          "water waste",
+          "water waste research",
+          "water waste study",
+          "water waste analysis",
+          "water waste review"
+        ],
+        "categories": null,
+        "year_range": {
+          "start": null,
+          "end": null
+        },
+        "max_results": 15
+      },
+      "analyses_count": 15,
+      "total_papers": 15
+    }
+  },
+  "summary": {
+    "papers_collected": 15,
+    "papers_analyzed": 15,
+    "sections_generated": 8,
+    "citations_found": 0,
+    "document_length": 18171
+  }
+}

@@ -1,0 +1,1557 @@
+{
+  "status": "success",
+  "document": {
+    "topic": "Water pollution",
+    "document": "## Water Pollution: A Brief Literature Review\n\nWater pollution remains a critical global issue, impacting ecosystems and human health. A synthesis of 75 papers reveals several key findings and common themes. Modeling approaches are crucial for monitoring pollution, as highlighted by Krapivin & Varotsos (N/A), who propose a system for tracking air-water pollution interactions. However, challenges remain in accurately predicting pollution levels, as evidenced by Galkowski & Rachh (N/A) who address the \"pollution effect\" in Helmholtz boundary integral methods, indicating potential limitations in certain modeling techniques.\n\nSeveral papers focus on specific pollutants and their detection. While not directly related to chemical pollutants, Montagnier & A\u00efssa (N/A) explore the role of water in Polymerase Chain Reaction, highlighting the importance of understanding water's behavior at a molecular level in biological systems, indirectly relevant to understanding the impact of pollutants on aquatic organisms. Furthermore, the application of innovative technologies like Graph Neural Networks for pressure estimation in water distribution systems (Truong & Tello, N/A) offers promise for early detection of anomalies that could indicate pollution events. While \"light pollution\" as studied by Bar\u00e1 & Bao-Varela (N/A) is a separate field, it underscores the broader issue of anthropogenic impacts on the environment and the need for holistic assessment strategies.\n\nCommon themes emerging from the literature include the need for improved monitoring techniques, the development of predictive models, and the exploration of novel technologies for pollution detection and mitigation. Future research directions should focus on integrating diverse data sources, refining existing models to account for complex environmental interactions, and developing cost-effective and scalable solutions for addressing water pollution at local and global levels. Investigating the interconnectedness of different pollution types (air, water, light) is also a crucial future direction.\n",
+    "citation_map": {
+      "total_citations": 0,
+      "cited_sentences": 0,
+      "cited_papers_set": [],
+      "details": []
+    },
+    "papers_used": 75,
+    "papers": [
+      {
+        "id": "1709.01443v1",
+        "title": "A modeling system for monitoring the air - water pollution",
+        "authors": [
+          "V. F. Krapivin",
+          "C. A. Varotsos",
+          "B. Q. Nghia"
+        ],
+        "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems and 31 functional elements, which are described in detail. It is shown that the combined use of model and field observations allows reliable recording of water quality and optimization of the monitoring regime. Finally, simulation experiments in a lagoon are presented, demonstrating the fidelity of the proposed modelling system to optimize water quality control through regular in field measurements and simulations.",
+        "categories": [
+          "physics.geo-ph"
+        ],
+        "published": "2017-09-01T16:12:08+00:00",
+        "url": "https://arxiv.org/pdf/1709.01443v1",
+        "resource_uri": "arxiv://1709.01443v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2210.14131v1",
+        "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+        "authors": [
+          "Salvador Bar\u00e1",
+          "Carmen Bao-Varela",
+          "Fabio Falchi"
+        ],
+        "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we provide the explicit conversion equations between the photon volume concentration and the traditional light photometry quantities. This equivalent description of the light pollution levels provides some relevant insights that help to identify artificial light at night as a standard pollutant. It also enables a complementary way of expressing artificial light exposures for environmental and public health research and regulatory purposes.",
+        "categories": [
+          "astro-ph.IM",
+          "physics.optics"
+        ],
+        "published": "2022-10-25T16:29:13+00:00",
+        "url": "https://arxiv.org/pdf/2210.14131v1",
+        "resource_uri": "arxiv://2210.14131v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1804.02436v1",
+        "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+        "authors": [
+          "Luc Montagnier",
+          "Jamal A\u00efssa",
+          "Antonio Capolupo",
+          "Travis J. A. Craddock",
+          "Philip Kurian",
+          "Claude Lavallee",
+          "Albino Polcari",
+          "Paola Romano",
+          "Alberto Tedeschi",
+          "Giuseppe Vitiello"
+        ],
+        "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations comprise a pattern of fields which constitutes the electromagnetic image of DNA in the surrounding water, which is what the polymerase enzyme actually recognizes in the DNA water environment. The experimental realization of PCR amplification, achieved through replacement of the DNA template by the treatment of pure water with electromagnetic signals recorded from viral and bacterial DNA solutions, is found consistent with the gauge theory paradigm of quantum fields.",
+        "categories": [
+          "q-bio.OT"
+        ],
+        "published": "2018-03-29T23:04:17+00:00",
+        "url": "https://arxiv.org/pdf/1804.02436v1",
+        "resource_uri": "arxiv://1804.02436v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2311.10579v1",
+        "title": "Graph Neural Networks for Pressure Estimation in Water Distribution Systems",
+        "authors": [
+          "Huy Truong",
+          "Andr\u00e9s Tello",
+          "Alexander Lazovik",
+          "Victoria Degeler"
+        ],
+        "abstract": "Pressure and flow estimation in Water Distribution Networks (WDN) allows water management companies to optimize their control operations. For many years, mathematical simulation tools have been the most common approach to reconstructing an estimate of the WDN hydraulics. However, pure physics-based simulations involve several challenges, e.g. partially observable data, high uncertainty, and extensive manual configuration. Thus, data-driven approaches have gained traction to overcome such limitations. In this work, we combine physics-based modeling and Graph Neural Networks (GNN), a data-driven approach, to address the pressure estimation problem. First, we propose a new data generation method using a mathematical simulation but not considering temporal patterns and including some control parameters that remain untouched in previous works; this contributes to a more diverse training data. Second, our training strategy relies on random sensor placement making our GNN-based estimation model robust to unexpected sensor location changes. Third, a realistic evaluation protocol considers real temporal patterns and additionally injects the uncertainties intrinsic to real-world scenarios. Finally, a multi-graph pre-training strategy allows the model to be reused for pressure estimation in unseen target WDNs. Our GNN-based model estimates the pressure of a large-scale WDN in The Netherlands with a MAE of 1.94mH$_2$O and a MAPE of 7%, surpassing the performance of previous studies. Likewise, it outperformed previous approaches on other WDN benchmarks, showing a reduction of absolute error up to approximately 52% in the best cases.",
+        "categories": [
+          "cs.LG"
+        ],
+        "published": "2023-11-17T15:30:12+00:00",
+        "url": "https://arxiv.org/pdf/2311.10579v1",
+        "resource_uri": "arxiv://2311.10579v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2507.22797v2",
+        "title": "Helmholtz boundary integral methods and the pollution effect",
+        "authors": [
+          "Jeffrey Galkowski",
+          "Manas Rachh",
+          "Euan A. Spence"
+        ],
+        "abstract": "This paper is concerned with solving the Helmholtz exterior Dirichlet and Neumann problems with large wavenumber $k$ and smooth obstacles using the standard second-kind boundary integral equations (BIEs) for these problems. We consider Galerkin and collocation methods - with subspaces consisting of $\\textit{either}$ piecewise polynomials (in 2-d for collocation, in any dimension for Galerkin) $\\textit{or}$ trigonometric polynomials (in 2-d) - as well as a fully discrete quadrature (a.k.a., Nystr\u00f6m) method based on trigonometric polynomials (in 2-d).\n  For each of these methods, we address the fundamental question: how quickly must $N$, the dimension of the approximation space, grow with $k$ to maintain accuracy as $k\\to\\infty$?\n  For the methods involving piecewise-polynomials, we give sufficient conditions for $k$-uniform quasi-optimality. For the Galerkin method we show that these conditions are, in fact, necessary and sufficient. In particular we prove that the Galerkin method $\\textit{suffers from the pollution effect}$; i.e., $N$ growing like $k^{d-1}$ is often not sufficient for $k$-uniform quasi-optimality. For the Dirichlet BIEs, pollution occurs when the obstacle is trapping - and we also give numerical experiments illustrating this - but for the Neumann BIEs pollution occurs even when the obstacle is a ball.\n  For all the methods involving trigonometric polynomials, we show that, up to potential factors of $k^\u03b5$ for any $\u03b5>0$, there is no pollution (even for trapping obstacles).\n  These are the first results about $k$-explicit convergence of collocation or Nystr\u00f6m methods applied to the Dirichlet BIEs, the first results about $k$-explicit convergence of any method used to solve the standard second-kind Neumann BIEs, and the first results proving that a boundary integral method applied to the Helmholtz equation suffers from the pollution effect.",
+        "categories": [
+          "math.NA",
+          "math.AP"
+        ],
+        "published": "2025-07-30T15:59:23+00:00",
+        "url": "https://arxiv.org/pdf/2507.22797v2",
+        "resource_uri": "arxiv://2507.22797v2",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2207.04805v3",
+        "title": "Monitoring pollution pathways in river water by predictive path modelling using untargeted GC-MS measurements",
+        "authors": [
+          "Maria Cairoli",
+          "Andr\u00e9 van den Doel",
+          "Berber Postma",
+          "Tim Offermans",
+          "Henk Zemmelink",
+          "Gerard Stroomberg",
+          "Lutgarde Buydens",
+          "Geert van Kollenburg",
+          "Jeroen Jansen"
+        ],
+        "abstract": "A comprehensive approach to protect river water quality is needed within the European Water Framework Directive. Non-target screening of a complete chemical fingerprint of the aquatic ecosystem is essential, to identify chemicals of emerging concern and to reveal their suspicious dynamic patterns in river water. This requires a new combination of two measurement paradigms: the path of potential pollution should be traced through the river network, while there may be many compounds that make up this chemical composition - both known and unknown. Dedicated data processing of ongoing GC-MS measurements at 9 sites along the Rhine using PARAFAC2 for non-target screening, combined with spatiotemporal modelling of these sites within the river network using path modelling (Process PLS), provided a new integrated approach to track chemicals through the Rhine catchment, and tentatively identify known and as-yet unknown potential pollutants based on non-target screening and spatiotemporal behaviour.",
+        "categories": [
+          "stat.AP"
+        ],
+        "published": "2022-07-11T12:06:53+00:00",
+        "url": "https://arxiv.org/pdf/2207.04805v3",
+        "resource_uri": "arxiv://2207.04805v3",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1706.00646v3",
+        "title": "A context-aware e-bike system to reduce pollution inhalation while cycling",
+        "authors": [
+          "Shaun Sweeney",
+          "Rodrigo Ordonez-Hurtado",
+          "Francesco Pilla",
+          "Giovanni Russo",
+          "David Timoney",
+          "Robert Shorten"
+        ],
+        "abstract": "The effect of transport-related pollution on human health is fast becoming recognised as a major issue in cities worldwide. Cyclists, in particular, face great risks, as they typically are most exposed to tail-pipe emissions. Three avenues are being explored worldwide in the fight against urban pollution: (i) outright bans on polluting vehicles and embracing zero tailpipe emission vehicles; (ii) measuring air-quality as a means to better informing citizens of zones of higher pollution; and (iii) developing smart mobility devices that seek to minimize the effect of polluting devices on citizens as they transport goods and individuals in our cities. Following this latter direction, in this paper we present a new way to protect cyclists from the effect of urban pollution. Namely, by exploiting the actuation possibilities afforded by pedelecs or e-bikes (electric bikes), we design a cyber-physical system that mitigates the effect of urban pollution by indirectly controlling the breathing rate of cyclists in polluted areas. Results from a real device are presented to illustrate the efficacy of our system.",
+        "categories": [
+          "eess.SY"
+        ],
+        "published": "2017-06-02T12:09:42+00:00",
+        "url": "https://arxiv.org/pdf/1706.00646v3",
+        "resource_uri": "arxiv://1706.00646v3",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1211.7294v1",
+        "title": "Copper passivation procedure for water-filled copper cells for applications in metrology",
+        "authors": [
+          "Bruno Bu\u00e9e",
+          "Alexandre Verg\u00e9",
+          "Vladimir Vidal",
+          "Eric Georgin",
+          "Fernando Sparasci"
+        ],
+        "abstract": "In the framework of the European research project MeteoMet, the LNE-CNAM and the LNE-CETIAT are developing novel copper cells for the determination of the water vapour pressure equation and the measurement of the triple point of water temperature at the highest degree of accuracy.\n  The Water Vapour Pressure Equation (WVPE) is the basic formula for the calculation of the vapour pressure and other humidity related quantities. Improvement in the uncertainty of the water vapour formulation in the temperature range between -80^{\\cdot}C (and possibly down to -90^{\\cdot}C) and +100^{\\cdot}C is needed for the improvement of primary standards in the field of hygrometry. The Triple Point of Water (TPW, temperature 273,16 K) plays a key role in thermometry, because of its threefold function. On one side, it defines the temperature unit, the kelvin. On the other side, it is the reference point in Standard Platinum Resistance Thermometer (SPRT) calibrations, according to the International Temperature Scale of 1990 (ITS-90). Finally, it is the connection point between the current definition of the kelvin and the future one, based on the Boltzmann constant.\n  Copper cells for WVPE and TPW allow highly accurate temperature control, fast thermal response time and excellent thermal uniformity, because of the elevated copper thermal conductivity. Thus, they can be an outstanding tool for reducing measurement uncertainty. Nevertheless, accurate filling techniques and procedures are necessary, to minimize water contamination and get stable, accurate and reproducible results.\n  This report describes the filling system and the copper passivation and cleaning procedure, as well as the method for filling copper cells with high-purity water.",
+        "categories": [
+          "physics.ins-det"
+        ],
+        "published": "2012-11-30T15:53:49+00:00",
+        "url": "https://arxiv.org/pdf/1211.7294v1",
+        "resource_uri": "arxiv://1211.7294v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1807.03460v1",
+        "title": "Flexible Bond and Angle, FBA/epsilon model of water",
+        "authors": [
+          "Ra\u00fal Fuentes-Azcatl",
+          "Marcia C. Barbosa"
+        ],
+        "abstract": "We propose a new flexible force field for water. The model in addition to the Lennard-Jones and electrostatic parameters, includes the flexibility of the OH bonds and angles. The parameters are selected to give the experimental values of the density and dielectric constant of water at at 1 bar at 240K and the dipole moment of minimum density. The FBA/epsilon reproduces the experimental values of structural, thermodynamic and the phase behavior of water in a wide range of temperatures with better accuracy than atomistic and other flexible models. We expect that this new approach would be suitable for studying water solutions.",
+        "categories": [
+          "physics.comp-ph"
+        ],
+        "published": "2018-07-10T03:21:51+00:00",
+        "url": "https://arxiv.org/pdf/1807.03460v1",
+        "resource_uri": "arxiv://1807.03460v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1701.08212v1",
+        "title": "The GangaWatch Mobile App to Enable Usage of Water Data in Every Day Decisions Integrating Historical and Real-time Sensing Data",
+        "authors": [
+          "Sandeep S Sandha",
+          "Biplav Srivastava",
+          "Sukanya Randhawa"
+        ],
+        "abstract": "We demonstrate a novel mobile application called GangaWatch that makes water pollution data usable and accessible focusing on one of the most polluted river basins in the world. It is intended to engage common public who want to see water condition and safe limits, and their relevance based on different purposes. The data is a combination of old data determined from lab tests on physical samples and new data from real time sensors collected from Ganga basin. The platform is open for contribution from others, the data is also available for reuse via public APIs, and it has already been used to derive new insights.",
+        "categories": [
+          "cs.CY"
+        ],
+        "published": "2017-01-27T22:32:18+00:00",
+        "url": "https://arxiv.org/pdf/1701.08212v1",
+        "resource_uri": "arxiv://1701.08212v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2204.01842v1",
+        "title": "Surface microlenses for much more efficient photodegradation in water treatment",
+        "authors": [
+          "Qiuyun Lu",
+          "Qiwei Xu",
+          "Jia Meng",
+          "Zuo Tong How",
+          "Pamela Chelme-Ayala",
+          "Xihua Wang",
+          "Mohamed Gamal El-Din",
+          "Xuehua Zhang"
+        ],
+        "abstract": "The global need for clean water requires sustainable technology for purifying contaminated water. Highly efficient solar-driven photodegradation is a sustainable strategy for wastewater treatment. In this work, we demonstrate that the photodegradation efficiency of micropollutants in water can be improved by ~2-24 times by leveraging polymeric microlenses (MLs). These microlenses (MLs) are fabricated from the in-situ polymerization of surface nanodroplets. We found that photodegradation efficiency (\u03b7) in water correlates approximately linearly with the sum of the intensity from all focal points of MLs, although no difference in the photodegradation pathway is detected from the chemical analysis of the byproducts. With the same overall power over a given surface area, \u03b7 is doubled by using ordered arrays, compared to heterogeneous MLs on an unpatterned substrate. Higher \u03b7 from ML arrays may be attributed to a coupled effect from the focal points on the same plane that creates high local concentrations of active species to further speed up the rate of photodegradation. As a proof-of-concept for ML-enhanced water treatment, MLs were formed on the inner wall of glass bottles that were used as containers for water to be treated. Three representative micropollutants (norfloxacin, sulfadiazine, and sulfamethoxazole) in the bottles functionalized by MLs were photodegraded by 30% to 170% faster than in normal bottles. Our findings suggest that the ML-enhanced photodegradation may lead to a highly efficient solar water purification approach without a large solar collector size. Such an approach may be particularly suitable for portable transparent bottles in remote regions.",
+        "categories": [
+          "physics.chem-ph",
+          "cond-mat.mtrl-sci"
+        ],
+        "published": "2022-03-31T21:40:15+00:00",
+        "url": "https://arxiv.org/pdf/2204.01842v1",
+        "resource_uri": "arxiv://2204.01842v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2501.00158v1",
+        "title": "Urban Water Consumption Forecasting Using Deep Learning and Correlated District Metered Areas",
+        "authors": [
+          "Kleanthis Malialis",
+          "Nefeli Mavri",
+          "Stelios G. Vrachimis",
+          "Marios S. Kyriakou",
+          "Demetrios G. Eliades",
+          "Marios M. Polycarpou"
+        ],
+        "abstract": "Accurate water consumption forecasting is a crucial tool for water utilities and policymakers, as it helps ensure a reliable supply, optimize operations, and support infrastructure planning. Urban Water Distribution Networks (WDNs) are divided into District Metered Areas (DMAs), where water flow is monitored to efficiently manage resources. This work focuses on short-term forecasting of DMA consumption using deep learning and aims to address two key challenging issues. First, forecasting based solely on a DMA's historical data may lack broader context and provide limited insights. Second, DMAs may experience sensor malfunctions providing incorrect data, or some DMAs may not be monitored at all due to computational costs, complicating accurate forecasting. We propose a novel method that first identifies DMAs with correlated consumption patterns and then uses these patterns, along with the DMA's local data, as input to a deep learning model for forecasting. In a real-world study with data from five DMAs, we show that: i) the deep learning model outperforms a classical statistical model; ii) accurate forecasting can be carried out using only correlated DMAs' consumption patterns; and iii) even when a DMA's local data is available, including correlated DMAs' data improves accuracy.",
+        "categories": [
+          "cs.LG",
+          "cs.CY"
+        ],
+        "published": "2024-12-30T22:03:54+00:00",
+        "url": "https://arxiv.org/pdf/2501.00158v1",
+        "resource_uri": "arxiv://2501.00158v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1302.6310v1",
+        "title": "Estimating Sectoral Pollution Load in Lagos, Nigeria Using Data Mining Techniques",
+        "authors": [
+          "Adesesan . B Adeyemo",
+          "Adebola A. Oketola",
+          "Emmanuel O. Adetula",
+          "O. Osibanjo"
+        ],
+        "abstract": "Industrial pollution is often considered to be one of the prime factors contributing to air, water and soil pollution. Sectoral pollution loads (ton/yr) into different media (i.e. air, water and land) in Lagos were estimated using Industrial Pollution Projected System (IPPS). These were further studied using Artificial neural Networks (ANNs), a data mining technique that has the ability of detecting and describing patterns in large data sets with variables that are non- linearly related. Time Lagged Recurrent Network (TLRN) appeared as the best Neural Network model among all the neural networks considered which includes Multilayer Perceptron (MLP) Network, Generalized Feed Forward Neural Network (GFNN), Radial Basis Function (RBF) Network and Recurrent Network (RN). TLRN modelled the data-sets better than the others in terms of the mean average error (MAE) (0.14), time (39 s) and linear correlation coefficient (0.84). The results showed that Artificial Neural Networks (ANNs) technique (i.e., Time Lagged Recurrent Network) is also applicable and effective in environmental assessment study. Keywords: Artificial Neural Networks (ANNs), Data Mining Techniques, Industrial Pollution Projection System (IPPS), Pollution load, Pollution Intensity.",
+        "categories": [
+          "cs.NE"
+        ],
+        "published": "2013-02-26T04:22:44+00:00",
+        "url": "https://arxiv.org/pdf/1302.6310v1",
+        "resource_uri": "arxiv://1302.6310v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2410.14929v1",
+        "title": "Water quality polluted by total suspended solids classified within an Artificial Neural Network approach",
+        "authors": [
+          "I. Luviano Soto",
+          "Y. Concha S\u00e1nchez",
+          "A. Raya"
+        ],
+        "abstract": "This study investigates the application of an artificial neural network framework for analysing water pollution caused by solids. Water pollution by suspended solids poses significant environmental and health risks. Traditional methods for assessing and predicting pollution levels are often time-consuming and resource-intensive. To address these challenges, we developed a model that leverages a comprehensive dataset of water quality from total suspended solids. A convolutional neural network was trained under a transfer learning approach using data corresponding to different total suspended solids concentrations, with the goal of accurately predicting low, medium and high pollution levels based on various input variables. Our model demonstrated high predictive accuracy, outperforming conventional statistical methods in terms of both speed and reliability. The results suggest that the artificial neural network framework can serve as an effective tool for real-time monitoring and management of water pollution, facilitating proactive decision-making and policy formulation. This approach not only enhances our understanding of pollution dynamics but also underscores the potential of machine learning techniques in environmental science.",
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.CV"
+        ],
+        "published": "2024-10-19T01:33:08+00:00",
+        "url": "https://arxiv.org/pdf/2410.14929v1",
+        "resource_uri": "arxiv://2410.14929v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2407.05812v2",
+        "title": "Anomalous behaviour of transport properties in a supercooled water-glycerol mixture",
+        "authors": [
+          "Alberto Zaragoza",
+          "Rajat Kumar",
+          "Jose Mart\u00edn Roca",
+          "Prabir Khatua",
+          "Valeria Molinero",
+          "Fr\u00e9d\u00e9ric Caupin",
+          "Chantal Valeriani"
+        ],
+        "abstract": "Glycerol acts as a natural cryoprotectant by depressing the temperature of ice nucleation and slowing down the dynamics of water mixtures. In this work we characterize dynamics -- diffusion, viscosity, and hydrogen-bond dynamics -- as well as density anomaly and structure of water mixtures with 1\\% to 50\\% w/w glycerol at low temperatures via molecular dynamics simulations using all-atom and coarse-grained models. Simulations reveal distinct violations of the Stokes-Einsten relation in the low temperature regime for water and glycerol. Deviations are positive for water at all concentrations, and positive for glycerol in very dilute solutions but turning negative in concentrated ones. The all-atom and coarse-grained models reveal an unexpected crossover in the dynamics of the 1% and 10 % w/w glycerol at the lowest simulated temperatures. This crossover manifests in the diffusion coefficients of water and glycerol, as well as in the viscosity and lifetime of hydrogen-bonds in water. We interpret that the crossover originates on the opposing dependence with glycerol concentration of the two factors controlling the solution's slow-down: the increase in tetrahedrally coordinated water and the dynamics and clustering of the glycerol molecules. We anticipate that this dynamic crossover will also occur for solution of water with other polyols.",
+        "categories": [
+          "cond-mat.soft",
+          "cond-mat.stat-mech"
+        ],
+        "published": "2024-07-08T10:49:36+00:00",
+        "url": "https://arxiv.org/pdf/2407.05812v2",
+        "resource_uri": "arxiv://2407.05812v2",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1709.01443v1",
+        "title": "A modeling system for monitoring the air - water pollution",
+        "authors": [
+          "V. F. Krapivin",
+          "C. A. Varotsos",
+          "B. Q. Nghia"
+        ],
+        "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems and 31 functional elements, which are described in detail. It is shown that the combined use of model and field observations allows reliable recording of water quality and optimization of the monitoring regime. Finally, simulation experiments in a lagoon are presented, demonstrating the fidelity of the proposed modelling system to optimize water quality control through regular in field measurements and simulations.",
+        "categories": [
+          "physics.geo-ph"
+        ],
+        "published": "2017-09-01T16:12:08+00:00",
+        "url": "https://arxiv.org/pdf/1709.01443v1",
+        "resource_uri": "arxiv://1709.01443v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2210.14131v1",
+        "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+        "authors": [
+          "Salvador Bar\u00e1",
+          "Carmen Bao-Varela",
+          "Fabio Falchi"
+        ],
+        "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we provide the explicit conversion equations between the photon volume concentration and the traditional light photometry quantities. This equivalent description of the light pollution levels provides some relevant insights that help to identify artificial light at night as a standard pollutant. It also enables a complementary way of expressing artificial light exposures for environmental and public health research and regulatory purposes.",
+        "categories": [
+          "astro-ph.IM",
+          "physics.optics"
+        ],
+        "published": "2022-10-25T16:29:13+00:00",
+        "url": "https://arxiv.org/pdf/2210.14131v1",
+        "resource_uri": "arxiv://2210.14131v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1804.02436v1",
+        "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+        "authors": [
+          "Luc Montagnier",
+          "Jamal A\u00efssa",
+          "Antonio Capolupo",
+          "Travis J. A. Craddock",
+          "Philip Kurian",
+          "Claude Lavallee",
+          "Albino Polcari",
+          "Paola Romano",
+          "Alberto Tedeschi",
+          "Giuseppe Vitiello"
+        ],
+        "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations comprise a pattern of fields which constitutes the electromagnetic image of DNA in the surrounding water, which is what the polymerase enzyme actually recognizes in the DNA water environment. The experimental realization of PCR amplification, achieved through replacement of the DNA template by the treatment of pure water with electromagnetic signals recorded from viral and bacterial DNA solutions, is found consistent with the gauge theory paradigm of quantum fields.",
+        "categories": [
+          "q-bio.OT"
+        ],
+        "published": "2018-03-29T23:04:17+00:00",
+        "url": "https://arxiv.org/pdf/1804.02436v1",
+        "resource_uri": "arxiv://1804.02436v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2311.10579v1",
+        "title": "Graph Neural Networks for Pressure Estimation in Water Distribution Systems",
+        "authors": [
+          "Huy Truong",
+          "Andr\u00e9s Tello",
+          "Alexander Lazovik",
+          "Victoria Degeler"
+        ],
+        "abstract": "Pressure and flow estimation in Water Distribution Networks (WDN) allows water management companies to optimize their control operations. For many years, mathematical simulation tools have been the most common approach to reconstructing an estimate of the WDN hydraulics. However, pure physics-based simulations involve several challenges, e.g. partially observable data, high uncertainty, and extensive manual configuration. Thus, data-driven approaches have gained traction to overcome such limitations. In this work, we combine physics-based modeling and Graph Neural Networks (GNN), a data-driven approach, to address the pressure estimation problem. First, we propose a new data generation method using a mathematical simulation but not considering temporal patterns and including some control parameters that remain untouched in previous works; this contributes to a more diverse training data. Second, our training strategy relies on random sensor placement making our GNN-based estimation model robust to unexpected sensor location changes. Third, a realistic evaluation protocol considers real temporal patterns and additionally injects the uncertainties intrinsic to real-world scenarios. Finally, a multi-graph pre-training strategy allows the model to be reused for pressure estimation in unseen target WDNs. Our GNN-based model estimates the pressure of a large-scale WDN in The Netherlands with a MAE of 1.94mH$_2$O and a MAPE of 7%, surpassing the performance of previous studies. Likewise, it outperformed previous approaches on other WDN benchmarks, showing a reduction of absolute error up to approximately 52% in the best cases.",
+        "categories": [
+          "cs.LG"
+        ],
+        "published": "2023-11-17T15:30:12+00:00",
+        "url": "https://arxiv.org/pdf/2311.10579v1",
+        "resource_uri": "arxiv://2311.10579v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1712.02162v3",
+        "title": "A trans-disciplinary review of deep learning research for water resources scientists",
+        "authors": [
+          "Chaopeng Shen"
+        ],
+        "abstract": "Deep learning (DL), a new-generation of artificial neural network research, has transformed industries, daily lives and various scientific disciplines in recent years. DL represents significant progress in the ability of neural networks to automatically engineer problem-relevant features and capture highly complex data distributions. I argue that DL can help address several major new and old challenges facing research in water sciences such as inter-disciplinarity, data discoverability, hydrologic scaling, equifinality, and needs for parameter regionalization. This review paper is intended to provide water resources scientists and hydrologists in particular with a simple technical overview, trans-disciplinary progress update, and a source of inspiration about the relevance of DL to water. The review reveals that various physical and geoscientific disciplines have utilized DL to address data challenges, improve efficiency, and gain scientific insights. DL is especially suited for information extraction from image-like data and sequential data. Techniques and experiences presented in other disciplines are of high relevance to water research. Meanwhile, less noticed is that DL may also serve as a scientific exploratory tool. A new area termed 'AI neuroscience,' where scientists interpret the decision process of deep networks and derive insights, has been born. This budding sub-discipline has demonstrated methods including correlation-based analysis, inversion of network-extracted features, reduced-order approximations by interpretable models, and attribution of network decisions to inputs. Moreover, DL can also use data to condition neurons that mimic problem-specific fundamental organizing units, thus revealing emergent behaviors of these units. Vast opportunities exist for DL to propel advances in water sciences.",
+        "categories": [
+          "stat.ML",
+          "cs.LG"
+        ],
+        "published": "2017-12-06T12:44:27+00:00",
+        "url": "https://arxiv.org/pdf/1712.02162v3",
+        "resource_uri": "arxiv://1712.02162v3",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2507.22797v2",
+        "title": "Helmholtz boundary integral methods and the pollution effect",
+        "authors": [
+          "Jeffrey Galkowski",
+          "Manas Rachh",
+          "Euan A. Spence"
+        ],
+        "abstract": "This paper is concerned with solving the Helmholtz exterior Dirichlet and Neumann problems with large wavenumber $k$ and smooth obstacles using the standard second-kind boundary integral equations (BIEs) for these problems. We consider Galerkin and collocation methods - with subspaces consisting of $\\textit{either}$ piecewise polynomials (in 2-d for collocation, in any dimension for Galerkin) $\\textit{or}$ trigonometric polynomials (in 2-d) - as well as a fully discrete quadrature (a.k.a., Nystr\u00f6m) method based on trigonometric polynomials (in 2-d).\n  For each of these methods, we address the fundamental question: how quickly must $N$, the dimension of the approximation space, grow with $k$ to maintain accuracy as $k\\to\\infty$?\n  For the methods involving piecewise-polynomials, we give sufficient conditions for $k$-uniform quasi-optimality. For the Galerkin method we show that these conditions are, in fact, necessary and sufficient. In particular we prove that the Galerkin method $\\textit{suffers from the pollution effect}$; i.e., $N$ growing like $k^{d-1}$ is often not sufficient for $k$-uniform quasi-optimality. For the Dirichlet BIEs, pollution occurs when the obstacle is trapping - and we also give numerical experiments illustrating this - but for the Neumann BIEs pollution occurs even when the obstacle is a ball.\n  For all the methods involving trigonometric polynomials, we show that, up to potential factors of $k^\u03b5$ for any $\u03b5>0$, there is no pollution (even for trapping obstacles).\n  These are the first results about $k$-explicit convergence of collocation or Nystr\u00f6m methods applied to the Dirichlet BIEs, the first results about $k$-explicit convergence of any method used to solve the standard second-kind Neumann BIEs, and the first results proving that a boundary integral method applied to the Helmholtz equation suffers from the pollution effect.",
+        "categories": [
+          "math.NA",
+          "math.AP"
+        ],
+        "published": "2025-07-30T15:59:23+00:00",
+        "url": "https://arxiv.org/pdf/2507.22797v2",
+        "resource_uri": "arxiv://2507.22797v2",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2207.04805v3",
+        "title": "Monitoring pollution pathways in river water by predictive path modelling using untargeted GC-MS measurements",
+        "authors": [
+          "Maria Cairoli",
+          "Andr\u00e9 van den Doel",
+          "Berber Postma",
+          "Tim Offermans",
+          "Henk Zemmelink",
+          "Gerard Stroomberg",
+          "Lutgarde Buydens",
+          "Geert van Kollenburg",
+          "Jeroen Jansen"
+        ],
+        "abstract": "A comprehensive approach to protect river water quality is needed within the European Water Framework Directive. Non-target screening of a complete chemical fingerprint of the aquatic ecosystem is essential, to identify chemicals of emerging concern and to reveal their suspicious dynamic patterns in river water. This requires a new combination of two measurement paradigms: the path of potential pollution should be traced through the river network, while there may be many compounds that make up this chemical composition - both known and unknown. Dedicated data processing of ongoing GC-MS measurements at 9 sites along the Rhine using PARAFAC2 for non-target screening, combined with spatiotemporal modelling of these sites within the river network using path modelling (Process PLS), provided a new integrated approach to track chemicals through the Rhine catchment, and tentatively identify known and as-yet unknown potential pollutants based on non-target screening and spatiotemporal behaviour.",
+        "categories": [
+          "stat.AP"
+        ],
+        "published": "2022-07-11T12:06:53+00:00",
+        "url": "https://arxiv.org/pdf/2207.04805v3",
+        "resource_uri": "arxiv://2207.04805v3",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2002.00270v1",
+        "title": "A New Derivative-Free Linear Approximation for Solving the Network Water Flow Problem with Convergence Guarantees",
+        "authors": [
+          "Shen Wang",
+          "Ahmad F. Taha",
+          "Lina Sela",
+          "Marcio Giacomoni",
+          "Nikolaos Gatsis"
+        ],
+        "abstract": "Addressing challenges in urban water infrastructure systems including aging infrastructure, supply uncertainty, extreme events, and security threats, depend highly on water distribution networks modeling emphasizing the importance of realistic assumptions, modeling complexities, and scalable solutions. In this study, we propose a derivative-free, linear approximation for solving the network water flow problem (WFP). The proposed approach takes advantage of the special form of the nonlinear head loss equations and, after the transformation of variables and constraints, the WFP reduces to a linear optimization problem that can be efficiently solved by modern linear solvers. Ultimately, the proposed approach amounts to solving a series of linear optimization problems. We demonstrate the proposed approach through several case studies and show that the approach can model arbitrary network topologies and various types of valves and pumps, thus providing modeling flexibility. Under mild conditions, we show that the proposed linear approximation converges. We provide sensitivity analysis and discuss in detail the current limitations of our approach and suggest solutions to overcome these. All the codes, tested networks, and results are freely available on Github for research reproducibility.",
+        "categories": [
+          "math.OC",
+          "eess.SY"
+        ],
+        "published": "2020-02-01T20:08:59+00:00",
+        "url": "https://arxiv.org/pdf/2002.00270v1",
+        "resource_uri": "arxiv://2002.00270v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1706.00646v3",
+        "title": "A context-aware e-bike system to reduce pollution inhalation while cycling",
+        "authors": [
+          "Shaun Sweeney",
+          "Rodrigo Ordonez-Hurtado",
+          "Francesco Pilla",
+          "Giovanni Russo",
+          "David Timoney",
+          "Robert Shorten"
+        ],
+        "abstract": "The effect of transport-related pollution on human health is fast becoming recognised as a major issue in cities worldwide. Cyclists, in particular, face great risks, as they typically are most exposed to tail-pipe emissions. Three avenues are being explored worldwide in the fight against urban pollution: (i) outright bans on polluting vehicles and embracing zero tailpipe emission vehicles; (ii) measuring air-quality as a means to better informing citizens of zones of higher pollution; and (iii) developing smart mobility devices that seek to minimize the effect of polluting devices on citizens as they transport goods and individuals in our cities. Following this latter direction, in this paper we present a new way to protect cyclists from the effect of urban pollution. Namely, by exploiting the actuation possibilities afforded by pedelecs or e-bikes (electric bikes), we design a cyber-physical system that mitigates the effect of urban pollution by indirectly controlling the breathing rate of cyclists in polluted areas. Results from a real device are presented to illustrate the efficacy of our system.",
+        "categories": [
+          "eess.SY"
+        ],
+        "published": "2017-06-02T12:09:42+00:00",
+        "url": "https://arxiv.org/pdf/1706.00646v3",
+        "resource_uri": "arxiv://1706.00646v3",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1211.7294v1",
+        "title": "Copper passivation procedure for water-filled copper cells for applications in metrology",
+        "authors": [
+          "Bruno Bu\u00e9e",
+          "Alexandre Verg\u00e9",
+          "Vladimir Vidal",
+          "Eric Georgin",
+          "Fernando Sparasci"
+        ],
+        "abstract": "In the framework of the European research project MeteoMet, the LNE-CNAM and the LNE-CETIAT are developing novel copper cells for the determination of the water vapour pressure equation and the measurement of the triple point of water temperature at the highest degree of accuracy.\n  The Water Vapour Pressure Equation (WVPE) is the basic formula for the calculation of the vapour pressure and other humidity related quantities. Improvement in the uncertainty of the water vapour formulation in the temperature range between -80^{\\cdot}C (and possibly down to -90^{\\cdot}C) and +100^{\\cdot}C is needed for the improvement of primary standards in the field of hygrometry. The Triple Point of Water (TPW, temperature 273,16 K) plays a key role in thermometry, because of its threefold function. On one side, it defines the temperature unit, the kelvin. On the other side, it is the reference point in Standard Platinum Resistance Thermometer (SPRT) calibrations, according to the International Temperature Scale of 1990 (ITS-90). Finally, it is the connection point between the current definition of the kelvin and the future one, based on the Boltzmann constant.\n  Copper cells for WVPE and TPW allow highly accurate temperature control, fast thermal response time and excellent thermal uniformity, because of the elevated copper thermal conductivity. Thus, they can be an outstanding tool for reducing measurement uncertainty. Nevertheless, accurate filling techniques and procedures are necessary, to minimize water contamination and get stable, accurate and reproducible results.\n  This report describes the filling system and the copper passivation and cleaning procedure, as well as the method for filling copper cells with high-purity water.",
+        "categories": [
+          "physics.ins-det"
+        ],
+        "published": "2012-11-30T15:53:49+00:00",
+        "url": "https://arxiv.org/pdf/1211.7294v1",
+        "resource_uri": "arxiv://1211.7294v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1807.03460v1",
+        "title": "Flexible Bond and Angle, FBA/epsilon model of water",
+        "authors": [
+          "Ra\u00fal Fuentes-Azcatl",
+          "Marcia C. Barbosa"
+        ],
+        "abstract": "We propose a new flexible force field for water. The model in addition to the Lennard-Jones and electrostatic parameters, includes the flexibility of the OH bonds and angles. The parameters are selected to give the experimental values of the density and dielectric constant of water at at 1 bar at 240K and the dipole moment of minimum density. The FBA/epsilon reproduces the experimental values of structural, thermodynamic and the phase behavior of water in a wide range of temperatures with better accuracy than atomistic and other flexible models. We expect that this new approach would be suitable for studying water solutions.",
+        "categories": [
+          "physics.comp-ph"
+        ],
+        "published": "2018-07-10T03:21:51+00:00",
+        "url": "https://arxiv.org/pdf/1807.03460v1",
+        "resource_uri": "arxiv://1807.03460v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1701.08212v1",
+        "title": "The GangaWatch Mobile App to Enable Usage of Water Data in Every Day Decisions Integrating Historical and Real-time Sensing Data",
+        "authors": [
+          "Sandeep S Sandha",
+          "Biplav Srivastava",
+          "Sukanya Randhawa"
+        ],
+        "abstract": "We demonstrate a novel mobile application called GangaWatch that makes water pollution data usable and accessible focusing on one of the most polluted river basins in the world. It is intended to engage common public who want to see water condition and safe limits, and their relevance based on different purposes. The data is a combination of old data determined from lab tests on physical samples and new data from real time sensors collected from Ganga basin. The platform is open for contribution from others, the data is also available for reuse via public APIs, and it has already been used to derive new insights.",
+        "categories": [
+          "cs.CY"
+        ],
+        "published": "2017-01-27T22:32:18+00:00",
+        "url": "https://arxiv.org/pdf/1701.08212v1",
+        "resource_uri": "arxiv://1701.08212v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2010.07287v1",
+        "title": "Pathological Water Science -- Four Examples and What They Have in Common",
+        "authors": [
+          "Daniel C. Elton",
+          "Peter D. Spencer"
+        ],
+        "abstract": "Pathological science occurs when well-intentioned scientists spend extended time and resources studying a phenomena that isn't real. Researchers who get caught up in pathological science are usually following the scientific method and performing careful experiments, but they get tricked by nature. The study of water has had several protracted episodes of pathological science, a few of which are still ongoing. We discuss four areas of pathological water science -polywater, the Mpemba effect, Pollack's \"fourth phase\" of water, and the effects of static magnetic fields on water. Some common water-specific issues emerge such as the contamination and confounding of experiments with dissolved solutes and nanobubbles. General issues also emerge such as imprecision in defining what is being studied, bias towards confirmation rather than falsification, and poor standards for reproducibility. We hope this work helps researchers avoid wasting valuable time and resources pursuing pathological science.",
+        "categories": [
+          "physics.hist-ph",
+          "cond-mat.soft"
+        ],
+        "published": "2020-10-13T23:04:16+00:00",
+        "url": "https://arxiv.org/pdf/2010.07287v1",
+        "resource_uri": "arxiv://2010.07287v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2204.01842v1",
+        "title": "Surface microlenses for much more efficient photodegradation in water treatment",
+        "authors": [
+          "Qiuyun Lu",
+          "Qiwei Xu",
+          "Jia Meng",
+          "Zuo Tong How",
+          "Pamela Chelme-Ayala",
+          "Xihua Wang",
+          "Mohamed Gamal El-Din",
+          "Xuehua Zhang"
+        ],
+        "abstract": "The global need for clean water requires sustainable technology for purifying contaminated water. Highly efficient solar-driven photodegradation is a sustainable strategy for wastewater treatment. In this work, we demonstrate that the photodegradation efficiency of micropollutants in water can be improved by ~2-24 times by leveraging polymeric microlenses (MLs). These microlenses (MLs) are fabricated from the in-situ polymerization of surface nanodroplets. We found that photodegradation efficiency (\u03b7) in water correlates approximately linearly with the sum of the intensity from all focal points of MLs, although no difference in the photodegradation pathway is detected from the chemical analysis of the byproducts. With the same overall power over a given surface area, \u03b7 is doubled by using ordered arrays, compared to heterogeneous MLs on an unpatterned substrate. Higher \u03b7 from ML arrays may be attributed to a coupled effect from the focal points on the same plane that creates high local concentrations of active species to further speed up the rate of photodegradation. As a proof-of-concept for ML-enhanced water treatment, MLs were formed on the inner wall of glass bottles that were used as containers for water to be treated. Three representative micropollutants (norfloxacin, sulfadiazine, and sulfamethoxazole) in the bottles functionalized by MLs were photodegraded by 30% to 170% faster than in normal bottles. Our findings suggest that the ML-enhanced photodegradation may lead to a highly efficient solar water purification approach without a large solar collector size. Such an approach may be particularly suitable for portable transparent bottles in remote regions.",
+        "categories": [
+          "physics.chem-ph",
+          "cond-mat.mtrl-sci"
+        ],
+        "published": "2022-03-31T21:40:15+00:00",
+        "url": "https://arxiv.org/pdf/2204.01842v1",
+        "resource_uri": "arxiv://2204.01842v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2501.00158v1",
+        "title": "Urban Water Consumption Forecasting Using Deep Learning and Correlated District Metered Areas",
+        "authors": [
+          "Kleanthis Malialis",
+          "Nefeli Mavri",
+          "Stelios G. Vrachimis",
+          "Marios S. Kyriakou",
+          "Demetrios G. Eliades",
+          "Marios M. Polycarpou"
+        ],
+        "abstract": "Accurate water consumption forecasting is a crucial tool for water utilities and policymakers, as it helps ensure a reliable supply, optimize operations, and support infrastructure planning. Urban Water Distribution Networks (WDNs) are divided into District Metered Areas (DMAs), where water flow is monitored to efficiently manage resources. This work focuses on short-term forecasting of DMA consumption using deep learning and aims to address two key challenging issues. First, forecasting based solely on a DMA's historical data may lack broader context and provide limited insights. Second, DMAs may experience sensor malfunctions providing incorrect data, or some DMAs may not be monitored at all due to computational costs, complicating accurate forecasting. We propose a novel method that first identifies DMAs with correlated consumption patterns and then uses these patterns, along with the DMA's local data, as input to a deep learning model for forecasting. In a real-world study with data from five DMAs, we show that: i) the deep learning model outperforms a classical statistical model; ii) accurate forecasting can be carried out using only correlated DMAs' consumption patterns; and iii) even when a DMA's local data is available, including correlated DMAs' data improves accuracy.",
+        "categories": [
+          "cs.LG",
+          "cs.CY"
+        ],
+        "published": "2024-12-30T22:03:54+00:00",
+        "url": "https://arxiv.org/pdf/2501.00158v1",
+        "resource_uri": "arxiv://2501.00158v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1709.01443v1",
+        "title": "A modeling system for monitoring the air - water pollution",
+        "authors": [
+          "V. F. Krapivin",
+          "C. A. Varotsos",
+          "B. Q. Nghia"
+        ],
+        "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems and 31 functional elements, which are described in detail. It is shown that the combined use of model and field observations allows reliable recording of water quality and optimization of the monitoring regime. Finally, simulation experiments in a lagoon are presented, demonstrating the fidelity of the proposed modelling system to optimize water quality control through regular in field measurements and simulations.",
+        "categories": [
+          "physics.geo-ph"
+        ],
+        "published": "2017-09-01T16:12:08+00:00",
+        "url": "https://arxiv.org/pdf/1709.01443v1",
+        "resource_uri": "arxiv://1709.01443v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2210.14131v1",
+        "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+        "authors": [
+          "Salvador Bar\u00e1",
+          "Carmen Bao-Varela",
+          "Fabio Falchi"
+        ],
+        "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we provide the explicit conversion equations between the photon volume concentration and the traditional light photometry quantities. This equivalent description of the light pollution levels provides some relevant insights that help to identify artificial light at night as a standard pollutant. It also enables a complementary way of expressing artificial light exposures for environmental and public health research and regulatory purposes.",
+        "categories": [
+          "astro-ph.IM",
+          "physics.optics"
+        ],
+        "published": "2022-10-25T16:29:13+00:00",
+        "url": "https://arxiv.org/pdf/2210.14131v1",
+        "resource_uri": "arxiv://2210.14131v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1804.02436v1",
+        "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+        "authors": [
+          "Luc Montagnier",
+          "Jamal A\u00efssa",
+          "Antonio Capolupo",
+          "Travis J. A. Craddock",
+          "Philip Kurian",
+          "Claude Lavallee",
+          "Albino Polcari",
+          "Paola Romano",
+          "Alberto Tedeschi",
+          "Giuseppe Vitiello"
+        ],
+        "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations comprise a pattern of fields which constitutes the electromagnetic image of DNA in the surrounding water, which is what the polymerase enzyme actually recognizes in the DNA water environment. The experimental realization of PCR amplification, achieved through replacement of the DNA template by the treatment of pure water with electromagnetic signals recorded from viral and bacterial DNA solutions, is found consistent with the gauge theory paradigm of quantum fields.",
+        "categories": [
+          "q-bio.OT"
+        ],
+        "published": "2018-03-29T23:04:17+00:00",
+        "url": "https://arxiv.org/pdf/1804.02436v1",
+        "resource_uri": "arxiv://1804.02436v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2311.10579v1",
+        "title": "Graph Neural Networks for Pressure Estimation in Water Distribution Systems",
+        "authors": [
+          "Huy Truong",
+          "Andr\u00e9s Tello",
+          "Alexander Lazovik",
+          "Victoria Degeler"
+        ],
+        "abstract": "Pressure and flow estimation in Water Distribution Networks (WDN) allows water management companies to optimize their control operations. For many years, mathematical simulation tools have been the most common approach to reconstructing an estimate of the WDN hydraulics. However, pure physics-based simulations involve several challenges, e.g. partially observable data, high uncertainty, and extensive manual configuration. Thus, data-driven approaches have gained traction to overcome such limitations. In this work, we combine physics-based modeling and Graph Neural Networks (GNN), a data-driven approach, to address the pressure estimation problem. First, we propose a new data generation method using a mathematical simulation but not considering temporal patterns and including some control parameters that remain untouched in previous works; this contributes to a more diverse training data. Second, our training strategy relies on random sensor placement making our GNN-based estimation model robust to unexpected sensor location changes. Third, a realistic evaluation protocol considers real temporal patterns and additionally injects the uncertainties intrinsic to real-world scenarios. Finally, a multi-graph pre-training strategy allows the model to be reused for pressure estimation in unseen target WDNs. Our GNN-based model estimates the pressure of a large-scale WDN in The Netherlands with a MAE of 1.94mH$_2$O and a MAPE of 7%, surpassing the performance of previous studies. Likewise, it outperformed previous approaches on other WDN benchmarks, showing a reduction of absolute error up to approximately 52% in the best cases.",
+        "categories": [
+          "cs.LG"
+        ],
+        "published": "2023-11-17T15:30:12+00:00",
+        "url": "https://arxiv.org/pdf/2311.10579v1",
+        "resource_uri": "arxiv://2311.10579v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2507.22797v2",
+        "title": "Helmholtz boundary integral methods and the pollution effect",
+        "authors": [
+          "Jeffrey Galkowski",
+          "Manas Rachh",
+          "Euan A. Spence"
+        ],
+        "abstract": "This paper is concerned with solving the Helmholtz exterior Dirichlet and Neumann problems with large wavenumber $k$ and smooth obstacles using the standard second-kind boundary integral equations (BIEs) for these problems. We consider Galerkin and collocation methods - with subspaces consisting of $\\textit{either}$ piecewise polynomials (in 2-d for collocation, in any dimension for Galerkin) $\\textit{or}$ trigonometric polynomials (in 2-d) - as well as a fully discrete quadrature (a.k.a., Nystr\u00f6m) method based on trigonometric polynomials (in 2-d).\n  For each of these methods, we address the fundamental question: how quickly must $N$, the dimension of the approximation space, grow with $k$ to maintain accuracy as $k\\to\\infty$?\n  For the methods involving piecewise-polynomials, we give sufficient conditions for $k$-uniform quasi-optimality. For the Galerkin method we show that these conditions are, in fact, necessary and sufficient. In particular we prove that the Galerkin method $\\textit{suffers from the pollution effect}$; i.e., $N$ growing like $k^{d-1}$ is often not sufficient for $k$-uniform quasi-optimality. For the Dirichlet BIEs, pollution occurs when the obstacle is trapping - and we also give numerical experiments illustrating this - but for the Neumann BIEs pollution occurs even when the obstacle is a ball.\n  For all the methods involving trigonometric polynomials, we show that, up to potential factors of $k^\u03b5$ for any $\u03b5>0$, there is no pollution (even for trapping obstacles).\n  These are the first results about $k$-explicit convergence of collocation or Nystr\u00f6m methods applied to the Dirichlet BIEs, the first results about $k$-explicit convergence of any method used to solve the standard second-kind Neumann BIEs, and the first results proving that a boundary integral method applied to the Helmholtz equation suffers from the pollution effect.",
+        "categories": [
+          "math.NA",
+          "math.AP"
+        ],
+        "published": "2025-07-30T15:59:23+00:00",
+        "url": "https://arxiv.org/pdf/2507.22797v2",
+        "resource_uri": "arxiv://2507.22797v2",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2207.04805v3",
+        "title": "Monitoring pollution pathways in river water by predictive path modelling using untargeted GC-MS measurements",
+        "authors": [
+          "Maria Cairoli",
+          "Andr\u00e9 van den Doel",
+          "Berber Postma",
+          "Tim Offermans",
+          "Henk Zemmelink",
+          "Gerard Stroomberg",
+          "Lutgarde Buydens",
+          "Geert van Kollenburg",
+          "Jeroen Jansen"
+        ],
+        "abstract": "A comprehensive approach to protect river water quality is needed within the European Water Framework Directive. Non-target screening of a complete chemical fingerprint of the aquatic ecosystem is essential, to identify chemicals of emerging concern and to reveal their suspicious dynamic patterns in river water. This requires a new combination of two measurement paradigms: the path of potential pollution should be traced through the river network, while there may be many compounds that make up this chemical composition - both known and unknown. Dedicated data processing of ongoing GC-MS measurements at 9 sites along the Rhine using PARAFAC2 for non-target screening, combined with spatiotemporal modelling of these sites within the river network using path modelling (Process PLS), provided a new integrated approach to track chemicals through the Rhine catchment, and tentatively identify known and as-yet unknown potential pollutants based on non-target screening and spatiotemporal behaviour.",
+        "categories": [
+          "stat.AP"
+        ],
+        "published": "2022-07-11T12:06:53+00:00",
+        "url": "https://arxiv.org/pdf/2207.04805v3",
+        "resource_uri": "arxiv://2207.04805v3",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2003.08873v1",
+        "title": "Adsorption of H$_2$ on Amorphous Solid Water Studied with Molecular Dynamics Simulations",
+        "authors": [
+          "G. Molpeceres",
+          "J. K\u00e4stner"
+        ],
+        "abstract": "We investigated the behavior of H$_2$, main constituent of the gas phase in dense clouds, after collision with amorphous solid water (ASW) surfaces, one of the most abundant chemical species of interstellar ices. We developed a general framework to study the adsorption dynamics of light species on interstellar ices. We provide binding energies and their distribution, sticking probabilities for incident energies between 1 meV and 60 meV, and thermal sticking coefficients between 10 and 300 K for surface temperatures from 10 to 110 K. We found that the sticking probability depends strongly on the adsorbate kinetic energy and the surface temperature, but hardly on the angle of incidence. We observed finite sticking probabilities above the thermal desorption temperature. Adsorption and thermal desorption should be considered as separate events with separate time scales. Laboratory results for these species have shown a gap in the trends attributed to the differently employed experimental techniques. Our results complement observations and extend them, increasing the range of gas temperatures under consideration. We plan to employ our method to study a variety of adsorbates, including radical and charged species.",
+        "categories": [
+          "physics.chem-ph",
+          "astro-ph.GA"
+        ],
+        "published": "2020-03-19T15:53:28+00:00",
+        "url": "https://arxiv.org/pdf/2003.08873v1",
+        "resource_uri": "arxiv://2003.08873v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "0912.0255v1",
+        "title": "Data Preservation in High Energy Physics",
+        "authors": [
+          "Dphep Study Group"
+        ],
+        "abstract": "Data from high-energy physics (HEP) experiments are collected with significant financial and human effort and are mostly unique. At the same time, HEP has no coherent strategy for data preservation and re-use. An inter-experimental Study Group on HEP data preservation and long-term analysis was convened at the end of 2008 and held two workshops, at DESY (January 2009) and SLAC (May 2009). This document is an intermediate report to the International Committee for Future Accelerators (ICFA) of the reflections of this Study Group.",
+        "categories": [
+          "hep-ex",
+          "cs.DL",
+          "physics.data-an"
+        ],
+        "published": "2009-12-01T22:32:31+00:00",
+        "url": "https://arxiv.org/pdf/0912.0255v1",
+        "resource_uri": "arxiv://0912.0255v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1706.00646v3",
+        "title": "A context-aware e-bike system to reduce pollution inhalation while cycling",
+        "authors": [
+          "Shaun Sweeney",
+          "Rodrigo Ordonez-Hurtado",
+          "Francesco Pilla",
+          "Giovanni Russo",
+          "David Timoney",
+          "Robert Shorten"
+        ],
+        "abstract": "The effect of transport-related pollution on human health is fast becoming recognised as a major issue in cities worldwide. Cyclists, in particular, face great risks, as they typically are most exposed to tail-pipe emissions. Three avenues are being explored worldwide in the fight against urban pollution: (i) outright bans on polluting vehicles and embracing zero tailpipe emission vehicles; (ii) measuring air-quality as a means to better informing citizens of zones of higher pollution; and (iii) developing smart mobility devices that seek to minimize the effect of polluting devices on citizens as they transport goods and individuals in our cities. Following this latter direction, in this paper we present a new way to protect cyclists from the effect of urban pollution. Namely, by exploiting the actuation possibilities afforded by pedelecs or e-bikes (electric bikes), we design a cyber-physical system that mitigates the effect of urban pollution by indirectly controlling the breathing rate of cyclists in polluted areas. Results from a real device are presented to illustrate the efficacy of our system.",
+        "categories": [
+          "eess.SY"
+        ],
+        "published": "2017-06-02T12:09:42+00:00",
+        "url": "https://arxiv.org/pdf/1706.00646v3",
+        "resource_uri": "arxiv://1706.00646v3",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1807.03460v1",
+        "title": "Flexible Bond and Angle, FBA/epsilon model of water",
+        "authors": [
+          "Ra\u00fal Fuentes-Azcatl",
+          "Marcia C. Barbosa"
+        ],
+        "abstract": "We propose a new flexible force field for water. The model in addition to the Lennard-Jones and electrostatic parameters, includes the flexibility of the OH bonds and angles. The parameters are selected to give the experimental values of the density and dielectric constant of water at at 1 bar at 240K and the dipole moment of minimum density. The FBA/epsilon reproduces the experimental values of structural, thermodynamic and the phase behavior of water in a wide range of temperatures with better accuracy than atomistic and other flexible models. We expect that this new approach would be suitable for studying water solutions.",
+        "categories": [
+          "physics.comp-ph"
+        ],
+        "published": "2018-07-10T03:21:51+00:00",
+        "url": "https://arxiv.org/pdf/1807.03460v1",
+        "resource_uri": "arxiv://1807.03460v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1211.7294v1",
+        "title": "Copper passivation procedure for water-filled copper cells for applications in metrology",
+        "authors": [
+          "Bruno Bu\u00e9e",
+          "Alexandre Verg\u00e9",
+          "Vladimir Vidal",
+          "Eric Georgin",
+          "Fernando Sparasci"
+        ],
+        "abstract": "In the framework of the European research project MeteoMet, the LNE-CNAM and the LNE-CETIAT are developing novel copper cells for the determination of the water vapour pressure equation and the measurement of the triple point of water temperature at the highest degree of accuracy.\n  The Water Vapour Pressure Equation (WVPE) is the basic formula for the calculation of the vapour pressure and other humidity related quantities. Improvement in the uncertainty of the water vapour formulation in the temperature range between -80^{\\cdot}C (and possibly down to -90^{\\cdot}C) and +100^{\\cdot}C is needed for the improvement of primary standards in the field of hygrometry. The Triple Point of Water (TPW, temperature 273,16 K) plays a key role in thermometry, because of its threefold function. On one side, it defines the temperature unit, the kelvin. On the other side, it is the reference point in Standard Platinum Resistance Thermometer (SPRT) calibrations, according to the International Temperature Scale of 1990 (ITS-90). Finally, it is the connection point between the current definition of the kelvin and the future one, based on the Boltzmann constant.\n  Copper cells for WVPE and TPW allow highly accurate temperature control, fast thermal response time and excellent thermal uniformity, because of the elevated copper thermal conductivity. Thus, they can be an outstanding tool for reducing measurement uncertainty. Nevertheless, accurate filling techniques and procedures are necessary, to minimize water contamination and get stable, accurate and reproducible results.\n  This report describes the filling system and the copper passivation and cleaning procedure, as well as the method for filling copper cells with high-purity water.",
+        "categories": [
+          "physics.ins-det"
+        ],
+        "published": "2012-11-30T15:53:49+00:00",
+        "url": "https://arxiv.org/pdf/1211.7294v1",
+        "resource_uri": "arxiv://1211.7294v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1701.08212v1",
+        "title": "The GangaWatch Mobile App to Enable Usage of Water Data in Every Day Decisions Integrating Historical and Real-time Sensing Data",
+        "authors": [
+          "Sandeep S Sandha",
+          "Biplav Srivastava",
+          "Sukanya Randhawa"
+        ],
+        "abstract": "We demonstrate a novel mobile application called GangaWatch that makes water pollution data usable and accessible focusing on one of the most polluted river basins in the world. It is intended to engage common public who want to see water condition and safe limits, and their relevance based on different purposes. The data is a combination of old data determined from lab tests on physical samples and new data from real time sensors collected from Ganga basin. The platform is open for contribution from others, the data is also available for reuse via public APIs, and it has already been used to derive new insights.",
+        "categories": [
+          "cs.CY"
+        ],
+        "published": "2017-01-27T22:32:18+00:00",
+        "url": "https://arxiv.org/pdf/1701.08212v1",
+        "resource_uri": "arxiv://1701.08212v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1302.6310v1",
+        "title": "Estimating Sectoral Pollution Load in Lagos, Nigeria Using Data Mining Techniques",
+        "authors": [
+          "Adesesan . B Adeyemo",
+          "Adebola A. Oketola",
+          "Emmanuel O. Adetula",
+          "O. Osibanjo"
+        ],
+        "abstract": "Industrial pollution is often considered to be one of the prime factors contributing to air, water and soil pollution. Sectoral pollution loads (ton/yr) into different media (i.e. air, water and land) in Lagos were estimated using Industrial Pollution Projected System (IPPS). These were further studied using Artificial neural Networks (ANNs), a data mining technique that has the ability of detecting and describing patterns in large data sets with variables that are non- linearly related. Time Lagged Recurrent Network (TLRN) appeared as the best Neural Network model among all the neural networks considered which includes Multilayer Perceptron (MLP) Network, Generalized Feed Forward Neural Network (GFNN), Radial Basis Function (RBF) Network and Recurrent Network (RN). TLRN modelled the data-sets better than the others in terms of the mean average error (MAE) (0.14), time (39 s) and linear correlation coefficient (0.84). The results showed that Artificial Neural Networks (ANNs) technique (i.e., Time Lagged Recurrent Network) is also applicable and effective in environmental assessment study. Keywords: Artificial Neural Networks (ANNs), Data Mining Techniques, Industrial Pollution Projection System (IPPS), Pollution load, Pollution Intensity.",
+        "categories": [
+          "cs.NE"
+        ],
+        "published": "2013-02-26T04:22:44+00:00",
+        "url": "https://arxiv.org/pdf/1302.6310v1",
+        "resource_uri": "arxiv://1302.6310v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2501.00158v1",
+        "title": "Urban Water Consumption Forecasting Using Deep Learning and Correlated District Metered Areas",
+        "authors": [
+          "Kleanthis Malialis",
+          "Nefeli Mavri",
+          "Stelios G. Vrachimis",
+          "Marios S. Kyriakou",
+          "Demetrios G. Eliades",
+          "Marios M. Polycarpou"
+        ],
+        "abstract": "Accurate water consumption forecasting is a crucial tool for water utilities and policymakers, as it helps ensure a reliable supply, optimize operations, and support infrastructure planning. Urban Water Distribution Networks (WDNs) are divided into District Metered Areas (DMAs), where water flow is monitored to efficiently manage resources. This work focuses on short-term forecasting of DMA consumption using deep learning and aims to address two key challenging issues. First, forecasting based solely on a DMA's historical data may lack broader context and provide limited insights. Second, DMAs may experience sensor malfunctions providing incorrect data, or some DMAs may not be monitored at all due to computational costs, complicating accurate forecasting. We propose a novel method that first identifies DMAs with correlated consumption patterns and then uses these patterns, along with the DMA's local data, as input to a deep learning model for forecasting. In a real-world study with data from five DMAs, we show that: i) the deep learning model outperforms a classical statistical model; ii) accurate forecasting can be carried out using only correlated DMAs' consumption patterns; and iii) even when a DMA's local data is available, including correlated DMAs' data improves accuracy.",
+        "categories": [
+          "cs.LG",
+          "cs.CY"
+        ],
+        "published": "2024-12-30T22:03:54+00:00",
+        "url": "https://arxiv.org/pdf/2501.00158v1",
+        "resource_uri": "arxiv://2501.00158v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2410.14929v1",
+        "title": "Water quality polluted by total suspended solids classified within an Artificial Neural Network approach",
+        "authors": [
+          "I. Luviano Soto",
+          "Y. Concha S\u00e1nchez",
+          "A. Raya"
+        ],
+        "abstract": "This study investigates the application of an artificial neural network framework for analysing water pollution caused by solids. Water pollution by suspended solids poses significant environmental and health risks. Traditional methods for assessing and predicting pollution levels are often time-consuming and resource-intensive. To address these challenges, we developed a model that leverages a comprehensive dataset of water quality from total suspended solids. A convolutional neural network was trained under a transfer learning approach using data corresponding to different total suspended solids concentrations, with the goal of accurately predicting low, medium and high pollution levels based on various input variables. Our model demonstrated high predictive accuracy, outperforming conventional statistical methods in terms of both speed and reliability. The results suggest that the artificial neural network framework can serve as an effective tool for real-time monitoring and management of water pollution, facilitating proactive decision-making and policy formulation. This approach not only enhances our understanding of pollution dynamics but also underscores the potential of machine learning techniques in environmental science.",
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.CV"
+        ],
+        "published": "2024-10-19T01:33:08+00:00",
+        "url": "https://arxiv.org/pdf/2410.14929v1",
+        "resource_uri": "arxiv://2410.14929v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1709.01443v1",
+        "title": "A modeling system for monitoring the air - water pollution",
+        "authors": [
+          "V. F. Krapivin",
+          "C. A. Varotsos",
+          "B. Q. Nghia"
+        ],
+        "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems and 31 functional elements, which are described in detail. It is shown that the combined use of model and field observations allows reliable recording of water quality and optimization of the monitoring regime. Finally, simulation experiments in a lagoon are presented, demonstrating the fidelity of the proposed modelling system to optimize water quality control through regular in field measurements and simulations.",
+        "categories": [
+          "physics.geo-ph"
+        ],
+        "published": "2017-09-01T16:12:08+00:00",
+        "url": "https://arxiv.org/pdf/1709.01443v1",
+        "resource_uri": "arxiv://1709.01443v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2210.14131v1",
+        "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+        "authors": [
+          "Salvador Bar\u00e1",
+          "Carmen Bao-Varela",
+          "Fabio Falchi"
+        ],
+        "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we provide the explicit conversion equations between the photon volume concentration and the traditional light photometry quantities. This equivalent description of the light pollution levels provides some relevant insights that help to identify artificial light at night as a standard pollutant. It also enables a complementary way of expressing artificial light exposures for environmental and public health research and regulatory purposes.",
+        "categories": [
+          "astro-ph.IM",
+          "physics.optics"
+        ],
+        "published": "2022-10-25T16:29:13+00:00",
+        "url": "https://arxiv.org/pdf/2210.14131v1",
+        "resource_uri": "arxiv://2210.14131v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1804.02436v1",
+        "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+        "authors": [
+          "Luc Montagnier",
+          "Jamal A\u00efssa",
+          "Antonio Capolupo",
+          "Travis J. A. Craddock",
+          "Philip Kurian",
+          "Claude Lavallee",
+          "Albino Polcari",
+          "Paola Romano",
+          "Alberto Tedeschi",
+          "Giuseppe Vitiello"
+        ],
+        "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations comprise a pattern of fields which constitutes the electromagnetic image of DNA in the surrounding water, which is what the polymerase enzyme actually recognizes in the DNA water environment. The experimental realization of PCR amplification, achieved through replacement of the DNA template by the treatment of pure water with electromagnetic signals recorded from viral and bacterial DNA solutions, is found consistent with the gauge theory paradigm of quantum fields.",
+        "categories": [
+          "q-bio.OT"
+        ],
+        "published": "2018-03-29T23:04:17+00:00",
+        "url": "https://arxiv.org/pdf/1804.02436v1",
+        "resource_uri": "arxiv://1804.02436v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2311.10579v1",
+        "title": "Graph Neural Networks for Pressure Estimation in Water Distribution Systems",
+        "authors": [
+          "Huy Truong",
+          "Andr\u00e9s Tello",
+          "Alexander Lazovik",
+          "Victoria Degeler"
+        ],
+        "abstract": "Pressure and flow estimation in Water Distribution Networks (WDN) allows water management companies to optimize their control operations. For many years, mathematical simulation tools have been the most common approach to reconstructing an estimate of the WDN hydraulics. However, pure physics-based simulations involve several challenges, e.g. partially observable data, high uncertainty, and extensive manual configuration. Thus, data-driven approaches have gained traction to overcome such limitations. In this work, we combine physics-based modeling and Graph Neural Networks (GNN), a data-driven approach, to address the pressure estimation problem. First, we propose a new data generation method using a mathematical simulation but not considering temporal patterns and including some control parameters that remain untouched in previous works; this contributes to a more diverse training data. Second, our training strategy relies on random sensor placement making our GNN-based estimation model robust to unexpected sensor location changes. Third, a realistic evaluation protocol considers real temporal patterns and additionally injects the uncertainties intrinsic to real-world scenarios. Finally, a multi-graph pre-training strategy allows the model to be reused for pressure estimation in unseen target WDNs. Our GNN-based model estimates the pressure of a large-scale WDN in The Netherlands with a MAE of 1.94mH$_2$O and a MAPE of 7%, surpassing the performance of previous studies. Likewise, it outperformed previous approaches on other WDN benchmarks, showing a reduction of absolute error up to approximately 52% in the best cases.",
+        "categories": [
+          "cs.LG"
+        ],
+        "published": "2023-11-17T15:30:12+00:00",
+        "url": "https://arxiv.org/pdf/2311.10579v1",
+        "resource_uri": "arxiv://2311.10579v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2507.22797v2",
+        "title": "Helmholtz boundary integral methods and the pollution effect",
+        "authors": [
+          "Jeffrey Galkowski",
+          "Manas Rachh",
+          "Euan A. Spence"
+        ],
+        "abstract": "This paper is concerned with solving the Helmholtz exterior Dirichlet and Neumann problems with large wavenumber $k$ and smooth obstacles using the standard second-kind boundary integral equations (BIEs) for these problems. We consider Galerkin and collocation methods - with subspaces consisting of $\\textit{either}$ piecewise polynomials (in 2-d for collocation, in any dimension for Galerkin) $\\textit{or}$ trigonometric polynomials (in 2-d) - as well as a fully discrete quadrature (a.k.a., Nystr\u00f6m) method based on trigonometric polynomials (in 2-d).\n  For each of these methods, we address the fundamental question: how quickly must $N$, the dimension of the approximation space, grow with $k$ to maintain accuracy as $k\\to\\infty$?\n  For the methods involving piecewise-polynomials, we give sufficient conditions for $k$-uniform quasi-optimality. For the Galerkin method we show that these conditions are, in fact, necessary and sufficient. In particular we prove that the Galerkin method $\\textit{suffers from the pollution effect}$; i.e., $N$ growing like $k^{d-1}$ is often not sufficient for $k$-uniform quasi-optimality. For the Dirichlet BIEs, pollution occurs when the obstacle is trapping - and we also give numerical experiments illustrating this - but for the Neumann BIEs pollution occurs even when the obstacle is a ball.\n  For all the methods involving trigonometric polynomials, we show that, up to potential factors of $k^\u03b5$ for any $\u03b5>0$, there is no pollution (even for trapping obstacles).\n  These are the first results about $k$-explicit convergence of collocation or Nystr\u00f6m methods applied to the Dirichlet BIEs, the first results about $k$-explicit convergence of any method used to solve the standard second-kind Neumann BIEs, and the first results proving that a boundary integral method applied to the Helmholtz equation suffers from the pollution effect.",
+        "categories": [
+          "math.NA",
+          "math.AP"
+        ],
+        "published": "2025-07-30T15:59:23+00:00",
+        "url": "https://arxiv.org/pdf/2507.22797v2",
+        "resource_uri": "arxiv://2507.22797v2",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2207.04805v3",
+        "title": "Monitoring pollution pathways in river water by predictive path modelling using untargeted GC-MS measurements",
+        "authors": [
+          "Maria Cairoli",
+          "Andr\u00e9 van den Doel",
+          "Berber Postma",
+          "Tim Offermans",
+          "Henk Zemmelink",
+          "Gerard Stroomberg",
+          "Lutgarde Buydens",
+          "Geert van Kollenburg",
+          "Jeroen Jansen"
+        ],
+        "abstract": "A comprehensive approach to protect river water quality is needed within the European Water Framework Directive. Non-target screening of a complete chemical fingerprint of the aquatic ecosystem is essential, to identify chemicals of emerging concern and to reveal their suspicious dynamic patterns in river water. This requires a new combination of two measurement paradigms: the path of potential pollution should be traced through the river network, while there may be many compounds that make up this chemical composition - both known and unknown. Dedicated data processing of ongoing GC-MS measurements at 9 sites along the Rhine using PARAFAC2 for non-target screening, combined with spatiotemporal modelling of these sites within the river network using path modelling (Process PLS), provided a new integrated approach to track chemicals through the Rhine catchment, and tentatively identify known and as-yet unknown potential pollutants based on non-target screening and spatiotemporal behaviour.",
+        "categories": [
+          "stat.AP"
+        ],
+        "published": "2022-07-11T12:06:53+00:00",
+        "url": "https://arxiv.org/pdf/2207.04805v3",
+        "resource_uri": "arxiv://2207.04805v3",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1706.00646v3",
+        "title": "A context-aware e-bike system to reduce pollution inhalation while cycling",
+        "authors": [
+          "Shaun Sweeney",
+          "Rodrigo Ordonez-Hurtado",
+          "Francesco Pilla",
+          "Giovanni Russo",
+          "David Timoney",
+          "Robert Shorten"
+        ],
+        "abstract": "The effect of transport-related pollution on human health is fast becoming recognised as a major issue in cities worldwide. Cyclists, in particular, face great risks, as they typically are most exposed to tail-pipe emissions. Three avenues are being explored worldwide in the fight against urban pollution: (i) outright bans on polluting vehicles and embracing zero tailpipe emission vehicles; (ii) measuring air-quality as a means to better informing citizens of zones of higher pollution; and (iii) developing smart mobility devices that seek to minimize the effect of polluting devices on citizens as they transport goods and individuals in our cities. Following this latter direction, in this paper we present a new way to protect cyclists from the effect of urban pollution. Namely, by exploiting the actuation possibilities afforded by pedelecs or e-bikes (electric bikes), we design a cyber-physical system that mitigates the effect of urban pollution by indirectly controlling the breathing rate of cyclists in polluted areas. Results from a real device are presented to illustrate the efficacy of our system.",
+        "categories": [
+          "eess.SY"
+        ],
+        "published": "2017-06-02T12:09:42+00:00",
+        "url": "https://arxiv.org/pdf/1706.00646v3",
+        "resource_uri": "arxiv://1706.00646v3",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1712.07800v2",
+        "title": "Model-Based Clustering of Nonparametric Weighted Networks with Application to Water Pollution Analysis",
+        "authors": [
+          "Amal Agarwal",
+          "Lingzhou Xue"
+        ],
+        "abstract": "Water pollution is a major global environmental problem, and it poses a great environmental risk to public health and biological diversity. This work is motivated by assessing the potential environmental threat of coal mining through increased sulfate concentrations in river networks, which do not belong to any simple parametric distribution. However, existing network models mainly focus on binary or discrete networks and weighted networks with known parametric weight distributions. We propose a principled nonparametric weighted network model based on exponential-family random graph models and local likelihood estimation and study its model-based clustering with application to large-scale water pollution network analysis. We do not require any parametric distribution assumption on network weights. The proposed method greatly extends the methodology and applicability of statistical network models. Furthermore, it is scalable to large and complex networks in large-scale environmental studies. The power of our proposed methods is demonstrated in simulation studies and a real application to sulfate pollution network analysis in Ohio watershed located in Pennsylvania, United States.",
+        "categories": [
+          "stat.ME",
+          "cs.SI",
+          "stat.AP",
+          "stat.CO",
+          "stat.ML"
+        ],
+        "published": "2017-12-21T05:36:10+00:00",
+        "url": "https://arxiv.org/pdf/1712.07800v2",
+        "resource_uri": "arxiv://1712.07800v2",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2111.09854v1",
+        "title": "Towards semi-classical analysis for sub-elliptic operators",
+        "authors": [
+          "Veronique Fischer"
+        ],
+        "abstract": "We discuss the recent developments of semi-classical and micro-local analysis in the context of nilpotent Lie groups and for sub-elliptic operators. In particular, we give an overview of pseudo-differential calculi recently defined on nilpotent Lie groups as well as of the notion of quantum limits in the Euclidean and nilpotent cases.",
+        "categories": [
+          "math.FA",
+          "math-ph",
+          "math.AP",
+          "math.OA"
+        ],
+        "published": "2021-11-18T18:30:47+00:00",
+        "url": "https://arxiv.org/pdf/2111.09854v1",
+        "resource_uri": "arxiv://2111.09854v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1211.7294v1",
+        "title": "Copper passivation procedure for water-filled copper cells for applications in metrology",
+        "authors": [
+          "Bruno Bu\u00e9e",
+          "Alexandre Verg\u00e9",
+          "Vladimir Vidal",
+          "Eric Georgin",
+          "Fernando Sparasci"
+        ],
+        "abstract": "In the framework of the European research project MeteoMet, the LNE-CNAM and the LNE-CETIAT are developing novel copper cells for the determination of the water vapour pressure equation and the measurement of the triple point of water temperature at the highest degree of accuracy.\n  The Water Vapour Pressure Equation (WVPE) is the basic formula for the calculation of the vapour pressure and other humidity related quantities. Improvement in the uncertainty of the water vapour formulation in the temperature range between -80^{\\cdot}C (and possibly down to -90^{\\cdot}C) and +100^{\\cdot}C is needed for the improvement of primary standards in the field of hygrometry. The Triple Point of Water (TPW, temperature 273,16 K) plays a key role in thermometry, because of its threefold function. On one side, it defines the temperature unit, the kelvin. On the other side, it is the reference point in Standard Platinum Resistance Thermometer (SPRT) calibrations, according to the International Temperature Scale of 1990 (ITS-90). Finally, it is the connection point between the current definition of the kelvin and the future one, based on the Boltzmann constant.\n  Copper cells for WVPE and TPW allow highly accurate temperature control, fast thermal response time and excellent thermal uniformity, because of the elevated copper thermal conductivity. Thus, they can be an outstanding tool for reducing measurement uncertainty. Nevertheless, accurate filling techniques and procedures are necessary, to minimize water contamination and get stable, accurate and reproducible results.\n  This report describes the filling system and the copper passivation and cleaning procedure, as well as the method for filling copper cells with high-purity water.",
+        "categories": [
+          "physics.ins-det"
+        ],
+        "published": "2012-11-30T15:53:49+00:00",
+        "url": "https://arxiv.org/pdf/1211.7294v1",
+        "resource_uri": "arxiv://1211.7294v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1807.03460v1",
+        "title": "Flexible Bond and Angle, FBA/epsilon model of water",
+        "authors": [
+          "Ra\u00fal Fuentes-Azcatl",
+          "Marcia C. Barbosa"
+        ],
+        "abstract": "We propose a new flexible force field for water. The model in addition to the Lennard-Jones and electrostatic parameters, includes the flexibility of the OH bonds and angles. The parameters are selected to give the experimental values of the density and dielectric constant of water at at 1 bar at 240K and the dipole moment of minimum density. The FBA/epsilon reproduces the experimental values of structural, thermodynamic and the phase behavior of water in a wide range of temperatures with better accuracy than atomistic and other flexible models. We expect that this new approach would be suitable for studying water solutions.",
+        "categories": [
+          "physics.comp-ph"
+        ],
+        "published": "2018-07-10T03:21:51+00:00",
+        "url": "https://arxiv.org/pdf/1807.03460v1",
+        "resource_uri": "arxiv://1807.03460v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2301.03457v1",
+        "title": "Non-intrusive Water Usage Classification Considering Limited Training Data",
+        "authors": [
+          "Pavlos Pavlou",
+          "Stelios Vrachimis",
+          "Demetrios G. Eliades",
+          "Marios M. Polycarpou"
+        ],
+        "abstract": "Smart metering of domestic water consumption to continuously monitor the usage of different appliances has been shown to have an impact on people's behavior towards water conservation. However, the installation of multiple sensors to monitor each appliance currently has a high initial cost and as a result, monitoring consumption from different appliances using sensors is not cost-effective. To address this challenge, studies have focused on analyzing measurements of the total domestic consumption using Machine Learning (ML) methods, to disaggregate water usage into each appliance. Identifying which appliances are in use through ML is challenging since their operation may be overlapping, while specific appliances may operate with intermittent flow, making individual consumption events hard to distinguish. Moreover, ML approaches require large amounts of labeled input data to train their models, which are typically not available for a single household, while usage characteristics may vary in different regions. In this work, we initially propose a data model that generates synthetic time series based on regional water usage characteristics and resolution to overcome the need for a large training dataset with real labeled data. The method requires a small number of real labeled data from the studied region. Following this, we propose a new algorithm for classifying single and overlapping household water usage events, using the total domestic consumption measurements.",
+        "categories": [
+          "eess.SP",
+          "cs.LG",
+          "eess.SY"
+        ],
+        "published": "2023-01-02T11:57:36+00:00",
+        "url": "https://arxiv.org/pdf/2301.03457v1",
+        "resource_uri": "arxiv://2301.03457v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1701.08212v1",
+        "title": "The GangaWatch Mobile App to Enable Usage of Water Data in Every Day Decisions Integrating Historical and Real-time Sensing Data",
+        "authors": [
+          "Sandeep S Sandha",
+          "Biplav Srivastava",
+          "Sukanya Randhawa"
+        ],
+        "abstract": "We demonstrate a novel mobile application called GangaWatch that makes water pollution data usable and accessible focusing on one of the most polluted river basins in the world. It is intended to engage common public who want to see water condition and safe limits, and their relevance based on different purposes. The data is a combination of old data determined from lab tests on physical samples and new data from real time sensors collected from Ganga basin. The platform is open for contribution from others, the data is also available for reuse via public APIs, and it has already been used to derive new insights.",
+        "categories": [
+          "cs.CY"
+        ],
+        "published": "2017-01-27T22:32:18+00:00",
+        "url": "https://arxiv.org/pdf/1701.08212v1",
+        "resource_uri": "arxiv://1701.08212v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2204.01842v1",
+        "title": "Surface microlenses for much more efficient photodegradation in water treatment",
+        "authors": [
+          "Qiuyun Lu",
+          "Qiwei Xu",
+          "Jia Meng",
+          "Zuo Tong How",
+          "Pamela Chelme-Ayala",
+          "Xihua Wang",
+          "Mohamed Gamal El-Din",
+          "Xuehua Zhang"
+        ],
+        "abstract": "The global need for clean water requires sustainable technology for purifying contaminated water. Highly efficient solar-driven photodegradation is a sustainable strategy for wastewater treatment. In this work, we demonstrate that the photodegradation efficiency of micropollutants in water can be improved by ~2-24 times by leveraging polymeric microlenses (MLs). These microlenses (MLs) are fabricated from the in-situ polymerization of surface nanodroplets. We found that photodegradation efficiency (\u03b7) in water correlates approximately linearly with the sum of the intensity from all focal points of MLs, although no difference in the photodegradation pathway is detected from the chemical analysis of the byproducts. With the same overall power over a given surface area, \u03b7 is doubled by using ordered arrays, compared to heterogeneous MLs on an unpatterned substrate. Higher \u03b7 from ML arrays may be attributed to a coupled effect from the focal points on the same plane that creates high local concentrations of active species to further speed up the rate of photodegradation. As a proof-of-concept for ML-enhanced water treatment, MLs were formed on the inner wall of glass bottles that were used as containers for water to be treated. Three representative micropollutants (norfloxacin, sulfadiazine, and sulfamethoxazole) in the bottles functionalized by MLs were photodegraded by 30% to 170% faster than in normal bottles. Our findings suggest that the ML-enhanced photodegradation may lead to a highly efficient solar water purification approach without a large solar collector size. Such an approach may be particularly suitable for portable transparent bottles in remote regions.",
+        "categories": [
+          "physics.chem-ph",
+          "cond-mat.mtrl-sci"
+        ],
+        "published": "2022-03-31T21:40:15+00:00",
+        "url": "https://arxiv.org/pdf/2204.01842v1",
+        "resource_uri": "arxiv://2204.01842v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "cs/0306115v1",
+        "title": "D0 Regional Analysis Center Concepts",
+        "authors": [
+          "L. Lueking",
+          "representing the D0 Remote Analysis Task Force"
+        ],
+        "abstract": "The D0 experiment is facing many exciting challenges providing a computing environment for its worldwide collaboration. Transparent access to data for processing and analysis has been enabled through deployment of its SAM system to collaborating sites and additional functionality will be provided soon with SAMGrid components. In order to maximize access to global storage, computational and intellectual resources, and to enable the system to scale to the large demands soon to be realized, several strategic sites have been identified as Regional Analysis Centers (RAC's). These sites play an expanded role within the system. The philosophy and function of these centers is discussed and details of their composition and operation are outlined. The plan for future additional centers is also addressed.",
+        "categories": [
+          "cs.DC"
+        ],
+        "published": "2003-06-19T19:58:07+00:00",
+        "url": "https://arxiv.org/pdf/cs/0306115v1",
+        "resource_uri": "arxiv://cs/0306115v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1709.01443v1",
+        "title": "A modeling system for monitoring the air - water pollution",
+        "authors": [
+          "V. F. Krapivin",
+          "C. A. Varotsos",
+          "B. Q. Nghia"
+        ],
+        "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems and 31 functional elements, which are described in detail. It is shown that the combined use of model and field observations allows reliable recording of water quality and optimization of the monitoring regime. Finally, simulation experiments in a lagoon are presented, demonstrating the fidelity of the proposed modelling system to optimize water quality control through regular in field measurements and simulations.",
+        "categories": [
+          "physics.geo-ph"
+        ],
+        "published": "2017-09-01T16:12:08+00:00",
+        "url": "https://arxiv.org/pdf/1709.01443v1",
+        "resource_uri": "arxiv://1709.01443v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2210.14131v1",
+        "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+        "authors": [
+          "Salvador Bar\u00e1",
+          "Carmen Bao-Varela",
+          "Fabio Falchi"
+        ],
+        "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we provide the explicit conversion equations between the photon volume concentration and the traditional light photometry quantities. This equivalent description of the light pollution levels provides some relevant insights that help to identify artificial light at night as a standard pollutant. It also enables a complementary way of expressing artificial light exposures for environmental and public health research and regulatory purposes.",
+        "categories": [
+          "astro-ph.IM",
+          "physics.optics"
+        ],
+        "published": "2022-10-25T16:29:13+00:00",
+        "url": "https://arxiv.org/pdf/2210.14131v1",
+        "resource_uri": "arxiv://2210.14131v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1804.02436v1",
+        "title": "Water Bridging Dynamics of Polymerase Chain Reaction in the Gauge Theory Paradigm of Quantum Fields",
+        "authors": [
+          "Luc Montagnier",
+          "Jamal A\u00efssa",
+          "Antonio Capolupo",
+          "Travis J. A. Craddock",
+          "Philip Kurian",
+          "Claude Lavallee",
+          "Albino Polcari",
+          "Paola Romano",
+          "Alberto Tedeschi",
+          "Giuseppe Vitiello"
+        ],
+        "abstract": "We discuss the role of water bridging the DNA-enzyme interaction by resorting to recent results showing that London dispersion forces between delocalized electrons of base pairs of DNA are responsible for the formation of dipole modes that can be recognized by \\textit{Taq} polymerase. We describe the dynamic origin of the high efficiency and precise targeting of \\textit{Taq} activity in PCR. The spatiotemporal distribution of interaction couplings, frequencies, amplitudes, and phase modulations comprise a pattern of fields which constitutes the electromagnetic image of DNA in the surrounding water, which is what the polymerase enzyme actually recognizes in the DNA water environment. The experimental realization of PCR amplification, achieved through replacement of the DNA template by the treatment of pure water with electromagnetic signals recorded from viral and bacterial DNA solutions, is found consistent with the gauge theory paradigm of quantum fields.",
+        "categories": [
+          "q-bio.OT"
+        ],
+        "published": "2018-03-29T23:04:17+00:00",
+        "url": "https://arxiv.org/pdf/1804.02436v1",
+        "resource_uri": "arxiv://1804.02436v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2311.10579v1",
+        "title": "Graph Neural Networks for Pressure Estimation in Water Distribution Systems",
+        "authors": [
+          "Huy Truong",
+          "Andr\u00e9s Tello",
+          "Alexander Lazovik",
+          "Victoria Degeler"
+        ],
+        "abstract": "Pressure and flow estimation in Water Distribution Networks (WDN) allows water management companies to optimize their control operations. For many years, mathematical simulation tools have been the most common approach to reconstructing an estimate of the WDN hydraulics. However, pure physics-based simulations involve several challenges, e.g. partially observable data, high uncertainty, and extensive manual configuration. Thus, data-driven approaches have gained traction to overcome such limitations. In this work, we combine physics-based modeling and Graph Neural Networks (GNN), a data-driven approach, to address the pressure estimation problem. First, we propose a new data generation method using a mathematical simulation but not considering temporal patterns and including some control parameters that remain untouched in previous works; this contributes to a more diverse training data. Second, our training strategy relies on random sensor placement making our GNN-based estimation model robust to unexpected sensor location changes. Third, a realistic evaluation protocol considers real temporal patterns and additionally injects the uncertainties intrinsic to real-world scenarios. Finally, a multi-graph pre-training strategy allows the model to be reused for pressure estimation in unseen target WDNs. Our GNN-based model estimates the pressure of a large-scale WDN in The Netherlands with a MAE of 1.94mH$_2$O and a MAPE of 7%, surpassing the performance of previous studies. Likewise, it outperformed previous approaches on other WDN benchmarks, showing a reduction of absolute error up to approximately 52% in the best cases.",
+        "categories": [
+          "cs.LG"
+        ],
+        "published": "2023-11-17T15:30:12+00:00",
+        "url": "https://arxiv.org/pdf/2311.10579v1",
+        "resource_uri": "arxiv://2311.10579v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2507.22797v2",
+        "title": "Helmholtz boundary integral methods and the pollution effect",
+        "authors": [
+          "Jeffrey Galkowski",
+          "Manas Rachh",
+          "Euan A. Spence"
+        ],
+        "abstract": "This paper is concerned with solving the Helmholtz exterior Dirichlet and Neumann problems with large wavenumber $k$ and smooth obstacles using the standard second-kind boundary integral equations (BIEs) for these problems. We consider Galerkin and collocation methods - with subspaces consisting of $\\textit{either}$ piecewise polynomials (in 2-d for collocation, in any dimension for Galerkin) $\\textit{or}$ trigonometric polynomials (in 2-d) - as well as a fully discrete quadrature (a.k.a., Nystr\u00f6m) method based on trigonometric polynomials (in 2-d).\n  For each of these methods, we address the fundamental question: how quickly must $N$, the dimension of the approximation space, grow with $k$ to maintain accuracy as $k\\to\\infty$?\n  For the methods involving piecewise-polynomials, we give sufficient conditions for $k$-uniform quasi-optimality. For the Galerkin method we show that these conditions are, in fact, necessary and sufficient. In particular we prove that the Galerkin method $\\textit{suffers from the pollution effect}$; i.e., $N$ growing like $k^{d-1}$ is often not sufficient for $k$-uniform quasi-optimality. For the Dirichlet BIEs, pollution occurs when the obstacle is trapping - and we also give numerical experiments illustrating this - but for the Neumann BIEs pollution occurs even when the obstacle is a ball.\n  For all the methods involving trigonometric polynomials, we show that, up to potential factors of $k^\u03b5$ for any $\u03b5>0$, there is no pollution (even for trapping obstacles).\n  These are the first results about $k$-explicit convergence of collocation or Nystr\u00f6m methods applied to the Dirichlet BIEs, the first results about $k$-explicit convergence of any method used to solve the standard second-kind Neumann BIEs, and the first results proving that a boundary integral method applied to the Helmholtz equation suffers from the pollution effect.",
+        "categories": [
+          "math.NA",
+          "math.AP"
+        ],
+        "published": "2025-07-30T15:59:23+00:00",
+        "url": "https://arxiv.org/pdf/2507.22797v2",
+        "resource_uri": "arxiv://2507.22797v2",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2207.04805v3",
+        "title": "Monitoring pollution pathways in river water by predictive path modelling using untargeted GC-MS measurements",
+        "authors": [
+          "Maria Cairoli",
+          "Andr\u00e9 van den Doel",
+          "Berber Postma",
+          "Tim Offermans",
+          "Henk Zemmelink",
+          "Gerard Stroomberg",
+          "Lutgarde Buydens",
+          "Geert van Kollenburg",
+          "Jeroen Jansen"
+        ],
+        "abstract": "A comprehensive approach to protect river water quality is needed within the European Water Framework Directive. Non-target screening of a complete chemical fingerprint of the aquatic ecosystem is essential, to identify chemicals of emerging concern and to reveal their suspicious dynamic patterns in river water. This requires a new combination of two measurement paradigms: the path of potential pollution should be traced through the river network, while there may be many compounds that make up this chemical composition - both known and unknown. Dedicated data processing of ongoing GC-MS measurements at 9 sites along the Rhine using PARAFAC2 for non-target screening, combined with spatiotemporal modelling of these sites within the river network using path modelling (Process PLS), provided a new integrated approach to track chemicals through the Rhine catchment, and tentatively identify known and as-yet unknown potential pollutants based on non-target screening and spatiotemporal behaviour.",
+        "categories": [
+          "stat.AP"
+        ],
+        "published": "2022-07-11T12:06:53+00:00",
+        "url": "https://arxiv.org/pdf/2207.04805v3",
+        "resource_uri": "arxiv://2207.04805v3",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1712.02162v3",
+        "title": "A trans-disciplinary review of deep learning research for water resources scientists",
+        "authors": [
+          "Chaopeng Shen"
+        ],
+        "abstract": "Deep learning (DL), a new-generation of artificial neural network research, has transformed industries, daily lives and various scientific disciplines in recent years. DL represents significant progress in the ability of neural networks to automatically engineer problem-relevant features and capture highly complex data distributions. I argue that DL can help address several major new and old challenges facing research in water sciences such as inter-disciplinarity, data discoverability, hydrologic scaling, equifinality, and needs for parameter regionalization. This review paper is intended to provide water resources scientists and hydrologists in particular with a simple technical overview, trans-disciplinary progress update, and a source of inspiration about the relevance of DL to water. The review reveals that various physical and geoscientific disciplines have utilized DL to address data challenges, improve efficiency, and gain scientific insights. DL is especially suited for information extraction from image-like data and sequential data. Techniques and experiences presented in other disciplines are of high relevance to water research. Meanwhile, less noticed is that DL may also serve as a scientific exploratory tool. A new area termed 'AI neuroscience,' where scientists interpret the decision process of deep networks and derive insights, has been born. This budding sub-discipline has demonstrated methods including correlation-based analysis, inversion of network-extracted features, reduced-order approximations by interpretable models, and attribution of network decisions to inputs. Moreover, DL can also use data to condition neurons that mimic problem-specific fundamental organizing units, thus revealing emergent behaviors of these units. Vast opportunities exist for DL to propel advances in water sciences.",
+        "categories": [
+          "stat.ML",
+          "cs.LG"
+        ],
+        "published": "2017-12-06T12:44:27+00:00",
+        "url": "https://arxiv.org/pdf/1712.02162v3",
+        "resource_uri": "arxiv://1712.02162v3",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1706.00646v3",
+        "title": "A context-aware e-bike system to reduce pollution inhalation while cycling",
+        "authors": [
+          "Shaun Sweeney",
+          "Rodrigo Ordonez-Hurtado",
+          "Francesco Pilla",
+          "Giovanni Russo",
+          "David Timoney",
+          "Robert Shorten"
+        ],
+        "abstract": "The effect of transport-related pollution on human health is fast becoming recognised as a major issue in cities worldwide. Cyclists, in particular, face great risks, as they typically are most exposed to tail-pipe emissions. Three avenues are being explored worldwide in the fight against urban pollution: (i) outright bans on polluting vehicles and embracing zero tailpipe emission vehicles; (ii) measuring air-quality as a means to better informing citizens of zones of higher pollution; and (iii) developing smart mobility devices that seek to minimize the effect of polluting devices on citizens as they transport goods and individuals in our cities. Following this latter direction, in this paper we present a new way to protect cyclists from the effect of urban pollution. Namely, by exploiting the actuation possibilities afforded by pedelecs or e-bikes (electric bikes), we design a cyber-physical system that mitigates the effect of urban pollution by indirectly controlling the breathing rate of cyclists in polluted areas. Results from a real device are presented to illustrate the efficacy of our system.",
+        "categories": [
+          "eess.SY"
+        ],
+        "published": "2017-06-02T12:09:42+00:00",
+        "url": "https://arxiv.org/pdf/1706.00646v3",
+        "resource_uri": "arxiv://1706.00646v3",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1211.7294v1",
+        "title": "Copper passivation procedure for water-filled copper cells for applications in metrology",
+        "authors": [
+          "Bruno Bu\u00e9e",
+          "Alexandre Verg\u00e9",
+          "Vladimir Vidal",
+          "Eric Georgin",
+          "Fernando Sparasci"
+        ],
+        "abstract": "In the framework of the European research project MeteoMet, the LNE-CNAM and the LNE-CETIAT are developing novel copper cells for the determination of the water vapour pressure equation and the measurement of the triple point of water temperature at the highest degree of accuracy.\n  The Water Vapour Pressure Equation (WVPE) is the basic formula for the calculation of the vapour pressure and other humidity related quantities. Improvement in the uncertainty of the water vapour formulation in the temperature range between -80^{\\cdot}C (and possibly down to -90^{\\cdot}C) and +100^{\\cdot}C is needed for the improvement of primary standards in the field of hygrometry. The Triple Point of Water (TPW, temperature 273,16 K) plays a key role in thermometry, because of its threefold function. On one side, it defines the temperature unit, the kelvin. On the other side, it is the reference point in Standard Platinum Resistance Thermometer (SPRT) calibrations, according to the International Temperature Scale of 1990 (ITS-90). Finally, it is the connection point between the current definition of the kelvin and the future one, based on the Boltzmann constant.\n  Copper cells for WVPE and TPW allow highly accurate temperature control, fast thermal response time and excellent thermal uniformity, because of the elevated copper thermal conductivity. Thus, they can be an outstanding tool for reducing measurement uncertainty. Nevertheless, accurate filling techniques and procedures are necessary, to minimize water contamination and get stable, accurate and reproducible results.\n  This report describes the filling system and the copper passivation and cleaning procedure, as well as the method for filling copper cells with high-purity water.",
+        "categories": [
+          "physics.ins-det"
+        ],
+        "published": "2012-11-30T15:53:49+00:00",
+        "url": "https://arxiv.org/pdf/1211.7294v1",
+        "resource_uri": "arxiv://1211.7294v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1807.03460v1",
+        "title": "Flexible Bond and Angle, FBA/epsilon model of water",
+        "authors": [
+          "Ra\u00fal Fuentes-Azcatl",
+          "Marcia C. Barbosa"
+        ],
+        "abstract": "We propose a new flexible force field for water. The model in addition to the Lennard-Jones and electrostatic parameters, includes the flexibility of the OH bonds and angles. The parameters are selected to give the experimental values of the density and dielectric constant of water at at 1 bar at 240K and the dipole moment of minimum density. The FBA/epsilon reproduces the experimental values of structural, thermodynamic and the phase behavior of water in a wide range of temperatures with better accuracy than atomistic and other flexible models. We expect that this new approach would be suitable for studying water solutions.",
+        "categories": [
+          "physics.comp-ph"
+        ],
+        "published": "2018-07-10T03:21:51+00:00",
+        "url": "https://arxiv.org/pdf/1807.03460v1",
+        "resource_uri": "arxiv://1807.03460v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1701.08212v1",
+        "title": "The GangaWatch Mobile App to Enable Usage of Water Data in Every Day Decisions Integrating Historical and Real-time Sensing Data",
+        "authors": [
+          "Sandeep S Sandha",
+          "Biplav Srivastava",
+          "Sukanya Randhawa"
+        ],
+        "abstract": "We demonstrate a novel mobile application called GangaWatch that makes water pollution data usable and accessible focusing on one of the most polluted river basins in the world. It is intended to engage common public who want to see water condition and safe limits, and their relevance based on different purposes. The data is a combination of old data determined from lab tests on physical samples and new data from real time sensors collected from Ganga basin. The platform is open for contribution from others, the data is also available for reuse via public APIs, and it has already been used to derive new insights.",
+        "categories": [
+          "cs.CY"
+        ],
+        "published": "2017-01-27T22:32:18+00:00",
+        "url": "https://arxiv.org/pdf/1701.08212v1",
+        "resource_uri": "arxiv://1701.08212v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2204.01842v1",
+        "title": "Surface microlenses for much more efficient photodegradation in water treatment",
+        "authors": [
+          "Qiuyun Lu",
+          "Qiwei Xu",
+          "Jia Meng",
+          "Zuo Tong How",
+          "Pamela Chelme-Ayala",
+          "Xihua Wang",
+          "Mohamed Gamal El-Din",
+          "Xuehua Zhang"
+        ],
+        "abstract": "The global need for clean water requires sustainable technology for purifying contaminated water. Highly efficient solar-driven photodegradation is a sustainable strategy for wastewater treatment. In this work, we demonstrate that the photodegradation efficiency of micropollutants in water can be improved by ~2-24 times by leveraging polymeric microlenses (MLs). These microlenses (MLs) are fabricated from the in-situ polymerization of surface nanodroplets. We found that photodegradation efficiency (\u03b7) in water correlates approximately linearly with the sum of the intensity from all focal points of MLs, although no difference in the photodegradation pathway is detected from the chemical analysis of the byproducts. With the same overall power over a given surface area, \u03b7 is doubled by using ordered arrays, compared to heterogeneous MLs on an unpatterned substrate. Higher \u03b7 from ML arrays may be attributed to a coupled effect from the focal points on the same plane that creates high local concentrations of active species to further speed up the rate of photodegradation. As a proof-of-concept for ML-enhanced water treatment, MLs were formed on the inner wall of glass bottles that were used as containers for water to be treated. Three representative micropollutants (norfloxacin, sulfadiazine, and sulfamethoxazole) in the bottles functionalized by MLs were photodegraded by 30% to 170% faster than in normal bottles. Our findings suggest that the ML-enhanced photodegradation may lead to a highly efficient solar water purification approach without a large solar collector size. Such an approach may be particularly suitable for portable transparent bottles in remote regions.",
+        "categories": [
+          "physics.chem-ph",
+          "cond-mat.mtrl-sci"
+        ],
+        "published": "2022-03-31T21:40:15+00:00",
+        "url": "https://arxiv.org/pdf/2204.01842v1",
+        "resource_uri": "arxiv://2204.01842v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2501.00158v1",
+        "title": "Urban Water Consumption Forecasting Using Deep Learning and Correlated District Metered Areas",
+        "authors": [
+          "Kleanthis Malialis",
+          "Nefeli Mavri",
+          "Stelios G. Vrachimis",
+          "Marios S. Kyriakou",
+          "Demetrios G. Eliades",
+          "Marios M. Polycarpou"
+        ],
+        "abstract": "Accurate water consumption forecasting is a crucial tool for water utilities and policymakers, as it helps ensure a reliable supply, optimize operations, and support infrastructure planning. Urban Water Distribution Networks (WDNs) are divided into District Metered Areas (DMAs), where water flow is monitored to efficiently manage resources. This work focuses on short-term forecasting of DMA consumption using deep learning and aims to address two key challenging issues. First, forecasting based solely on a DMA's historical data may lack broader context and provide limited insights. Second, DMAs may experience sensor malfunctions providing incorrect data, or some DMAs may not be monitored at all due to computational costs, complicating accurate forecasting. We propose a novel method that first identifies DMAs with correlated consumption patterns and then uses these patterns, along with the DMA's local data, as input to a deep learning model for forecasting. In a real-world study with data from five DMAs, we show that: i) the deep learning model outperforms a classical statistical model; ii) accurate forecasting can be carried out using only correlated DMAs' consumption patterns; and iii) even when a DMA's local data is available, including correlated DMAs' data improves accuracy.",
+        "categories": [
+          "cs.LG",
+          "cs.CY"
+        ],
+        "published": "2024-12-30T22:03:54+00:00",
+        "url": "https://arxiv.org/pdf/2501.00158v1",
+        "resource_uri": "arxiv://2501.00158v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1302.6310v1",
+        "title": "Estimating Sectoral Pollution Load in Lagos, Nigeria Using Data Mining Techniques",
+        "authors": [
+          "Adesesan . B Adeyemo",
+          "Adebola A. Oketola",
+          "Emmanuel O. Adetula",
+          "O. Osibanjo"
+        ],
+        "abstract": "Industrial pollution is often considered to be one of the prime factors contributing to air, water and soil pollution. Sectoral pollution loads (ton/yr) into different media (i.e. air, water and land) in Lagos were estimated using Industrial Pollution Projected System (IPPS). These were further studied using Artificial neural Networks (ANNs), a data mining technique that has the ability of detecting and describing patterns in large data sets with variables that are non- linearly related. Time Lagged Recurrent Network (TLRN) appeared as the best Neural Network model among all the neural networks considered which includes Multilayer Perceptron (MLP) Network, Generalized Feed Forward Neural Network (GFNN), Radial Basis Function (RBF) Network and Recurrent Network (RN). TLRN modelled the data-sets better than the others in terms of the mean average error (MAE) (0.14), time (39 s) and linear correlation coefficient (0.84). The results showed that Artificial Neural Networks (ANNs) technique (i.e., Time Lagged Recurrent Network) is also applicable and effective in environmental assessment study. Keywords: Artificial Neural Networks (ANNs), Data Mining Techniques, Industrial Pollution Projection System (IPPS), Pollution load, Pollution Intensity.",
+        "categories": [
+          "cs.NE"
+        ],
+        "published": "2013-02-26T04:22:44+00:00",
+        "url": "https://arxiv.org/pdf/1302.6310v1",
+        "resource_uri": "arxiv://1302.6310v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2410.14929v1",
+        "title": "Water quality polluted by total suspended solids classified within an Artificial Neural Network approach",
+        "authors": [
+          "I. Luviano Soto",
+          "Y. Concha S\u00e1nchez",
+          "A. Raya"
+        ],
+        "abstract": "This study investigates the application of an artificial neural network framework for analysing water pollution caused by solids. Water pollution by suspended solids poses significant environmental and health risks. Traditional methods for assessing and predicting pollution levels are often time-consuming and resource-intensive. To address these challenges, we developed a model that leverages a comprehensive dataset of water quality from total suspended solids. A convolutional neural network was trained under a transfer learning approach using data corresponding to different total suspended solids concentrations, with the goal of accurately predicting low, medium and high pollution levels based on various input variables. Our model demonstrated high predictive accuracy, outperforming conventional statistical methods in terms of both speed and reliability. The results suggest that the artificial neural network framework can serve as an effective tool for real-time monitoring and management of water pollution, facilitating proactive decision-making and policy formulation. This approach not only enhances our understanding of pollution dynamics but also underscores the potential of machine learning techniques in environmental science.",
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.CV"
+        ],
+        "published": "2024-10-19T01:33:08+00:00",
+        "url": "https://arxiv.org/pdf/2410.14929v1",
+        "resource_uri": "arxiv://2410.14929v1",
+        "source": "arxiv",
+        "collected_at": ""
+      }
+    ],
+    "sources": {
+      "arxiv": 75,
+      "uploaded": 0
+    },
+    "metadata": {
+      "plan": {
+        "topic": "Water pollution",
+        "search_queries": [
+          "Water pollution",
+          "Water pollution research",
+          "Water pollution study",
+          "Water pollution analysis",
+          "Water pollution review"
+        ],
+        "categories": null,
+        "year_range": {
+          "start": null,
+          "end": null
+        },
+        "max_results": 15
+      },
+      "analyses_count": 75,
+      "total_papers": 75
+    }
+  },
+  "summary": {
+    "papers_collected": 75,
+    "papers_analyzed": 75,
+    "citations_found": 0,
+    "document_length": 2075
+  }
+}

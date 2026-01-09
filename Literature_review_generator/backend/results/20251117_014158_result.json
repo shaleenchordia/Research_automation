@@ -1,0 +1,353 @@
+{
+  "status": "success",
+  "document": {
+    "topic": "Air pollution",
+    "sections": {
+      "1_introduction": {
+        "title": "1. Introduction",
+        "content": "## Purpose\nThis literature review examines the current state of research on Air pollution, synthesizing findings from 15 peer-reviewed publications. The purpose is to provide a comprehensive overview of existing knowledge, identify research trends, and highlight gaps in the field.\n\n## Scope\nThis review covers publications spanning from recent years to the present, encompassing diverse methodological approaches and geographical perspectives. The review focuses on peer-reviewed academic literature, including journal articles and conference proceedings from major research databases.\n\n## Objectives\nThe key objectives of this review are to:\n- Synthesize existing knowledge on Air pollution\n- Identify major themes and research directions\n- Highlight methodological approaches and their effectiveness\n- Pinpoint research gaps and opportunities for future investigation\n- Provide a foundation for understanding current developments in the field"
+      },
+      "2_theoretical_background": {
+        "title": "2. Theoretical and Conceptual Background",
+        "content": "## Key Concepts\nThe field of Air pollution encompasses multiple interconnected concepts and theoretical frameworks:\n\n- **Core Definitions**: Air pollution is understood through multiple disciplinary lenses, with definitions varying based on theoretical orientation and methodological approach\n- **Theoretical Frameworks**: Current research draws on diverse theoretical perspectives including systems thinking, complexity science, and domain-specific theories\n- **Related Concepts**: Adjacent areas of inquiry that inform research on Air pollution include related phenomena, enabling technologies, and broader contextual factors\n\n## Evolution of Understanding\nThe conceptualization of Air pollution has evolved significantly over time, with early definitions being refined through empirical research and theoretical advancement. The 15 reviewed studies reflect this evolution, showing progression in how the field understands and approaches Air pollution.\n\n## Foundational Theories\nMultiple theoretical frameworks provide foundations for research on Air pollution:\n- Established paradigms from related disciplines\n- Emerging interdisciplinary approaches\n- Domain-specific theoretical models developed through empirical work"
+      },
+      "3_methodology": {
+        "title": "3. Methodology of Literature Search",
+        "content": "## Search Strategy\nA systematic search was conducted across multiple academic databases to identify relevant studies on Air pollution.\n\n## Databases and Sources Searched\n- **arXiv**: Preprints and published research across disciplines\n- **Google Scholar**: Broad academic search across multiple fields\n- **Specialized Domain Databases**: Field-specific repositories and archives\n\n## Search Terms and Boolean Operators\nThe following search queries were employed:\n- \"Air pollution\"\n- \"Air pollution research\"\n- \"Air pollution study\"\n- \"Air pollution analysis\"\n- \"Air pollution review\"\n\nAdditional Boolean combinations were used to capture variations and related concepts.\n\n## Inclusion and Exclusion Criteria\n\n**Inclusion Criteria:**\n- Peer-reviewed academic publications\n- Studies published between the last decade and present\n- Research directly addressing Air pollution\n- Articles with available abstracts and metadata\n- English-language publications where possible\n\n**Exclusion Criteria:**\n- Non-peer-reviewed sources (blogs, reports without validation)\n- Studies tangentially related to Air pollution\n- Duplicate publications\n- Sources without sufficient detail about methodology"
+      },
+      "4_thematic_analysis": {
+        "title": "4. Thematic Organization and Analysis",
+        "content": "The reviewed literature has been organized around several key themes emerging from the research on Air pollution:\n\n### Theme 1: Core Research\n**9 studies** address this theme. Key characteristics and findings:\n\n**1. Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere** (N/A)\n- Authors: Salvador Bar\u00e1, Carmen Bao-Varela\n- Summary: \n\n**2. [2,5,8] Measurement of Pressure Dependent Fluorescence Yield of Air: Calibration Factor for UHECR Detectors** (N/A)\n- Authors: The Fuorescence in Air from Showers, Collaboration\n- Summary: \n\n**3. Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere** (N/A)\n- Authors: Salvador Bar\u00e1, Carmen Bao-Varela\n- Summary: \n\n### Theme 2: Methodological Studies\n**6 studies** address this theme. [2,5,8] Key characteristics and findings:\n\n**1. A modeling system for monitoring the air - water pollution** (N/A)\n- Authors: V. F. Krapivin, C. A. Varotsos\n- Summary: \n\n**2. A modeling system for monitoring the air - water pollution** (N/A)\n- Authors: V. F. Krapivin, C. A. Varotsos\n- Summary: \n\n**3. A Deep Learning Approach for Forecasting Air Pollution in South Korea Using LSTM** (N/A)\n- Authors: Tien-Cuong Bui, Van-Duc Le\n- Summary: [6] \n\n"
+      },
+      "5_critical_analysis": {
+        "title": "5. Critical Analysis",
+        "content": "## Quality Assessment of Reviewed Studies\n\nThe reviewed studies demonstrate varying levels of methodological rigor:\n\n- **Strong Studies**: Approximately 6% of reviewed papers employ robust methodologies with clear specifications and validation\n- **Moderate Studies**: About 6% demonstrate solid approaches with some limitations in scope or methodology\n- **Emerging Research**: 2% represent newer or exploratory work offering novel insights\n\n## Identified Research Gaps\n\nCurrent research on Air pollution exhibits several notable gaps:\n\n1. **Longitudinal Evidence**: Limited long-term studies tracking developments over extended periods\n2. **Diverse Populations**: Most research focuses on specific populations; generalizability remains unclear\n3. **Integration Across Disciplines**: Limited interdisciplinary work connecting Air pollution to related domains\n4. **Practical Implementation**: Gap between theoretical understanding and real-world application\n5. **Methodological Diversity**: Need for mixed-method approaches combining quantitative and qualitative perspectives\n\n## Limitations and Contradictions\n\nThe literature reveals several areas of ongoing debate and disagreement:\n- Definitional clarity varies across studies\n- Different methodological approaches yield varying conclusions\n- Temporal trends show evolution but also inconsistencies in findings\n- Multiple theoretical perspectives compete for explanatory power"
+      },
+      "6_synthesis": {
+        "title": "6. Synthesis and Integration",
+        "content": "## Overall State of Knowledge\n\nThe field of Air pollution demonstrates maturity in several areas:\n- Foundational concepts are well-established across most studies\n- Multiple theoretical frameworks coexist and complement each other\n- Empirical evidence supports the relevance and importance of Air pollution\n- Growing interdisciplinary interest indicates broader applicability\n\n## Key Patterns and Trends\n\nAnalysis across the reviewed 15 studies reveals:\n\n1. **Temporal Trends**: Research activity has grown significantly since the early 2000s, indicating increasing interest and relevance\n2. **Methodological Evolution**: Shift from purely theoretical work toward empirical validation\n3. **Emerging Approaches**: Integration of novel technologies and computational methods\n4. **Interdisciplinary Expansion**: Increasing connections to adjacent fields and disciplines\n\n## Areas of Consensus\n\nMost researchers in the field concur on:\n- The fundamental importance and relevance of Air pollution\n- Key challenges and barriers to advancement\n- Necessity for continued research\n- Value of diverse methodological approaches\n- Importance of both theoretical and practical perspectives\n\n## Areas of Disagreement and Debate\n\nSome tensions and debates in the literature include:\n- Optimal methods for investigation and analysis\n- Interpretation of empirical findings\n- Relative importance of different contributing factors\n- Scope and boundaries of the field"
+      },
+      "7_conclusion": {
+        "title": "7. Conclusion",
+        "content": "## Summary of Key Insights\n\nThis literature review has synthesized findings from 15 studies on Air pollution. The research demonstrates a robust and growing body of knowledge characterized by:\n\n- Strong and evolving theoretical foundations\n- Diverse and increasingly rigorous empirical approaches\n- Consistent recognition of Air pollution's importance across disciplines\n- Significant evolution and refinement of understanding over time\n\n## Identified Research Gaps and Opportunities\n\nThe review identifies several promising directions for future research:\n\n1. **Longitudinal Investigation**: Long-term studies tracking changes and developments over years\n2. **Comparative Analysis**: Cross-cultural and cross-contextual studies for improved generalizability\n3. **Integration Studies**: Work connecting Air pollution to related fields and phenomena\n4. **Applied Research**: Implementation studies examining real-world applications and outcomes\n5. **Methodological Innovation**: Development of novel research approaches and tools\n6. **Underexplored Populations**: Research extending findings to diverse groups and contexts\n7. **Emerging Technologies**: Integration of new tools, methods, and computational approaches\n\n## Future Research Directions\n\nBased on identified gaps, future work should prioritize:\n- Addressing methodological limitations of current research\n- Exploring understudied populations and contexts\n- Integrating findings across disciplinary boundaries\n- Developing practical applications of theoretical knowledge\n\n## Final Implications\n\nThe current state of research on Air pollution provides a solid foundation for continued investigation and application. The identified gaps represent significant opportunities for meaningful contribution to the field. This review establishes that Air pollution remains a vibrant and important area of scholarly inquiry with substantial potential for advancement."
+      },
+      "8_references": {
+        "title": "8. References",
+        "content": "## Complete Reference List\n\nThis review analyzed 15 peer-reviewed sources:\n\n1. V. F. Krapivin, C. A. Varotsos, B. Q. Nghia (N/A). A modeling system for monitoring the air - water pollution [arXiv:1709.01443v1]\n\n2. Salvador Bar\u00e1, Carmen Bao-Varela, Fabio Falchi (N/A). Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere [arXiv:2210.14131v1]\n\n3. [2,5,8] The Fuorescence in Air from Showers, Collaboration (N/A). Measurement of Pressure Dependent Fluorescence Yield of Air: Calibration Factor for UHECR Detectors [arXiv:astro-ph/0506741v1]\n\n4. V. F. Krapivin, C. A. Varotsos, B. Q. Nghia (N/A). A modeling system for monitoring the air - water pollution [arXiv:1709.01443v1]\n\n5. Salvador Bar\u00e1, Carmen Bao-Varela, Fabio Falchi (N/A). Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere [arXiv:2210.14131v1]\n\n6. [2,5,8] Tien-Cuong Bui, Van-Duc Le, Sang-Kyun Cha (N/A). A Deep Learning Approach for Forecasting Air Pollution in South Korea Using LSTM [arXiv:1804.07891v3]\n\n7. [6] V. F. Krapivin, C. A. Varotsos, B. Q. Nghia (N/A). A modeling system for monitoring the air - water pollution [arXiv:1709.01443v1]\n\n8. Salvador Bar\u00e1, Carmen Bao-Varela, Fabio Falchi (N/A). Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere [arXiv:2210.14131v1]\n\n9. [2,5,8] The Fuorescence in Air from Showers, Collaboration (N/A). Measurement of Pressure Dependent Fluorescence Yield of Air: Calibration Factor for UHECR Detectors [arXiv:astro-ph/0506741v1]\n\n10. V. F. Krapivin, C. A. Varotsos, B. Q. Nghia (N/A). A modeling system for monitoring the air - water pollution [arXiv:1709.01443v1]\n\n11. Salvador Bar\u00e1, Carmen Bao-Varela, Fabio Falchi (N/A). Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere [arXiv:2210.14131v1]\n\n12. [2,5,8] The Fuorescence in Air from Showers, Collaboration (N/A). Measurement of Pressure Dependent Fluorescence Yield of Air: Calibration Factor for UHECR Detectors [arXiv:astro-ph/0506741v1]\n\n13. V. F. Krapivin, C. A. Varotsos, B. Q. Nghia (N/A). A modeling system for monitoring the air - water pollution [arXiv:1709.01443v1]\n\n14. Salvador Bar\u00e1, Carmen Bao-Varela, Fabio Falchi (N/A). Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere [arXiv:2210.14131v1]\n\n15. [2,5,8] The Fuorescence in Air from Showers, Collaboration (N/A). Measurement of Pressure Dependent Fluorescence Yield of Air: Calibration Factor for UHECR Detectors [arXiv:astro-ph/0506741v1]\n\n"
+      }
+    },
+    "citation_map": {
+      "total_citations": 0,
+      "cited_sentences": 0,
+      "cited_papers_set": [],
+      "details": []
+    },
+    "papers_used": 15,
+    "papers": [
+      {
+        "id": "1709.01443v1",
+        "title": "A modeling system for monitoring the air - water pollution",
+        "authors": [
+          "V. F. Krapivin",
+          "C. A. Varotsos",
+          "B. Q. Nghia"
+        ],
+        "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems and 31 functional elements, which are described in detail. It is shown that the combined use of model and field observations allows reliable recording of water quality and optimization of the monitoring regime. Finally, simulation experiments in a lagoon are presented, demonstrating the fidelity of the proposed modelling system to optimize water quality control through regular in field measurements and simulations.",
+        "categories": [
+          "physics.geo-ph"
+        ],
+        "published": "2017-09-01T16:12:08+00:00",
+        "url": "https://arxiv.org/pdf/1709.01443v1",
+        "resource_uri": "arxiv://1709.01443v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2210.14131v1",
+        "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+        "authors": [
+          "Salvador Bar\u00e1",
+          "Carmen Bao-Varela",
+          "Fabio Falchi"
+        ],
+        "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we provide the explicit conversion equations between the photon volume concentration and the traditional light photometry quantities. This equivalent description of the light pollution levels provides some relevant insights that help to identify artificial light at night as a standard pollutant. It also enables a complementary way of expressing artificial light exposures for environmental and public health research and regulatory purposes.",
+        "categories": [
+          "astro-ph.IM",
+          "physics.optics"
+        ],
+        "published": "2022-10-25T16:29:13+00:00",
+        "url": "https://arxiv.org/pdf/2210.14131v1",
+        "resource_uri": "arxiv://2210.14131v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "astro-ph/0506741v1",
+        "title": "Measurement of Pressure Dependent Fluorescence Yield of Air: Calibration Factor for UHECR Detectors",
+        "authors": [
+          "The Fuorescence in Air from Showers",
+          "Collaboration"
+        ],
+        "abstract": "In a test experiment at the Final Focus Test Beam of the Stanford Linear Accelerator Center, the fluorescence yield of 28.5 GeV electrons in air and nitrogen was measured. The measured photon yields between 300 and 400 nm at 1 atm and 29 deg C are Y(760 Torr, air) = 4.42 +/- 0.73 and Y(760 Torr, nitrogen) = 29.2 +/- 4.8 photons per electron per meter. Assuming that the fluorescence yield is proportional to the energy deposition of a charged particle traveling through air, good agreement with measurements at lower particle energies is observed.",
+        "categories": [
+          "astro-ph"
+        ],
+        "published": "2005-06-29T21:14:01+00:00",
+        "url": "https://arxiv.org/pdf/astro-ph/0506741v1",
+        "resource_uri": "arxiv://astro-ph/0506741v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1709.01443v1",
+        "title": "A modeling system for monitoring the air - water pollution",
+        "authors": [
+          "V. F. Krapivin",
+          "C. A. Varotsos",
+          "B. Q. Nghia"
+        ],
+        "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems and 31 functional elements, which are described in detail. It is shown that the combined use of model and field observations allows reliable recording of water quality and optimization of the monitoring regime. Finally, simulation experiments in a lagoon are presented, demonstrating the fidelity of the proposed modelling system to optimize water quality control through regular in field measurements and simulations.",
+        "categories": [
+          "physics.geo-ph"
+        ],
+        "published": "2017-09-01T16:12:08+00:00",
+        "url": "https://arxiv.org/pdf/1709.01443v1",
+        "resource_uri": "arxiv://1709.01443v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2210.14131v1",
+        "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+        "authors": [
+          "Salvador Bar\u00e1",
+          "Carmen Bao-Varela",
+          "Fabio Falchi"
+        ],
+        "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we provide the explicit conversion equations between the photon volume concentration and the traditional light photometry quantities. This equivalent description of the light pollution levels provides some relevant insights that help to identify artificial light at night as a standard pollutant. It also enables a complementary way of expressing artificial light exposures for environmental and public health research and regulatory purposes.",
+        "categories": [
+          "astro-ph.IM",
+          "physics.optics"
+        ],
+        "published": "2022-10-25T16:29:13+00:00",
+        "url": "https://arxiv.org/pdf/2210.14131v1",
+        "resource_uri": "arxiv://2210.14131v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1804.07891v3",
+        "title": "A Deep Learning Approach for Forecasting Air Pollution in South Korea Using LSTM",
+        "authors": [
+          "Tien-Cuong Bui",
+          "Van-Duc Le",
+          "Sang-Kyun Cha"
+        ],
+        "abstract": "Tackling air pollution is an imperative problem in South Korea, especially in urban areas, over the last few years. More specially, South Korea has joined the ranks of the world's most polluted countries alongside with other Asian capitals, such as Beijing or Delhi. Much research is being conducted in environmental science to evaluate the dangerous impact of particulate matters on public health. Besides that, deterministic models of air pollutant behavior are also generated; however, this is both complex and often inaccurate. On the contrary, deep recurrent neural network reveals potent potential on forecasting out-comes of time-series data and has become more prevalent. This paper uses Recurrent Neural Network (RNN) with Long Short-Term Memory units as a framework for leveraging knowledge from time-series data of air pollution and meteorological information in Daegu, Seoul, Beijing, and Shenyang. Additionally, we use encoder-decoder model, which is similar to machine comprehension problems, as a crucial part of our prediction machine. Finally, we investigate the prediction accuracy of various configurations. Our experiments prevent the efficiency of integrating multiple layers of RNN on prediction model when forecasting far timesteps ahead. This research is a significant motivation for not only continuing researching on urban air quality but also help the government leverage that insight to enact beneficial policies",
+        "categories": [
+          "cs.LG",
+          "cs.CY",
+          "stat.ML"
+        ],
+        "published": "2018-04-21T05:07:47+00:00",
+        "url": "https://arxiv.org/pdf/1804.07891v3",
+        "resource_uri": "arxiv://1804.07891v3",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1709.01443v1",
+        "title": "A modeling system for monitoring the air - water pollution",
+        "authors": [
+          "V. F. Krapivin",
+          "C. A. Varotsos",
+          "B. Q. Nghia"
+        ],
+        "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems and 31 functional elements, which are described in detail. It is shown that the combined use of model and field observations allows reliable recording of water quality and optimization of the monitoring regime. Finally, simulation experiments in a lagoon are presented, demonstrating the fidelity of the proposed modelling system to optimize water quality control through regular in field measurements and simulations.",
+        "categories": [
+          "physics.geo-ph"
+        ],
+        "published": "2017-09-01T16:12:08+00:00",
+        "url": "https://arxiv.org/pdf/1709.01443v1",
+        "resource_uri": "arxiv://1709.01443v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2210.14131v1",
+        "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+        "authors": [
+          "Salvador Bar\u00e1",
+          "Carmen Bao-Varela",
+          "Fabio Falchi"
+        ],
+        "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we provide the explicit conversion equations between the photon volume concentration and the traditional light photometry quantities. This equivalent description of the light pollution levels provides some relevant insights that help to identify artificial light at night as a standard pollutant. It also enables a complementary way of expressing artificial light exposures for environmental and public health research and regulatory purposes.",
+        "categories": [
+          "astro-ph.IM",
+          "physics.optics"
+        ],
+        "published": "2022-10-25T16:29:13+00:00",
+        "url": "https://arxiv.org/pdf/2210.14131v1",
+        "resource_uri": "arxiv://2210.14131v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "astro-ph/0506741v1",
+        "title": "Measurement of Pressure Dependent Fluorescence Yield of Air: Calibration Factor for UHECR Detectors",
+        "authors": [
+          "The Fuorescence in Air from Showers",
+          "Collaboration"
+        ],
+        "abstract": "In a test experiment at the Final Focus Test Beam of the Stanford Linear Accelerator Center, the fluorescence yield of 28.5 GeV electrons in air and nitrogen was measured. The measured photon yields between 300 and 400 nm at 1 atm and 29 deg C are Y(760 Torr, air) = 4.42 +/- 0.73 and Y(760 Torr, nitrogen) = 29.2 +/- 4.8 photons per electron per meter. Assuming that the fluorescence yield is proportional to the energy deposition of a charged particle traveling through air, good agreement with measurements at lower particle energies is observed.",
+        "categories": [
+          "astro-ph"
+        ],
+        "published": "2005-06-29T21:14:01+00:00",
+        "url": "https://arxiv.org/pdf/astro-ph/0506741v1",
+        "resource_uri": "arxiv://astro-ph/0506741v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1709.01443v1",
+        "title": "A modeling system for monitoring the air - water pollution",
+        "authors": [
+          "V. F. Krapivin",
+          "C. A. Varotsos",
+          "B. Q. Nghia"
+        ],
+        "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems and 31 functional elements, which are described in detail. It is shown that the combined use of model and field observations allows reliable recording of water quality and optimization of the monitoring regime. Finally, simulation experiments in a lagoon are presented, demonstrating the fidelity of the proposed modelling system to optimize water quality control through regular in field measurements and simulations.",
+        "categories": [
+          "physics.geo-ph"
+        ],
+        "published": "2017-09-01T16:12:08+00:00",
+        "url": "https://arxiv.org/pdf/1709.01443v1",
+        "resource_uri": "arxiv://1709.01443v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2210.14131v1",
+        "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+        "authors": [
+          "Salvador Bar\u00e1",
+          "Carmen Bao-Varela",
+          "Fabio Falchi"
+        ],
+        "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we provide the explicit conversion equations between the photon volume concentration and the traditional light photometry quantities. This equivalent description of the light pollution levels provides some relevant insights that help to identify artificial light at night as a standard pollutant. It also enables a complementary way of expressing artificial light exposures for environmental and public health research and regulatory purposes.",
+        "categories": [
+          "astro-ph.IM",
+          "physics.optics"
+        ],
+        "published": "2022-10-25T16:29:13+00:00",
+        "url": "https://arxiv.org/pdf/2210.14131v1",
+        "resource_uri": "arxiv://2210.14131v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "astro-ph/0506741v1",
+        "title": "Measurement of Pressure Dependent Fluorescence Yield of Air: Calibration Factor for UHECR Detectors",
+        "authors": [
+          "The Fuorescence in Air from Showers",
+          "Collaboration"
+        ],
+        "abstract": "In a test experiment at the Final Focus Test Beam of the Stanford Linear Accelerator Center, the fluorescence yield of 28.5 GeV electrons in air and nitrogen was measured. The measured photon yields between 300 and 400 nm at 1 atm and 29 deg C are Y(760 Torr, air) = 4.42 +/- 0.73 and Y(760 Torr, nitrogen) = 29.2 +/- 4.8 photons per electron per meter. Assuming that the fluorescence yield is proportional to the energy deposition of a charged particle traveling through air, good agreement with measurements at lower particle energies is observed.",
+        "categories": [
+          "astro-ph"
+        ],
+        "published": "2005-06-29T21:14:01+00:00",
+        "url": "https://arxiv.org/pdf/astro-ph/0506741v1",
+        "resource_uri": "arxiv://astro-ph/0506741v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1709.01443v1",
+        "title": "A modeling system for monitoring the air - water pollution",
+        "authors": [
+          "V. F. Krapivin",
+          "C. A. Varotsos",
+          "B. Q. Nghia"
+        ],
+        "abstract": "Regular monitoring of key water quality parameters is important for assessing its the hydrological status in conjunction with air-pollution interaction. In this study, a new cost - effective technique based on the geo-ecological information-modeling system (GIMS) is implemented employing the combined use of simulation experiments and in field observations to investigate the problem of optimizing water quality monitoring. The GIMS, is accompanied by 39 elements selected in 8 management systems and 31 functional elements, which are described in detail. It is shown that the combined use of model and field observations allows reliable recording of water quality and optimization of the monitoring regime. Finally, simulation experiments in a lagoon are presented, demonstrating the fidelity of the proposed modelling system to optimize water quality control through regular in field measurements and simulations.",
+        "categories": [
+          "physics.geo-ph"
+        ],
+        "published": "2017-09-01T16:12:08+00:00",
+        "url": "https://arxiv.org/pdf/1709.01443v1",
+        "resource_uri": "arxiv://1709.01443v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2210.14131v1",
+        "title": "Light pollution and the concentration of anthropogenic photons in the terrestrial atmosphere",
+        "authors": [
+          "Salvador Bar\u00e1",
+          "Carmen Bao-Varela",
+          "Fabio Falchi"
+        ],
+        "abstract": "Light pollution can be rigorously described in terms of the volume concentration of anthropogenic photons (light quanta) in the terrestrial atmosphere. This formulation, consistent with the basic physics of the emission, scattering and absorption of light, allows one to express light pollution levels in terms of particle volume concentrations, in a completely analogous way as it is currently done with other classical pollutants, like particulate matter or molecular contaminants. In this work we provide the explicit conversion equations between the photon volume concentration and the traditional light photometry quantities. This equivalent description of the light pollution levels provides some relevant insights that help to identify artificial light at night as a standard pollutant. It also enables a complementary way of expressing artificial light exposures for environmental and public health research and regulatory purposes.",
+        "categories": [
+          "astro-ph.IM",
+          "physics.optics"
+        ],
+        "published": "2022-10-25T16:29:13+00:00",
+        "url": "https://arxiv.org/pdf/2210.14131v1",
+        "resource_uri": "arxiv://2210.14131v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "astro-ph/0506741v1",
+        "title": "Measurement of Pressure Dependent Fluorescence Yield of Air: Calibration Factor for UHECR Detectors",
+        "authors": [
+          "The Fuorescence in Air from Showers",
+          "Collaboration"
+        ],
+        "abstract": "In a test experiment at the Final Focus Test Beam of the Stanford Linear Accelerator Center, the fluorescence yield of 28.5 GeV electrons in air and nitrogen was measured. The measured photon yields between 300 and 400 nm at 1 atm and 29 deg C are Y(760 Torr, air) = 4.42 +/- 0.73 and Y(760 Torr, nitrogen) = 29.2 +/- 4.8 photons per electron per meter. Assuming that the fluorescence yield is proportional to the energy deposition of a charged particle traveling through air, good agreement with measurements at lower particle energies is observed.",
+        "categories": [
+          "astro-ph"
+        ],
+        "published": "2005-06-29T21:14:01+00:00",
+        "url": "https://arxiv.org/pdf/astro-ph/0506741v1",
+        "resource_uri": "arxiv://astro-ph/0506741v1",
+        "source": "arxiv",
+        "collected_at": ""
+      }
+    ],
+    "sources": {
+      "arxiv": 15,
+      "uploaded": 0
+    },
+    "metadata": {
+      "plan": {
+        "topic": "Air pollution",
+        "search_queries": [
+          "Air pollution",
+          "Air pollution research",
+          "Air pollution study",
+          "Air pollution analysis",
+          "Air pollution review"
+        ],
+        "categories": null,
+        "year_range": {
+          "start": null,
+          "end": null
+        },
+        "max_results": 15
+      },
+      "analyses_count": 15,
+      "total_papers": 15
+    }
+  },
+  "summary": {
+    "papers_collected": 15,
+    "papers_analyzed": 15,
+    "sections_generated": 8,
+    "citations_found": 0,
+    "document_length": 11960
+  }
+}

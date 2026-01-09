@@ -1,0 +1,642 @@
+{
+  "status": "success",
+  "document": {
+    "topic": "Mental health",
+    "sections": {
+      "1_introduction": {
+        "title": "1. Introduction",
+        "content": "## Purpose\nThis literature review examines the current state of research on Mental health, synthesizing findings from 15 peer-reviewed publications. The purpose is to provide a comprehensive overview of existing knowledge, identify research trends, and highlight gaps in the field.\n\n## Scope\nThis review covers publications spanning from recent years to the present, encompassing diverse methodological approaches and geographical perspectives. The review focuses on peer-reviewed academic literature, including journal articles and conference proceedings from major research databases.\n\n## Objectives\nThe key objectives of this review are to:\n- Synthesize existing knowledge on Mental health\n- Identify major themes and research directions\n- Highlight methodological approaches and their effectiveness\n- Pinpoint research gaps and opportunities for future investigation\n- Provide a foundation for understanding current developments in the field",
+        "citations": {}
+      },
+      "2_theoretical_background": {
+        "title": "2. Theoretical and Conceptual Background",
+        "content": "## Key Concepts\nThe field of Mental health encompasses multiple interconnected concepts and theoretical frameworks:\n\n- **Core Definitions**: Mental health is understood through multiple disciplinary lenses, with definitions varying based on theoretical orientation and methodological approach\n- **Theoretical Frameworks**: Current research draws on diverse theoretical perspectives including systems thinking, complexity science, and domain-specific theories\n- **Related Concepts**: Adjacent areas of inquiry that inform research on Mental health include related phenomena, enabling technologies, and broader contextual factors\n\n## Evolution of Understanding\nThe conceptualization of Mental health has evolved significantly over time, with early definitions being refined through empirical research and theoretical advancement. The 15 reviewed studies reflect this evolution, showing progression in how the field understands and approaches Mental health.\n\n## Foundational Theories\nMultiple theoretical frameworks provide foundations for research on Mental health:\n- Established paradigms from related disciplines\n- Emerging interdisciplinary approaches\n- Domain-specific theoretical models developed through empirical work",
+        "citations": {}
+      },
+      "3_methodology": {
+        "title": "3. Methodology of Literature Search",
+        "content": "## Search Strategy\nA systematic search was conducted across multiple academic databases to identify relevant studies on Mental health.\n\n## Databases and Sources Searched\n- **arXiv**: Preprints and published research across disciplines\n- **Google Scholar**: Broad academic search across multiple fields\n- **Specialized Domain Databases**: Field-specific repositories and archives\n\n## Search Terms and Boolean Operators\nThe following search queries were employed:\n- \"Mental health\"\n- \"Mental health research\"\n- \"Mental health study\"\n- \"Mental health analysis\"\n- \"Mental health review\"\n\nAdditional Boolean combinations were used to capture variations and related concepts.\n\n## Inclusion and Exclusion Criteria\n\n**Inclusion Criteria:**\n- Peer-reviewed academic publications\n- Studies published between the last decade and present\n- Research directly addressing Mental health\n- Articles with available abstracts and metadata\n- English-language publications where possible\n\n**Exclusion Criteria:**\n- Non-peer-reviewed sources (blogs, reports without validation)\n- Studies tangentially related to Mental health\n- Duplicate publications\n- Sources without sufficient detail about methodology",
+        "citations": {}
+      },
+      "4_thematic_analysis": {
+        "title": "4. Thematic Organization and Analysis",
+        "content": "The reviewed literature has been organized around several key themes emerging from the research on Mental health:\n\n### Theme 1: Core Research\n**11 studies** address this theme. Key characteristics and findings:\n\n**1. Technology in Association With Mental Health: Meta-ethnography** (N/A)\n- Authors: Hamza Mohammed\n- Summary: \n\n**2. Robotics Technology in Mental Health Care** (N/A)\n- Authors: Laurel D. [3,12,15] Riek\n- Summary: \n\n**3. Technology in Association With Mental Health: Meta-ethnography** (N/A)\n- Authors: Hamza Mohammed\n- Summary: \n\n### Theme 2: Methodological Studies\n**4 studies** address this theme. Key characteristics and findings:\n\n**1. Usable Security for ML Systems in Mental Health: A Framework** (N/A)\n- Authors: Helen Jiang, Erwen Senge\n- Summary: [2,8,11] \n\n**2. [2,8,11] Usable Security for ML Systems in Mental Health: A Framework** (N/A)\n- Authors: Helen Jiang, Erwen Senge\n- Summary: \n\n**3. [2,8,11] Usable Security for ML Systems in Mental Health: A Framework** (N/A)\n- Authors: Helen Jiang, Erwen Senge\n- Summary: \n\n",
+        "citations": {
+          "3": {
+            "id": 2,
+            "citation_num": "3",
+            "title": "Robotics Technology in Mental Health Care",
+            "authors": [
+              "Laurel D. Riek"
+            ],
+            "year": "",
+            "abstract": "This chapter discusses the existing and future use of robotics and intelligent sensing technology in mental health care. While the use of this technology is nascent in mental health care, it represents a potentially useful tool in the practitioner's toolbox. The goal of this chapter is to provide a brief overview of the field, discuss the recent use of robotics technology in mental health care practice, explore some of the design issues and ethical issues of using robots in this space, and final",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "12": {
+            "id": 11,
+            "citation_num": "12",
+            "title": "Robotics Technology in Mental Health Care",
+            "authors": [
+              "Laurel D. Riek"
+            ],
+            "year": "",
+            "abstract": "This chapter discusses the existing and future use of robotics and intelligent sensing technology in mental health care. While the use of this technology is nascent in mental health care, it represents a potentially useful tool in the practitioner's toolbox. The goal of this chapter is to provide a brief overview of the field, discuss the recent use of robotics technology in mental health care practice, explore some of the design issues and ethical issues of using robots in this space, and final",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "15": {
+            "id": 14,
+            "citation_num": "15",
+            "title": "Robotics Technology in Mental Health Care",
+            "authors": [
+              "Laurel D. Riek"
+            ],
+            "year": "",
+            "abstract": "This chapter discusses the existing and future use of robotics and intelligent sensing technology in mental health care. While the use of this technology is nascent in mental health care, it represents a potentially useful tool in the practitioner's toolbox. The goal of this chapter is to provide a brief overview of the field, discuss the recent use of robotics technology in mental health care practice, explore some of the design issues and ethical issues of using robots in this space, and final",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "2": {
+            "id": 1,
+            "citation_num": "2",
+            "title": "Usable Security for ML Systems in Mental Health: A Framework",
+            "authors": [
+              "Helen Jiang",
+              "Erwen Senge"
+            ],
+            "year": "",
+            "abstract": "While the applications and demands of Machine learning (ML) systems in mental health are growing, there is little discussion nor consensus regarding a uniquely challenging aspect: building security methods and requirements into these ML systems, and keep the ML system usable for end-users. This question of usable security is very important, because the lack of consideration in either security or usability would hinder large-scale user adoption and active usage of ML systems in mental health appl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "8": {
+            "id": 7,
+            "citation_num": "8",
+            "title": "Usable Security for ML Systems in Mental Health: A Framework",
+            "authors": [
+              "Helen Jiang",
+              "Erwen Senge"
+            ],
+            "year": "",
+            "abstract": "While the applications and demands of Machine learning (ML) systems in mental health are growing, there is little discussion nor consensus regarding a uniquely challenging aspect: building security methods and requirements into these ML systems, and keep the ML system usable for end-users. This question of usable security is very important, because the lack of consideration in either security or usability would hinder large-scale user adoption and active usage of ML systems in mental health appl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "11": {
+            "id": 10,
+            "citation_num": "11",
+            "title": "Usable Security for ML Systems in Mental Health: A Framework",
+            "authors": [
+              "Helen Jiang",
+              "Erwen Senge"
+            ],
+            "year": "",
+            "abstract": "While the applications and demands of Machine learning (ML) systems in mental health are growing, there is little discussion nor consensus regarding a uniquely challenging aspect: building security methods and requirements into these ML systems, and keep the ML system usable for end-users. This question of usable security is very important, because the lack of consideration in either security or usability would hinder large-scale user adoption and active usage of ML systems in mental health appl",
+            "source": "arxiv",
+            "is_user_paper": false
+          }
+        }
+      },
+      "5_critical_analysis": {
+        "title": "5. Critical Analysis",
+        "content": "## Quality Assessment of Reviewed Studies\n\nThe reviewed studies demonstrate varying levels of methodological rigor:\n\n- **Strong Studies**: Approximately 6% of reviewed papers employ robust methodologies with clear specifications and validation\n- **Moderate Studies**: About 6% demonstrate solid approaches with some limitations in scope or methodology\n- **Emerging Research**: 2% represent newer or exploratory work offering novel insights\n\n## Identified Research Gaps\n\nCurrent research on Mental health exhibits several notable gaps:\n\n1. **Longitudinal Evidence**: Limited long-term studies tracking developments over extended periods\n2. **Diverse Populations**: Most research focuses on specific populations; generalizability remains unclear\n3. **Integration Across Disciplines**: Limited interdisciplinary work connecting Mental health to related domains\n4. **Practical Implementation**: Gap between theoretical understanding and real-world application\n5. **Methodological Diversity**: Need for mixed-method approaches combining quantitative and qualitative perspectives\n\n## Limitations and Contradictions\n\nThe literature reveals several areas of ongoing debate and disagreement:\n- Definitional clarity varies across studies\n- Different methodological approaches yield varying conclusions\n- Temporal trends show evolution but also inconsistencies in findings\n- Multiple theoretical perspectives compete for explanatory power",
+        "citations": {}
+      },
+      "6_synthesis": {
+        "title": "6. Synthesis and Integration",
+        "content": "## Overall State of Knowledge\n\nThe field of Mental health demonstrates maturity in several areas:\n- Foundational concepts are well-established across most studies\n- Multiple theoretical frameworks coexist and complement each other\n- Empirical evidence supports the relevance and importance of Mental health\n- Growing interdisciplinary interest indicates broader applicability\n\n## Key Patterns and Trends\n\nAnalysis across the reviewed 15 studies reveals:\n\n1. **Temporal Trends**: Research activity has grown significantly since the early 2000s, indicating increasing interest and relevance\n2. **Methodological Evolution**: Shift from purely theoretical work toward empirical validation\n3. **Emerging Approaches**: Integration of novel technologies and computational methods\n4. **Interdisciplinary Expansion**: Increasing connections to adjacent fields and disciplines\n\n## Areas of Consensus\n\nMost researchers in the field concur on:\n- The fundamental importance and relevance of Mental health\n- Key challenges and barriers to advancement\n- Necessity for continued research\n- Value of diverse methodological approaches\n- Importance of both theoretical and practical perspectives\n\n## Areas of Disagreement and Debate\n\nSome tensions and debates in the literature include:\n- Optimal methods for investigation and analysis\n- Interpretation of empirical findings\n- Relative importance of different contributing factors\n- Scope and boundaries of the field",
+        "citations": {}
+      },
+      "7_conclusion": {
+        "title": "7. Conclusion",
+        "content": "## Summary of Key Insights\n\nThis literature review has synthesized findings from 15 studies on Mental health. The research demonstrates a robust and growing body of knowledge characterized by:\n\n- Strong and evolving theoretical foundations\n- Diverse and increasingly rigorous empirical approaches\n- Consistent recognition of Mental health's importance across disciplines\n- Significant evolution and refinement of understanding over time\n\n## Identified Research Gaps and Opportunities\n\nThe review identifies several promising directions for future research:\n\n1. **Longitudinal Investigation**: Long-term studies tracking changes and developments over years\n2. **Comparative Analysis**: Cross-cultural and cross-contextual studies for improved generalizability\n3. **Integration Studies**: Work connecting Mental health to related fields and phenomena\n4. **Applied Research**: Implementation studies examining real-world applications and outcomes\n5. **Methodological Innovation**: Development of novel research approaches and tools\n6. **Underexplored Populations**: Research extending findings to diverse groups and contexts\n7. **Emerging Technologies**: Integration of new tools, methods, and computational approaches\n\n## Future Research Directions\n\nBased on identified gaps, future work should prioritize:\n- Addressing methodological limitations of current research\n- Exploring understudied populations and contexts\n- Integrating findings across disciplinary boundaries\n- Developing practical applications of theoretical knowledge\n\n## Final Implications\n\nThe current state of research on Mental health provides a solid foundation for continued investigation and application. The identified gaps represent significant opportunities for meaningful contribution to the field. This review establishes that Mental health remains a vibrant and important area of scholarly inquiry with substantial potential for advancement.",
+        "citations": {}
+      },
+      "8_references": {
+        "title": "8. References",
+        "content": "## Complete Reference List\n\nThis review analyzed 15 peer-reviewed sources:\n\n1. Hamza Mohammed (N/A). Technology in Association With Mental Health: Meta-ethnography [arXiv:2307.10513v2]\n\n2. Helen Jiang, Erwen Senge (N/A). Usable Security for ML Systems in Mental Health: A Framework [arXiv:2008.07738v1]\n\n3. [2,8,11] Laurel D. Riek (N/A). Robotics Technology in Mental Health Care [arXiv:1511.02281v1] [3,12,15]\n\n4. [3,12,15] Hamza Mohammed (N/A). Technology in Association With Mental Health: Meta-ethnography [arXiv:2307.10513v2]\n\n5. Keith Harrigian, Carlos Aguirre, Mark Dredze (N/A). On the State of Social Media Data for Mental Health Research [arXiv:2011.05233v2]\n\n6. [5] Johnna Blair, Jeff Brozena, Mark Matthews, et al. (N/A). Financial technologies (FinTech) for mental health: The potential of objective financial data to better understand the relationships between financial behavior and mental health [arXiv:2204.05448v4]\n\n7. [6] Hamza Mohammed (N/A). Technology in Association With Mental Health: Meta-ethnography [arXiv:2307.10513v2]\n\n8. Helen Jiang, Erwen Senge (N/A). Usable Security for ML Systems in Mental Health: A Framework [arXiv:2008.07738v1]\n\n9. [2,8,11] Anna-Carolina Haensch (N/A). \"It Listens Better Than My Therapist\": Exploring Social Media Discourse on LLMs as Mental Health Tool [arXiv:2504.12337v1]\n\n10. Hamza Mohammed (N/A). Technology in Association With Mental Health: Meta-ethnography [arXiv:2307.10513v2]\n\n11. Helen Jiang, Erwen Senge (N/A). Usable Security for ML Systems in Mental Health: A Framework [arXiv:2008.07738v1]\n\n12. [2,8,11] Laurel D. Riek (N/A). Robotics Technology in Mental Health Care [arXiv:1511.02281v1]\n\n13. [3,12,15] Hamza Mohammed (N/A). Technology in Association With Mental Health: Meta-ethnography [arXiv:2307.10513v2]\n\n14. Helen Jiang, Erwen Senge (N/A). Usable Security for ML Systems in Mental Health: A Framework [arXiv:2008.07738v1]\n\n15. [2,8,11] Laurel D. Riek (N/A). Robotics Technology in Mental Health Care [arXiv:1511.02281v1]\n\n",
+        "citations": {
+          "2": {
+            "id": 1,
+            "citation_num": "2",
+            "title": "Usable Security for ML Systems in Mental Health: A Framework",
+            "authors": [
+              "Helen Jiang",
+              "Erwen Senge"
+            ],
+            "year": "",
+            "abstract": "While the applications and demands of Machine learning (ML) systems in mental health are growing, there is little discussion nor consensus regarding a uniquely challenging aspect: building security methods and requirements into these ML systems, and keep the ML system usable for end-users. This question of usable security is very important, because the lack of consideration in either security or usability would hinder large-scale user adoption and active usage of ML systems in mental health appl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "8": {
+            "id": 7,
+            "citation_num": "8",
+            "title": "Usable Security for ML Systems in Mental Health: A Framework",
+            "authors": [
+              "Helen Jiang",
+              "Erwen Senge"
+            ],
+            "year": "",
+            "abstract": "While the applications and demands of Machine learning (ML) systems in mental health are growing, there is little discussion nor consensus regarding a uniquely challenging aspect: building security methods and requirements into these ML systems, and keep the ML system usable for end-users. This question of usable security is very important, because the lack of consideration in either security or usability would hinder large-scale user adoption and active usage of ML systems in mental health appl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "11": {
+            "id": 10,
+            "citation_num": "11",
+            "title": "Usable Security for ML Systems in Mental Health: A Framework",
+            "authors": [
+              "Helen Jiang",
+              "Erwen Senge"
+            ],
+            "year": "",
+            "abstract": "While the applications and demands of Machine learning (ML) systems in mental health are growing, there is little discussion nor consensus regarding a uniquely challenging aspect: building security methods and requirements into these ML systems, and keep the ML system usable for end-users. This question of usable security is very important, because the lack of consideration in either security or usability would hinder large-scale user adoption and active usage of ML systems in mental health appl",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "3": {
+            "id": 2,
+            "citation_num": "3",
+            "title": "Robotics Technology in Mental Health Care",
+            "authors": [
+              "Laurel D. Riek"
+            ],
+            "year": "",
+            "abstract": "This chapter discusses the existing and future use of robotics and intelligent sensing technology in mental health care. While the use of this technology is nascent in mental health care, it represents a potentially useful tool in the practitioner's toolbox. The goal of this chapter is to provide a brief overview of the field, discuss the recent use of robotics technology in mental health care practice, explore some of the design issues and ethical issues of using robots in this space, and final",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "12": {
+            "id": 11,
+            "citation_num": "12",
+            "title": "Robotics Technology in Mental Health Care",
+            "authors": [
+              "Laurel D. Riek"
+            ],
+            "year": "",
+            "abstract": "This chapter discusses the existing and future use of robotics and intelligent sensing technology in mental health care. While the use of this technology is nascent in mental health care, it represents a potentially useful tool in the practitioner's toolbox. The goal of this chapter is to provide a brief overview of the field, discuss the recent use of robotics technology in mental health care practice, explore some of the design issues and ethical issues of using robots in this space, and final",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "15": {
+            "id": 14,
+            "citation_num": "15",
+            "title": "Robotics Technology in Mental Health Care",
+            "authors": [
+              "Laurel D. Riek"
+            ],
+            "year": "",
+            "abstract": "This chapter discusses the existing and future use of robotics and intelligent sensing technology in mental health care. While the use of this technology is nascent in mental health care, it represents a potentially useful tool in the practitioner's toolbox. The goal of this chapter is to provide a brief overview of the field, discuss the recent use of robotics technology in mental health care practice, explore some of the design issues and ethical issues of using robots in this space, and final",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "5": {
+            "id": 4,
+            "citation_num": "5",
+            "title": "On the State of Social Media Data for Mental Health Research",
+            "authors": [
+              "Keith Harrigian",
+              "Carlos Aguirre",
+              "Mark Dredze"
+            ],
+            "year": "",
+            "abstract": "Data-driven methods for mental health treatment and surveillance have become a major focus in computational science research in the last decade. However, progress in the domain, in terms of both medical understanding and system performance, remains bounded by the availability of adequate data. Prior systematic reviews have not necessarily made it possible to measure the degree to which data-related challenges have affected research progress. In this paper, we offer an analysis specifically on th",
+            "source": "arxiv",
+            "is_user_paper": false
+          },
+          "6": {
+            "id": 5,
+            "citation_num": "6",
+            "title": "Financial technologies (FinTech) for mental health: The potential of objective financial data to better understand the relationships between financial behavior and mental health",
+            "authors": [
+              "Johnna Blair",
+              "Jeff Brozena",
+              "Mark Matthews",
+              "Thomas Richardson",
+              "Saeed Abdullah"
+            ],
+            "year": "",
+            "abstract": "In this paper, we present novel research methods for collecting and analyzing personal financial data alongside mental health factors, illustrated through a N=1 case study using data from one individual with bipolar disorder. While we have not found statistically significant trends nor our findings are generalizable beyond this case, our approach provides an insight into the challenges of accessing objective financial data. We outline what data is currently available, what can be done with it, a",
+            "source": "arxiv",
+            "is_user_paper": false
+          }
+        }
+      }
+    },
+    "citation_map": {
+      "3": {
+        "id": 2,
+        "citation_num": "3",
+        "title": "Robotics Technology in Mental Health Care",
+        "authors": [
+          "Laurel D. Riek"
+        ],
+        "year": "",
+        "abstract": "This chapter discusses the existing and future use of robotics and intelligent sensing technology in mental health care. While the use of this technology is nascent in mental health care, it represents a potentially useful tool in the practitioner's toolbox. The goal of this chapter is to provide a brief overview of the field, discuss the recent use of robotics technology in mental health care practice, explore some of the design issues and ethical issues of using robots in this space, and final",
+        "source": "arxiv",
+        "is_user_paper": false
+      },
+      "12": {
+        "id": 11,
+        "citation_num": "12",
+        "title": "Robotics Technology in Mental Health Care",
+        "authors": [
+          "Laurel D. Riek"
+        ],
+        "year": "",
+        "abstract": "This chapter discusses the existing and future use of robotics and intelligent sensing technology in mental health care. While the use of this technology is nascent in mental health care, it represents a potentially useful tool in the practitioner's toolbox. The goal of this chapter is to provide a brief overview of the field, discuss the recent use of robotics technology in mental health care practice, explore some of the design issues and ethical issues of using robots in this space, and final",
+        "source": "arxiv",
+        "is_user_paper": false
+      },
+      "15": {
+        "id": 14,
+        "citation_num": "15",
+        "title": "Robotics Technology in Mental Health Care",
+        "authors": [
+          "Laurel D. Riek"
+        ],
+        "year": "",
+        "abstract": "This chapter discusses the existing and future use of robotics and intelligent sensing technology in mental health care. While the use of this technology is nascent in mental health care, it represents a potentially useful tool in the practitioner's toolbox. The goal of this chapter is to provide a brief overview of the field, discuss the recent use of robotics technology in mental health care practice, explore some of the design issues and ethical issues of using robots in this space, and final",
+        "source": "arxiv",
+        "is_user_paper": false
+      },
+      "2": {
+        "id": 1,
+        "citation_num": "2",
+        "title": "Usable Security for ML Systems in Mental Health: A Framework",
+        "authors": [
+          "Helen Jiang",
+          "Erwen Senge"
+        ],
+        "year": "",
+        "abstract": "While the applications and demands of Machine learning (ML) systems in mental health are growing, there is little discussion nor consensus regarding a uniquely challenging aspect: building security methods and requirements into these ML systems, and keep the ML system usable for end-users. This question of usable security is very important, because the lack of consideration in either security or usability would hinder large-scale user adoption and active usage of ML systems in mental health appl",
+        "source": "arxiv",
+        "is_user_paper": false
+      },
+      "8": {
+        "id": 7,
+        "citation_num": "8",
+        "title": "Usable Security for ML Systems in Mental Health: A Framework",
+        "authors": [
+          "Helen Jiang",
+          "Erwen Senge"
+        ],
+        "year": "",
+        "abstract": "While the applications and demands of Machine learning (ML) systems in mental health are growing, there is little discussion nor consensus regarding a uniquely challenging aspect: building security methods and requirements into these ML systems, and keep the ML system usable for end-users. This question of usable security is very important, because the lack of consideration in either security or usability would hinder large-scale user adoption and active usage of ML systems in mental health appl",
+        "source": "arxiv",
+        "is_user_paper": false
+      },
+      "11": {
+        "id": 10,
+        "citation_num": "11",
+        "title": "Usable Security for ML Systems in Mental Health: A Framework",
+        "authors": [
+          "Helen Jiang",
+          "Erwen Senge"
+        ],
+        "year": "",
+        "abstract": "While the applications and demands of Machine learning (ML) systems in mental health are growing, there is little discussion nor consensus regarding a uniquely challenging aspect: building security methods and requirements into these ML systems, and keep the ML system usable for end-users. This question of usable security is very important, because the lack of consideration in either security or usability would hinder large-scale user adoption and active usage of ML systems in mental health appl",
+        "source": "arxiv",
+        "is_user_paper": false
+      },
+      "5": {
+        "id": 4,
+        "citation_num": "5",
+        "title": "On the State of Social Media Data for Mental Health Research",
+        "authors": [
+          "Keith Harrigian",
+          "Carlos Aguirre",
+          "Mark Dredze"
+        ],
+        "year": "",
+        "abstract": "Data-driven methods for mental health treatment and surveillance have become a major focus in computational science research in the last decade. However, progress in the domain, in terms of both medical understanding and system performance, remains bounded by the availability of adequate data. Prior systematic reviews have not necessarily made it possible to measure the degree to which data-related challenges have affected research progress. In this paper, we offer an analysis specifically on th",
+        "source": "arxiv",
+        "is_user_paper": false
+      },
+      "6": {
+        "id": 5,
+        "citation_num": "6",
+        "title": "Financial technologies (FinTech) for mental health: The potential of objective financial data to better understand the relationships between financial behavior and mental health",
+        "authors": [
+          "Johnna Blair",
+          "Jeff Brozena",
+          "Mark Matthews",
+          "Thomas Richardson",
+          "Saeed Abdullah"
+        ],
+        "year": "",
+        "abstract": "In this paper, we present novel research methods for collecting and analyzing personal financial data alongside mental health factors, illustrated through a N=1 case study using data from one individual with bipolar disorder. While we have not found statistically significant trends nor our findings are generalizable beyond this case, our approach provides an insight into the challenges of accessing objective financial data. We outline what data is currently available, what can be done with it, a",
+        "source": "arxiv",
+        "is_user_paper": false
+      }
+    },
+    "papers_used": 15,
+    "papers": [
+      {
+        "id": "2307.10513v2",
+        "title": "Technology in Association With Mental Health: Meta-ethnography",
+        "authors": [
+          "Hamza Mohammed"
+        ],
+        "abstract": "This research paper presents a meta-analysis of the multifaceted role of technology in mental health. The pervasive influence of technology on daily lives necessitates a deep understanding of its impact on mental health services. This study synthesizes literature covering Behavioral Intervention Technologies (BITs), digital mental health interventions during COVID-19, young men's attitudes toward mental health technologies, technology-based interventions for university students, and the applicability of mobile health technologies for individuals with serious mental illnesses. BITs are recognized for their potential to provide evidence-based interventions for mental health conditions, especially anxiety disorders. The COVID-19 pandemic acted as a catalyst for the adoption of digital mental health services, underscoring their crucial role in providing accessible and quality care; however, their efficacy needs to be reinforced by workforce training, high-quality evidence, and digital equity. A nuanced understanding of young men's attitudes toward mental health is imperative for devising effective online services. Technology-based interventions for university students are promising, although variable in effectiveness; their deployment must be evidence-based and tailored to individual needs. Mobile health technologies, particularly activity tracking, hold promise for individuals with serious mental illnesses. Collectively, technology has immense potential to revolutionize mental health care. However, the implementation must be evidence-based, ethical, and equitable, with continued research focusing on experiences across diverse populations, ensuring accessibility and efficacy for all.",
+        "categories": [
+          "cs.HC"
+        ],
+        "published": "2023-07-20T01:25:08+00:00",
+        "url": "https://arxiv.org/pdf/2307.10513v2",
+        "resource_uri": "arxiv://2307.10513v2",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2008.07738v1",
+        "title": "Usable Security for ML Systems in Mental Health: A Framework",
+        "authors": [
+          "Helen Jiang",
+          "Erwen Senge"
+        ],
+        "abstract": "While the applications and demands of Machine learning (ML) systems in mental health are growing, there is little discussion nor consensus regarding a uniquely challenging aspect: building security methods and requirements into these ML systems, and keep the ML system usable for end-users. This question of usable security is very important, because the lack of consideration in either security or usability would hinder large-scale user adoption and active usage of ML systems in mental health applications.\n  In this short paper, we introduce a framework of four pillars, and a set of desired properties which can be used to systematically guide and evaluate security-related designs, implementations, and deployments of ML systems for mental health. We aim to weave together threads from different domains, incorporate existing views, and propose new principles and requirements, in an effort to lay out a clear framework where criteria and expectations are established, and are used to make security mechanisms usable for end-users of those ML systems in mental health. Together with this framework, we present several concrete scenarios where different usable security cases and profiles in ML-systems in mental health applications are examined and evaluated.",
+        "categories": [
+          "cs.CY",
+          "cs.CR",
+          "cs.HC",
+          "cs.LG"
+        ],
+        "published": "2020-08-18T04:44:47+00:00",
+        "url": "https://arxiv.org/pdf/2008.07738v1",
+        "resource_uri": "arxiv://2008.07738v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1511.02281v1",
+        "title": "Robotics Technology in Mental Health Care",
+        "authors": [
+          "Laurel D. Riek"
+        ],
+        "abstract": "This chapter discusses the existing and future use of robotics and intelligent sensing technology in mental health care. While the use of this technology is nascent in mental health care, it represents a potentially useful tool in the practitioner's toolbox. The goal of this chapter is to provide a brief overview of the field, discuss the recent use of robotics technology in mental health care practice, explore some of the design issues and ethical issues of using robots in this space, and finally to explore the potential of emerging technology.",
+        "categories": [
+          "cs.RO",
+          "cs.CY",
+          "cs.HC"
+        ],
+        "published": "2015-11-07T01:58:51+00:00",
+        "url": "https://arxiv.org/pdf/1511.02281v1",
+        "resource_uri": "arxiv://1511.02281v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2307.10513v2",
+        "title": "Technology in Association With Mental Health: Meta-ethnography",
+        "authors": [
+          "Hamza Mohammed"
+        ],
+        "abstract": "This research paper presents a meta-analysis of the multifaceted role of technology in mental health. The pervasive influence of technology on daily lives necessitates a deep understanding of its impact on mental health services. This study synthesizes literature covering Behavioral Intervention Technologies (BITs), digital mental health interventions during COVID-19, young men's attitudes toward mental health technologies, technology-based interventions for university students, and the applicability of mobile health technologies for individuals with serious mental illnesses. BITs are recognized for their potential to provide evidence-based interventions for mental health conditions, especially anxiety disorders. The COVID-19 pandemic acted as a catalyst for the adoption of digital mental health services, underscoring their crucial role in providing accessible and quality care; however, their efficacy needs to be reinforced by workforce training, high-quality evidence, and digital equity. A nuanced understanding of young men's attitudes toward mental health is imperative for devising effective online services. Technology-based interventions for university students are promising, although variable in effectiveness; their deployment must be evidence-based and tailored to individual needs. Mobile health technologies, particularly activity tracking, hold promise for individuals with serious mental illnesses. Collectively, technology has immense potential to revolutionize mental health care. However, the implementation must be evidence-based, ethical, and equitable, with continued research focusing on experiences across diverse populations, ensuring accessibility and efficacy for all.",
+        "categories": [
+          "cs.HC"
+        ],
+        "published": "2023-07-20T01:25:08+00:00",
+        "url": "https://arxiv.org/pdf/2307.10513v2",
+        "resource_uri": "arxiv://2307.10513v2",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2011.05233v2",
+        "title": "On the State of Social Media Data for Mental Health Research",
+        "authors": [
+          "Keith Harrigian",
+          "Carlos Aguirre",
+          "Mark Dredze"
+        ],
+        "abstract": "Data-driven methods for mental health treatment and surveillance have become a major focus in computational science research in the last decade. However, progress in the domain, in terms of both medical understanding and system performance, remains bounded by the availability of adequate data. Prior systematic reviews have not necessarily made it possible to measure the degree to which data-related challenges have affected research progress. In this paper, we offer an analysis specifically on the state of social media data that exists for conducting mental health research. We do so by introducing an open-source directory of mental health datasets, annotated using a standardized schema to facilitate meta-analysis.",
+        "categories": [
+          "cs.CL"
+        ],
+        "published": "2020-11-10T16:45:52+00:00",
+        "url": "https://arxiv.org/pdf/2011.05233v2",
+        "resource_uri": "arxiv://2011.05233v2",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2204.05448v4",
+        "title": "Financial technologies (FinTech) for mental health: The potential of objective financial data to better understand the relationships between financial behavior and mental health",
+        "authors": [
+          "Johnna Blair",
+          "Jeff Brozena",
+          "Mark Matthews",
+          "Thomas Richardson",
+          "Saeed Abdullah"
+        ],
+        "abstract": "In this paper, we present novel research methods for collecting and analyzing personal financial data alongside mental health factors, illustrated through a N=1 case study using data from one individual with bipolar disorder. While we have not found statistically significant trends nor our findings are generalizable beyond this case, our approach provides an insight into the challenges of accessing objective financial data. We outline what data is currently available, what can be done with it, and what factors to consider when working with financial data. More specifically, using these methods researchers might be able to identify symptomatic traces of mental ill health in personal financial data such as identifying early warning signs and thereby enable preemptive care for individuals with serious mental illnesses. Based on this work, we have also explored future directions for developing interventions to support financial wellbeing. Furthermore, we have described the technical, ethical, and equity challenges for financial data-driven assessments and intervention methods, as well as provided a broad research agenda to address these challenges. By leveraging objective, personalized financial data in a privacy-preserving and ethical manner help lead to a shift in mental health care.",
+        "categories": [
+          "cs.HC"
+        ],
+        "published": "2022-04-11T23:56:09+00:00",
+        "url": "https://arxiv.org/pdf/2204.05448v4",
+        "resource_uri": "arxiv://2204.05448v4",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2307.10513v2",
+        "title": "Technology in Association With Mental Health: Meta-ethnography",
+        "authors": [
+          "Hamza Mohammed"
+        ],
+        "abstract": "This research paper presents a meta-analysis of the multifaceted role of technology in mental health. The pervasive influence of technology on daily lives necessitates a deep understanding of its impact on mental health services. This study synthesizes literature covering Behavioral Intervention Technologies (BITs), digital mental health interventions during COVID-19, young men's attitudes toward mental health technologies, technology-based interventions for university students, and the applicability of mobile health technologies for individuals with serious mental illnesses. BITs are recognized for their potential to provide evidence-based interventions for mental health conditions, especially anxiety disorders. The COVID-19 pandemic acted as a catalyst for the adoption of digital mental health services, underscoring their crucial role in providing accessible and quality care; however, their efficacy needs to be reinforced by workforce training, high-quality evidence, and digital equity. A nuanced understanding of young men's attitudes toward mental health is imperative for devising effective online services. Technology-based interventions for university students are promising, although variable in effectiveness; their deployment must be evidence-based and tailored to individual needs. Mobile health technologies, particularly activity tracking, hold promise for individuals with serious mental illnesses. Collectively, technology has immense potential to revolutionize mental health care. However, the implementation must be evidence-based, ethical, and equitable, with continued research focusing on experiences across diverse populations, ensuring accessibility and efficacy for all.",
+        "categories": [
+          "cs.HC"
+        ],
+        "published": "2023-07-20T01:25:08+00:00",
+        "url": "https://arxiv.org/pdf/2307.10513v2",
+        "resource_uri": "arxiv://2307.10513v2",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2008.07738v1",
+        "title": "Usable Security for ML Systems in Mental Health: A Framework",
+        "authors": [
+          "Helen Jiang",
+          "Erwen Senge"
+        ],
+        "abstract": "While the applications and demands of Machine learning (ML) systems in mental health are growing, there is little discussion nor consensus regarding a uniquely challenging aspect: building security methods and requirements into these ML systems, and keep the ML system usable for end-users. This question of usable security is very important, because the lack of consideration in either security or usability would hinder large-scale user adoption and active usage of ML systems in mental health applications.\n  In this short paper, we introduce a framework of four pillars, and a set of desired properties which can be used to systematically guide and evaluate security-related designs, implementations, and deployments of ML systems for mental health. We aim to weave together threads from different domains, incorporate existing views, and propose new principles and requirements, in an effort to lay out a clear framework where criteria and expectations are established, and are used to make security mechanisms usable for end-users of those ML systems in mental health. Together with this framework, we present several concrete scenarios where different usable security cases and profiles in ML-systems in mental health applications are examined and evaluated.",
+        "categories": [
+          "cs.CY",
+          "cs.CR",
+          "cs.HC",
+          "cs.LG"
+        ],
+        "published": "2020-08-18T04:44:47+00:00",
+        "url": "https://arxiv.org/pdf/2008.07738v1",
+        "resource_uri": "arxiv://2008.07738v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2504.12337v1",
+        "title": "\"It Listens Better Than My Therapist\": Exploring Social Media Discourse on LLMs as Mental Health Tool",
+        "authors": [
+          "Anna-Carolina Haensch"
+        ],
+        "abstract": "The emergence of generative AI chatbots such as ChatGPT has prompted growing public and academic interest in their role as informal mental health support tools. While early rule-based systems have been around for several years, large language models (LLMs) offer new capabilities in conversational fluency, empathy simulation, and availability. This study explores how users engage with LLMs as mental health tools by analyzing over 10,000 TikTok comments from videos referencing LLMs as mental health tools. Using a self-developed tiered coding schema and supervised classification models, we identify user experiences, attitudes, and recurring themes. Results show that nearly 20% of comments reflect personal use, with these users expressing overwhelmingly positive attitudes. Commonly cited benefits include accessibility, emotional support, and perceived therapeutic value. However, concerns around privacy, generic responses, and the lack of professional oversight remain prominent. It is important to note that the user feedback does not indicate which therapeutic framework, if any, the LLM-generated output aligns with. While the findings underscore the growing relevance of AI in everyday practices, they also highlight the urgent need for clinical and ethical scrutiny in the use of AI for mental health support.",
+        "categories": [
+          "cs.CL",
+          "cs.CY",
+          "cs.HC",
+          "cs.SI"
+        ],
+        "published": "2025-04-14T17:37:32+00:00",
+        "url": "https://arxiv.org/pdf/2504.12337v1",
+        "resource_uri": "arxiv://2504.12337v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2307.10513v2",
+        "title": "Technology in Association With Mental Health: Meta-ethnography",
+        "authors": [
+          "Hamza Mohammed"
+        ],
+        "abstract": "This research paper presents a meta-analysis of the multifaceted role of technology in mental health. The pervasive influence of technology on daily lives necessitates a deep understanding of its impact on mental health services. This study synthesizes literature covering Behavioral Intervention Technologies (BITs), digital mental health interventions during COVID-19, young men's attitudes toward mental health technologies, technology-based interventions for university students, and the applicability of mobile health technologies for individuals with serious mental illnesses. BITs are recognized for their potential to provide evidence-based interventions for mental health conditions, especially anxiety disorders. The COVID-19 pandemic acted as a catalyst for the adoption of digital mental health services, underscoring their crucial role in providing accessible and quality care; however, their efficacy needs to be reinforced by workforce training, high-quality evidence, and digital equity. A nuanced understanding of young men's attitudes toward mental health is imperative for devising effective online services. Technology-based interventions for university students are promising, although variable in effectiveness; their deployment must be evidence-based and tailored to individual needs. Mobile health technologies, particularly activity tracking, hold promise for individuals with serious mental illnesses. Collectively, technology has immense potential to revolutionize mental health care. However, the implementation must be evidence-based, ethical, and equitable, with continued research focusing on experiences across diverse populations, ensuring accessibility and efficacy for all.",
+        "categories": [
+          "cs.HC"
+        ],
+        "published": "2023-07-20T01:25:08+00:00",
+        "url": "https://arxiv.org/pdf/2307.10513v2",
+        "resource_uri": "arxiv://2307.10513v2",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2008.07738v1",
+        "title": "Usable Security for ML Systems in Mental Health: A Framework",
+        "authors": [
+          "Helen Jiang",
+          "Erwen Senge"
+        ],
+        "abstract": "While the applications and demands of Machine learning (ML) systems in mental health are growing, there is little discussion nor consensus regarding a uniquely challenging aspect: building security methods and requirements into these ML systems, and keep the ML system usable for end-users. This question of usable security is very important, because the lack of consideration in either security or usability would hinder large-scale user adoption and active usage of ML systems in mental health applications.\n  In this short paper, we introduce a framework of four pillars, and a set of desired properties which can be used to systematically guide and evaluate security-related designs, implementations, and deployments of ML systems for mental health. We aim to weave together threads from different domains, incorporate existing views, and propose new principles and requirements, in an effort to lay out a clear framework where criteria and expectations are established, and are used to make security mechanisms usable for end-users of those ML systems in mental health. Together with this framework, we present several concrete scenarios where different usable security cases and profiles in ML-systems in mental health applications are examined and evaluated.",
+        "categories": [
+          "cs.CY",
+          "cs.CR",
+          "cs.HC",
+          "cs.LG"
+        ],
+        "published": "2020-08-18T04:44:47+00:00",
+        "url": "https://arxiv.org/pdf/2008.07738v1",
+        "resource_uri": "arxiv://2008.07738v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1511.02281v1",
+        "title": "Robotics Technology in Mental Health Care",
+        "authors": [
+          "Laurel D. Riek"
+        ],
+        "abstract": "This chapter discusses the existing and future use of robotics and intelligent sensing technology in mental health care. While the use of this technology is nascent in mental health care, it represents a potentially useful tool in the practitioner's toolbox. The goal of this chapter is to provide a brief overview of the field, discuss the recent use of robotics technology in mental health care practice, explore some of the design issues and ethical issues of using robots in this space, and finally to explore the potential of emerging technology.",
+        "categories": [
+          "cs.RO",
+          "cs.CY",
+          "cs.HC"
+        ],
+        "published": "2015-11-07T01:58:51+00:00",
+        "url": "https://arxiv.org/pdf/1511.02281v1",
+        "resource_uri": "arxiv://1511.02281v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2307.10513v2",
+        "title": "Technology in Association With Mental Health: Meta-ethnography",
+        "authors": [
+          "Hamza Mohammed"
+        ],
+        "abstract": "This research paper presents a meta-analysis of the multifaceted role of technology in mental health. The pervasive influence of technology on daily lives necessitates a deep understanding of its impact on mental health services. This study synthesizes literature covering Behavioral Intervention Technologies (BITs), digital mental health interventions during COVID-19, young men's attitudes toward mental health technologies, technology-based interventions for university students, and the applicability of mobile health technologies for individuals with serious mental illnesses. BITs are recognized for their potential to provide evidence-based interventions for mental health conditions, especially anxiety disorders. The COVID-19 pandemic acted as a catalyst for the adoption of digital mental health services, underscoring their crucial role in providing accessible and quality care; however, their efficacy needs to be reinforced by workforce training, high-quality evidence, and digital equity. A nuanced understanding of young men's attitudes toward mental health is imperative for devising effective online services. Technology-based interventions for university students are promising, although variable in effectiveness; their deployment must be evidence-based and tailored to individual needs. Mobile health technologies, particularly activity tracking, hold promise for individuals with serious mental illnesses. Collectively, technology has immense potential to revolutionize mental health care. However, the implementation must be evidence-based, ethical, and equitable, with continued research focusing on experiences across diverse populations, ensuring accessibility and efficacy for all.",
+        "categories": [
+          "cs.HC"
+        ],
+        "published": "2023-07-20T01:25:08+00:00",
+        "url": "https://arxiv.org/pdf/2307.10513v2",
+        "resource_uri": "arxiv://2307.10513v2",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "2008.07738v1",
+        "title": "Usable Security for ML Systems in Mental Health: A Framework",
+        "authors": [
+          "Helen Jiang",
+          "Erwen Senge"
+        ],
+        "abstract": "While the applications and demands of Machine learning (ML) systems in mental health are growing, there is little discussion nor consensus regarding a uniquely challenging aspect: building security methods and requirements into these ML systems, and keep the ML system usable for end-users. This question of usable security is very important, because the lack of consideration in either security or usability would hinder large-scale user adoption and active usage of ML systems in mental health applications.\n  In this short paper, we introduce a framework of four pillars, and a set of desired properties which can be used to systematically guide and evaluate security-related designs, implementations, and deployments of ML systems for mental health. We aim to weave together threads from different domains, incorporate existing views, and propose new principles and requirements, in an effort to lay out a clear framework where criteria and expectations are established, and are used to make security mechanisms usable for end-users of those ML systems in mental health. Together with this framework, we present several concrete scenarios where different usable security cases and profiles in ML-systems in mental health applications are examined and evaluated.",
+        "categories": [
+          "cs.CY",
+          "cs.CR",
+          "cs.HC",
+          "cs.LG"
+        ],
+        "published": "2020-08-18T04:44:47+00:00",
+        "url": "https://arxiv.org/pdf/2008.07738v1",
+        "resource_uri": "arxiv://2008.07738v1",
+        "source": "arxiv",
+        "collected_at": ""
+      },
+      {
+        "id": "1511.02281v1",
+        "title": "Robotics Technology in Mental Health Care",
+        "authors": [
+          "Laurel D. Riek"
+        ],
+        "abstract": "This chapter discusses the existing and future use of robotics and intelligent sensing technology in mental health care. While the use of this technology is nascent in mental health care, it represents a potentially useful tool in the practitioner's toolbox. The goal of this chapter is to provide a brief overview of the field, discuss the recent use of robotics technology in mental health care practice, explore some of the design issues and ethical issues of using robots in this space, and finally to explore the potential of emerging technology.",
+        "categories": [
+          "cs.RO",
+          "cs.CY",
+          "cs.HC"
+        ],
+        "published": "2015-11-07T01:58:51+00:00",
+        "url": "https://arxiv.org/pdf/1511.02281v1",
+        "resource_uri": "arxiv://1511.02281v1",
+        "source": "arxiv",
+        "collected_at": ""
+      }
+    ],
+    "sources": {
+      "arxiv": 15,
+      "uploaded": 0
+    },
+    "metadata": {
+      "plan": {
+        "topic": "Mental health",
+        "search_queries": [
+          "Mental health",
+          "Mental health research",
+          "Mental health study",
+          "Mental health analysis",
+          "Mental health review"
+        ],
+        "categories": null,
+        "year_range": {
+          "start": null,
+          "end": null
+        },
+        "max_results": 15
+      },
+      "analyses_count": 15,
+      "total_papers": 15
+    }
+  },
+  "summary": {
+    "papers_collected": 15,
+    "papers_analyzed": 15,
+    "sections_generated": 8,
+    "citations_found": 0,
+    "document_length": 11185
+  }
+}

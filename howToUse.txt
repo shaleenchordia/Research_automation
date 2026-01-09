@@ -1,0 +1,26 @@
+
+## Frontend
+    cd Literature_review_generator
+    cd frontend
+    npm run dev
+
+## Backend
+    cd Literature_review_generator
+    cd backend
+    python main.py
+
+
+# Create virtual environment
+python -m venv venv
+source venv/bin/activate  # On Windows: venv\Scripts\activate
+
+# Install dependencies
+pip install -r requirements.txt
+
+
+## How to start the MCP
+    cd arxiv-mcp-server
+    python -m arxiv_mcp_server.api
+
+    cd pdf-reader-mcp
+    npm run api
